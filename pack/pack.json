@@ -1,0 +1,36 @@
+{
+  "id": "dke",
+  "name": "Dark Eldar",
+  "value": 9,
+  "donor": "Ork",
+  "heroes": [
+    {
+      "id": "unit_dke_archon",
+      "donor": "unit_ork_warbossuniq_default",
+      "name": "Archon",
+      "card": "archon",
+      "blurb": "Kabal lord leading the raid (Warboss rules)."
+    },
+    {
+      "id": "unit_dke_succubus",
+      "donor": "unit_ork_bbossuniq_default",
+      "name": "Succubus",
+      "card": "succubus",
+      "blurb": "Arena champion of a Wych Cult (Beastboss rules)."
+    },
+    {
+      "id": "unit_dke_haemonculus",
+      "donor": "unit_ork_wurrboyuniq_default",
+      "name": "Haemonculus",
+      "card": "haemonculus",
+      "blurb": "Flesh-sculptor of the covens (Weirdboy rules)."
+    },
+    {
+      "id": "unit_dke_beastmaster",
+      "donor": "unit_ork_bbosssquiguniq_default",
+      "name": "Beastmaster",
+      "card": "beastmaster",
+      "blurb": "Rides at the head of the pack (Beastboss on Squigosaur rules)."
+    }
+  ]
+}
