@@ -44,7 +44,26 @@
     "bdg_dke_squighut": "Beast Pens",
     "bdg_dke_squiqhut": "Beast Pens",
     "bdg_dke_turretsmall": "Splinter Turret",
-    "bdg_dke_workshop": "Dark Foundry"
+    "bdg_dke_workshop": "Dark Foundry",
+    "strat_dke_attack_bombsquig": "Shredder Mine",
+    "strat_dke_attack_rokdrop": "Dark Lance Barrage",
+    "strat_dke_buff_bannerovercharge": "Soul Harvest",
+    "strat_dke_buff_moredakka": "Combat Drugs",
+    "abi_dke_warbossuniq_bulletstorm_attack": "Splinter Storm",
+    "abi_dke_warbossuniq_bombthrow_attack": "Soul Trap",
+    "abi_dke_warbossuniq_meleeaoe_attack": "Huskblade Sweep",
+    "abi_dke_warbossuniq_toughness_buff": "Shadow Field",
+    "abi_dke_bbossuniq_battlecry": "Cult Fury",
+    "abi_dke_bbossuniq_waaaghcry": "Power from Pain",
+    "abi_dke_bbossuniq_heavy_melee_attack": "Agoniser Strike",
+    "abi_dke_bbosssquiguniq_squigcharge": "Beast Charge",
+    "abi_dke_bbosssquiguniq_squigbite": "Savage Bite",
+    "abi_dke_bbosssquiguniq_battlecry": "Call of the Hunt",
+    "abi_dke_wurrboyuniq_smite": "Torment",
+    "abi_dke_wurrboyuniq_spawn_jaw": "Crucible of Malediction",
+    "abi_dke_stormboy_rocketjump": "Skyleap",
+    "strat_dke_reinforce_beastboy": "Khymerae Pack Reinforcements",
+    "strat_dke_reinforce_beastrider": "Reaver Jetbikes Reinforcements"
   },
   "words": [
     [
