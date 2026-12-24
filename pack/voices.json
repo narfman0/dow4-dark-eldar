@@ -1,0 +1,72 @@
+{
+  "ids": {
+    "_gretchin": [
+      "tortured_slaves"
+    ],
+    "_shootaboy": [
+      "warrior"
+    ],
+    "_choppaboy": [
+      "wych"
+    ],
+    "_stormboy": [
+      "scourge"
+    ],
+    "_nob": [
+      "incubi"
+    ],
+    "_meganob": [
+      "wracks"
+    ],
+    "_mekboy": [
+      "wracks"
+    ],
+    "_flashgitz": [
+      "warrior"
+    ],
+    "_beastboy": [
+      "warp_beast",
+      "beastmaster"
+    ],
+    "_squighogboy": [
+      "reaver_jetbike"
+    ],
+    "_wurrboy": [
+      "mandrake"
+    ],
+    "_deffdread": [
+      "talos"
+    ],
+    "_deffkopta": [
+      "hellion"
+    ],
+    "_gunwagon": [
+      "raider"
+    ],
+    "_gorkanaut": [
+      "dais_of_destruction"
+    ],
+    "_warbossuniq": [
+      "archon"
+    ],
+    "_wurrboyuniq": [
+      "haemonculus"
+    ],
+    "_bbossuniq": [
+      "archon"
+    ],
+    "_bbosssquiguniq": [
+      "beastmaster"
+    ],
+    "_alphasquiguniq": [
+      "beastmaster"
+    ]
+  },
+  "default": [
+    "warrior"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
