@@ -47,9 +47,129 @@
     "bdg_dke_workshop": "Dark Foundry"
   },
   "words": [
-    ["Orks", "Dark Eldar"],
-    ["Ork", "Dark Eldar"],
-    ["WAAAGH!", "Power from Pain"],
-    ["Waaagh!", "Power from Pain"]
+    [
+      "Beastboss on Squigosaur Squad",
+      "Beastmaster"
+    ],
+    [
+      "Beast Snagga Boyz Squad",
+      "Khymerae Pack"
+    ],
+    [
+      "Beastboss on Squigosaur",
+      "Beastmaster"
+    ],
+    [
+      "Shoota Boyz Squad",
+      "Kabalite Warriors"
+    ],
+    [
+      "Slugga Boyz Squad",
+      "Wyches"
+    ],
+    [
+      "Beast Snagga Boyz",
+      "Khymerae Pack"
+    ],
+    [
+      "Flash Gitz Squad",
+      "Kabalite Trueborn"
+    ],
+    [
+      "Beast Snagga Hut",
+      "Wych Cult Arena"
+    ],
+    [
+      "Gorkanaut Squad",
+      "Dais of Destruction"
+    ],
+    [
+      "Beastboss Squad",
+      "Succubus"
+    ],
+    [
+      "Listenin' Shack",
+      "Listening Post"
+    ],
+    [
+      "Mekboy Workshop",
+      "Dark Foundry"
+    ],
+    [
+      "Gretchin Squad",
+      "Tormented Slaves"
+    ],
+    [
+      "Mega Bossbunka",
+      "Kabal Fortress"
+    ],
+    [
+      "Waaagh! Banner",
+      "Soul Cage"
+    ],
+    [
+      "Bomb Squig Pen",
+      "Beast Pens"
+    ],
+    [
+      "Warboss Squad",
+      "Archon"
+    ],
+    [
+      "Shoota Boyz",
+      "Kabalite Warriors"
+    ],
+    [
+      "Slugga Boyz",
+      "Wyches"
+    ],
+    [
+      "Flash Gitz",
+      "Kabalite Trueborn"
+    ],
+    [
+      "Scrap 'Eap",
+      "Skimmer Shop"
+    ],
+    [
+      "Gorkanaut",
+      "Dais of Destruction"
+    ],
+    [
+      "Beastboss",
+      "Succubus"
+    ],
+    [
+      "Boyz Fort",
+      "Hall of Blood"
+    ],
+    [
+      "Gretchin",
+      "Tormented Slaves"
+    ],
+    [
+      "WAAAGH!",
+      "Power from Pain"
+    ],
+    [
+      "Waaagh!",
+      "Power from Pain"
+    ],
+    [
+      "Warboss",
+      "Archon"
+    ],
+    [
+      "Mek Gun",
+      "Dark Lance Emplacement"
+    ],
+    [
+      "Orks",
+      "Dark Eldar"
+    ],
+    [
+      "Ork",
+      "Dark Eldar"
+    ]
   ]
 }

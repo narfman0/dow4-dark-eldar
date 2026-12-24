@@ -1,4 +1,516 @@
 {
-  "models": {},
-  "units": {}
+  "models": {
+    "slave": {
+      "source": "slave",
+      "height": 2.61,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1",
+        "run_2"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "warrior": {
+      "source": "warrior",
+      "height": 5.14,
+      "idle": [
+        "idle_1",
+        "idle_1_splinter_cannon",
+        "idle_2"
+      ],
+      "move": [
+        "move_horiz_sprifle",
+        "move_sprifle"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "grenade_fire",
+        "grenade_fire_start"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ]
+    },
+    "wych": {
+      "source": "wych",
+      "height": 4.8,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire_idle"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "scourge": {
+      "source": "scourge",
+      "height": 4.74,
+      "idle": [
+        "idle_1",
+        "idle_1_scannon",
+        "idle_2"
+      ],
+      "move": [
+        "move_darklance",
+        "move_horiz_darklance"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "grenade_fire",
+        "grenade_fire_start"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ]
+    },
+    "incubus": {
+      "source": "incubus",
+      "height": 2.5,
+      "idle": [
+        "_static_idle",
+        "idle_1"
+      ],
+      "move": [
+        "move"
+      ],
+      "melee": [
+        "_static_melee",
+        "melee_1",
+        "melee_2"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "wrack": {
+      "source": "wrack",
+      "height": 2.14,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1",
+        "walk_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "trueborn": {
+      "source": "trueborn",
+      "height": 4.74,
+      "idle": [
+        "idle_1",
+        "idle_1_scannon",
+        "idle_2"
+      ],
+      "move": [
+        "move_darklance",
+        "move_horiz_darklance"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "grenade_fire",
+        "grenade_fire_start"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ]
+    },
+    "warp_beast": {
+      "source": "warp_beast",
+      "height": 2.12,
+      "idle": [
+        "!idle_new_base",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1",
+        "run_2"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "reaver": {
+      "source": "reaver",
+      "height": 1.95,
+      "idle": [
+        "idle_hull",
+        "idle_rider_1",
+        "idle_rider_2"
+      ],
+      "move": [
+        "move_rider"
+      ],
+      "fire": [
+        "fire_blaster",
+        "fire"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "mandrake": {
+      "source": "mandrake",
+      "height": 5.14,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "talos": {
+      "source": "talos",
+      "height": 5.4,
+      "idle": [
+        "flying_idle",
+        "flying_idle_stinger_overlay_1",
+        "flying_idle_stinger_overlay_2"
+      ],
+      "move": [
+        "flying_climb",
+        "flying_descent"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "wildfire"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "hellion": {
+      "source": "hellion",
+      "height": 4.6,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1",
+        "run_1_board"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ]
+    },
+    "raider": {
+      "source": "raider",
+      "height": 4.18,
+      "idle": [
+        "_idle_troops_1",
+        "_idle_troops_2",
+        "_idle_troops_3"
+      ],
+      "move": [
+        "move_hull"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "dais": {
+      "source": "dais",
+      "height": 5.42,
+      "idle": [
+        "idle_guard_l_1",
+        "idle_guard_l_2",
+        "idle_guard_r_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "archon": {
+      "source": "archon",
+      "height": 3.54,
+      "idle": [
+        "idle",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_disintegrator",
+        "move_splinter_cannon"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_disintigrator",
+        "idle_fire_sp"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "haemonculus": {
+      "source": "haemonculus",
+      "height": 2.13,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1",
+        "walk_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "great_beast": {
+      "source": "great_beast",
+      "height": 3.49,
+      "idle": [
+        "idle",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "melle_run",
+        "run"
+      ],
+      "melee": [
+        "melle_attack_1",
+        "melle_attack_2",
+        "melle_attack_3"
+      ],
+      "die": [
+        "die_2"
+      ]
+    },
+    "bld_hq": {
+      "source": "bld_hq",
+      "height": 17.29,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_hall_of_blood": {
+      "source": "bld_hall_of_blood",
+      "height": 12.32,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_arena": {
+      "source": "bld_arena",
+      "height": 13.29,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_skimmer_shop": {
+      "source": "bld_skimmer_shop",
+      "height": 13.58,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_soul_cage": {
+      "source": "bld_soul_cage",
+      "height": 13.83,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_laboratory": {
+      "source": "bld_laboratory",
+      "height": 12.96,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_generator": {
+      "source": "bld_generator",
+      "height": 8.35,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_slave_pens": {
+      "source": "bld_slave_pens",
+      "height": 10.57,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_beast_pens": {
+      "source": "bld_beast_pens",
+      "height": 5.69,
+      "idle": [
+        "idle"
+      ]
+    },
+    "bld_foundry": {
+      "source": "bld_foundry",
+      "height": 11.57,
+      "idle": [
+        "idle_darklances_tier2"
+      ]
+    },
+    "bld_portal": {
+      "source": "bld_portal",
+      "height": 32.46,
+      "idle": [
+        "idle"
+      ]
+    }
+  },
+  "units": {
+    "ork_gretchin*": "slave",
+    "mod_ork_gretchin*": "slave",
+    "dke_gretchin*": "slave",
+    "ork_shootaboy*": "warrior",
+    "mod_ork_shootaboy*": "warrior",
+    "dke_shootaboy*": "warrior",
+    "ork_choppaboy*": "wych",
+    "mod_ork_choppaboy*": "wych",
+    "dke_choppaboy*": "wych",
+    "ork_stormboy*": "scourge",
+    "mod_ork_stormboy*": "scourge",
+    "dke_stormboy*": "scourge",
+    "ork_nob*": "incubus",
+    "mod_ork_nob*": "incubus",
+    "dke_nob*": "incubus",
+    "ork_meganob*": "wrack",
+    "mod_ork_meganob*": "wrack",
+    "dke_meganob*": "wrack",
+    "ork_mekboy*": "wrack",
+    "mod_ork_mekboy*": "wrack",
+    "dke_mekboy*": "wrack",
+    "ork_flashgitz*": "trueborn",
+    "mod_ork_flashgitz*": "trueborn",
+    "dke_flashgitz*": "trueborn",
+    "ork_beastboy*": "warp_beast",
+    "mod_ork_beastboy*": "warp_beast",
+    "dke_beastboy*": "warp_beast",
+    "ork_squighogboy*": "reaver",
+    "mod_ork_squighogboy*": "reaver",
+    "dke_squighogboy*": "reaver",
+    "ork_wurrboy*": "mandrake",
+    "mod_ork_wurrboy*": "mandrake",
+    "dke_wurrboy*": "mandrake",
+    "ork_deffdread*": "talos",
+    "mod_ork_deffdread*": "talos",
+    "dke_deffdread*": "talos",
+    "ork_deffkopta*": "hellion",
+    "mod_ork_deffkopta*": "hellion",
+    "dke_deffkopta*": "hellion",
+    "ork_gunwagon*": "raider",
+    "mod_ork_gunwagon*": "raider",
+    "dke_gunwagon*": "raider",
+    "ork_gorkanaut*": "dais",
+    "mod_ork_gorkanaut*": "dais",
+    "dke_gorkanaut*": "dais",
+    "ork_warbossuniq*": "archon",
+    "mod_ork_warbossuniq*": "archon",
+    "dke_warbossuniq*": "archon",
+    "ork_wurrboyuniq*": "haemonculus",
+    "mod_ork_wurrboyuniq*": "haemonculus",
+    "dke_wurrboyuniq*": "haemonculus",
+    "ork_alphasquiguniq*": "great_beast",
+    "mod_ork_alphasquiguniq*": "great_beast",
+    "dke_alphasquiguniq*": "great_beast",
+    "bdg_dke_hq*": "bld_hq",
+    "bdg_dke_headquarter*": "bld_hq",
+    "bdg_dke_production1*": "bld_hall_of_blood",
+    "bdg_dke_production2*": "bld_arena",
+    "bdg_dke_prodcution2*": "bld_arena",
+    "bdg_dke_production3*": "bld_skimmer_shop",
+    "bdg_dke_banner*": "bld_soul_cage",
+    "bdg_dke_healingpost*": "bld_laboratory",
+    "bdg_dke_powergenerator*": "bld_generator",
+    "bdg_dke_scrapyard*": "bld_slave_pens",
+    "bdg_dke_squighut*": "bld_beast_pens",
+    "bdg_dke_squiqhut*": "bld_beast_pens",
+    "bdg_dke_workshop*": "bld_foundry",
+    "bdg_dke_rok*": "bld_portal"
+  }
 }
