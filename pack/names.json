@@ -10,7 +10,6 @@
     "unit_dke_shootaboy": "Kabalite Warriors",
     "unit_dke_choppaboy": "Wyches",
     "unit_dke_stormboy": "Scourges",
-    "unit_dke_nob": "Sybarite",
     "unit_dke_meganob": "Incubi",
     "unit_dke_flashgitz": "Kabalite Trueborn",
     "unit_dke_beastboy": "Khymerae Pack",
@@ -28,23 +27,17 @@
     "unit_dke_bbosssquiguniq": "Beastmaster",
     "unit_dke_alphasquiguniq": "Alpha Khymera",
     "bdg_dke_hq": "Kabal Fortress",
-    "bdg_dke_headquarter": "Kabal Fortress",
     "bdg_dke_production1": "Hall of Blood",
     "bdg_dke_production2": "Wych Cult Arena",
-    "bdg_dke_prodcution2": "Wych Cult Arena",
     "bdg_dke_production3": "Skimmer Shop",
     "bdg_dke_banner": "Soul Cage",
     "bdg_dke_healingpost": "Haemonculus Laboratory",
-    "bdg_dke_listeningpost": "Listening Post",
+    "bdg_dke_listeningpost": "Dark Tower",
     "bdg_dke_mekgun": "Dark Lance Emplacement",
     "bdg_dke_powergenerator": "Plasma Generator",
     "bdg_dke_powernode": "Power Node",
-    "bdg_dke_rok": "Webway Portal",
-    "bdg_dke_scrapyard": "Slave Pens",
     "bdg_dke_squighut": "Beast Pens",
-    "bdg_dke_squiqhut": "Beast Pens",
-    "bdg_dke_turretsmall": "Splinter Turret",
-    "bdg_dke_workshop": "Dark Foundry",
+    "bdg_dke_workshop": "Slave Chamber",
     "strat_dke_attack_bombsquig": "Shredder Mine",
     "strat_dke_attack_rokdrop": "Dark Lance Barrage",
     "strat_dke_buff_bannerovercharge": "Soul Harvest",
@@ -221,7 +214,8 @@
     "abi_dke_warbossuniq_grenades_throw": "Plasma Grenades",
     "abi_dke_warbossuniq_retreat_damage_buff": "Parting Cruelty",
     "abi_dke_wurrboybase_smite": "Baleblast",
-    "abi_dke_wurrboybase_spawn_jaw": "Devouring Shadow"
+    "abi_dke_wurrboybase_spawn_jaw": "Devouring Shadow",
+    "mod_dke_nob": "Sybarite"
   },
   "words": [
     [
@@ -266,11 +260,11 @@
     ],
     [
       "Listenin' Shack",
-      "Listening Post"
+      "Dark Tower"
     ],
     [
       "Mekboy Workshop",
-      "Dark Foundry"
+      "Slave Chamber"
     ],
     [
       "Gretchin Squad",

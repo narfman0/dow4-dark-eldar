@@ -2,7 +2,6 @@
   "models": {
     "slave": {
       "source": "slave",
-      "height": 1.7,
       "idle": [
         "idle_1",
         "idle_2"
@@ -15,12 +14,12 @@
         "die_1",
         "die_2"
       ],
+      "height": 1.7,
       "melee": [],
       "fire": []
     },
     "warrior": {
       "source": "warrior",
-      "height": 2.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -40,11 +39,11 @@
       "die": [
         "die",
         "die_2"
-      ]
+      ],
+      "height": 2.0
     },
     "wych": {
       "source": "wych",
-      "height": 1.95,
       "idle": [
         "idle_1",
         "idle_2",
@@ -64,11 +63,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 1.95
     },
     "sybarite": {
       "source": "sybarite",
-      "height": 2.1,
       "idle": [
         "melee_idle_1"
       ],
@@ -84,11 +83,11 @@
       "die": [
         "die",
         "die_2"
-      ]
+      ],
+      "height": 2.1
     },
     "scourge": {
       "source": "scourge",
-      "height": 2.3,
       "idle": [
         "idle_1_scannon",
         "idle_2_scannon",
@@ -108,11 +107,11 @@
       "die": [
         "die",
         "die_2"
-      ]
+      ],
+      "height": 2.3
     },
     "incubus": {
       "source": "incubus",
-      "height": 2.2,
       "idle": [
         "idle_1"
       ],
@@ -128,11 +127,11 @@
         "die_1",
         "die_2"
       ],
+      "height": 2.2,
       "fire": []
     },
     "trueborn": {
       "source": "trueborn",
-      "height": 2.05,
       "idle": [
         "idle_1",
         "idle_2",
@@ -152,11 +151,11 @@
       "die": [
         "die",
         "die_2"
-      ]
+      ],
+      "height": 2.05
     },
     "warp_beast": {
       "source": "warp_beast",
-      "height": 1.4,
       "idle": [
         "idle_1",
         "idle_2",
@@ -175,11 +174,11 @@
         "die_1",
         "die_2"
       ],
+      "height": 1.4,
       "fire": []
     },
     "reaver": {
       "source": "reaver",
-      "height": 1.9,
       "idle": [
         "idle_hull",
         "idle_rider_1"
@@ -193,13 +192,13 @@
       "die": [
         "die_1"
       ],
+      "height": 1.9,
       "melee": [
         "special_attack_1"
       ]
     },
     "drone": {
       "source": "drone",
-      "height": 0.6,
       "idle": [
         "idle_01",
         "idle_02"
@@ -211,12 +210,12 @@
         "die_01",
         "die_02"
       ],
+      "height": 0.6,
       "melee": [],
       "fire": []
     },
     "wrack": {
       "source": "wrack",
-      "height": 1.8,
       "idle": [
         "idle_1",
         "idle_2",
@@ -233,13 +232,13 @@
       "die": [
         "die_1"
       ],
+      "height": 1.8,
       "fire": [
         "aim_idle_fire"
       ]
     },
     "mandrake": {
       "source": "mandrake",
-      "height": 1.9,
       "idle": [
         "idle_1",
         "idle_2",
@@ -257,11 +256,11 @@
         "die_1",
         "die_2"
       ],
+      "height": 1.9,
       "fire": []
     },
     "talos": {
       "source": "talos",
-      "height": 4.2,
       "idle": [
         "idle_hull_1"
       ],
@@ -278,11 +277,11 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 4.2
     },
     "hellion": {
       "source": "hellion",
-      "height": 2.6,
       "idle": [
         "idle_1",
         "idle_2",
@@ -302,11 +301,11 @@
       "die": [
         "die",
         "die_2"
-      ]
+      ],
+      "height": 2.6
     },
     "raider": {
       "source": "raider",
-      "height": 3.8,
       "idle": [
         "idle_hull"
       ],
@@ -316,6 +315,7 @@
       "die": [
         "die_1"
       ],
+      "height": 3.8,
       "melee": [],
       "fire": [
         "aim_main_fire"
@@ -323,23 +323,22 @@
     },
     "dais": {
       "source": "dais",
-      "height": 7.0,
       "idle": [
         "idle_hull_1"
       ],
       "die": [
         "die_1"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "height": 7.0,
       "move": [],
       "melee": [],
       "fire": [
         "aim_main_fire"
-      ]
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "archon": {
       "source": "archon",
-      "height": 2.4,
       "idle": [
         "idle",
         "idle_2",
@@ -358,11 +357,11 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 2.4
     },
     "succubus": {
       "source": "succubus",
-      "height": 2.2,
       "idle": [
         "idle_1",
         "idle_2",
@@ -382,11 +381,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.2
     },
     "haemonculus": {
       "source": "haemonculus",
-      "height": 2.2,
       "idle": [
         "idle_1",
         "idle_2",
@@ -403,13 +402,13 @@
       "die": [
         "die_1"
       ],
+      "height": 2.2,
       "fire": [
         "aim_idle_fire"
       ]
     },
     "beastmaster": {
       "source": "beastmaster",
-      "height": 2.3,
       "idle": [
         "idle_1",
         "idle_2",
@@ -429,11 +428,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.3
     },
     "great_beast": {
       "source": "great_beast",
-      "height": 3.2,
       "idle": [
         "idle",
         "idle_2",
@@ -450,112 +449,118 @@
       "die": [
         "die_2"
       ],
+      "height": 3.2,
       "fire": []
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 30,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 28
     },
     "bld_hall_of_blood": {
       "source": "bld_hall_of_blood",
-      "height": 15,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 10
     },
     "bld_arena": {
       "source": "bld_arena",
-      "height": 14.5,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 10
     },
     "bld_skimmer_shop": {
       "source": "bld_skimmer_shop",
-      "height": 18,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 13.5
     },
     "bld_foundry": {
       "source": "bld_foundry",
-      "height": 14,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 7.5
     },
     "bld_soul_cage": {
       "source": "bld_soul_cage",
-      "height": 15.5,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 11
     },
     "bld_laboratory": {
       "source": "bld_laboratory",
-      "height": 12,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 8
     },
     "bld_generator": {
       "source": "bld_generator",
-      "height": 10,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 5.5
     },
     "bld_node": {
       "source": "bld_node",
-      "height": 13,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 10
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 12,
       "idle": [
         "idle_tier1"
-      ]
+      ],
+      "height": 7
+    },
+    "bld_listening_post_2": {
+      "source": "bld_listening_post_2",
+      "idle": [
+        "idle_tier2"
+      ],
+      "height": 7.6
+    },
+    "bld_listening_post_3": {
+      "source": "bld_listening_post_3",
+      "idle": [
+        "idle_tier3"
+      ],
+      "height": 9
     },
     "bld_dark_lance": {
       "source": "bld_dark_lance",
-      "height": 13,
       "idle": [
         "idle_darklances_tier3"
-      ]
+      ],
+      "height": 8.5
     },
     "bld_beast_pens": {
       "source": "bld_beast_pens",
-      "height": 8,
-      "idle": [
-        "idle"
-      ]
+      "height": 8
     },
     "bld_cover": {
       "source": "bld_cover",
-      "height": 3.5,
-      "idle": [
-        "idle"
-      ]
+      "height": 3.5
     },
     "bld_gate": {
       "source": "bld_gate",
-      "height": 7,
-      "idle": [
-        "idle"
-      ]
+      "height": 7
     },
     "bld_dais": {
       "source": "bld_dais",
-      "height": 7.0,
       "idle": [
         "idle_hull_1"
-      ]
+      ],
+      "height": 7.0
     }
   },
   "units": {
@@ -632,6 +637,8 @@
     "bdg_dke_powergenerator*": "bld_generator",
     "bdg_dke_powernode*": "bld_node",
     "bdg_dke_listeningpost*": "bld_listening_post",
+    "bdg_dke_listeningpost_s2*": "bld_listening_post_2",
+    "bdg_dke_listeningpost_s3*": "bld_listening_post_3",
     "bdg_dke_mekgun*": "bld_dark_lance",
     "bdg_dke_squighut*": "bld_beast_pens",
     "bdg_dke_cover*": "bld_cover",
