@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Dark Eldar** as its own entry in the
 skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Data tables complete for stage 1 (36 models, names, numbers, voices), all drafted from file and clip names: no art has been built or checked in the game yet, so units and buildings still look and sound like the donor's.
 
 ## Commanders
 
@@ -22,16 +22,16 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Kabalite Warriors | `unit_ork_shootaboy*` |
 | Wyches | `unit_ork_choppaboy*` |
 | Scourges | `unit_ork_stormboy*` |
-| Incubi | `unit_ork_nob*` |
-| Grotesques | `unit_ork_meganob*` |
+| Sybarite | `unit_ork_nob*` |
+| Incubi | `unit_ork_meganob*` |
 | Kabalite Trueborn | `unit_ork_flashgitz*` |
 | Khymerae Pack | `unit_ork_beastboy*` |
 | Reaver Jetbikes | `unit_ork_squighogboy*` |
-| Razorwing Flock | `unit_ork_bombsquig*` |
+| Shredder Drone | `unit_ork_bombsquig*` |
 | Wracks | `unit_ork_mekboy*` |
 | Mandrakes | `unit_ork_wurrboy*` |
 | Talos | `unit_ork_deffdread*` |
-| Venom | `unit_ork_deffkopta*` |
+| Hellions | `unit_ork_deffkopta*` |
 | Raider | `unit_ork_gunwagon*` |
 | Dais of Destruction | `unit_ork_gorkanaut*` |
 | Archon | `unit_ork_warbossuniq*` |
@@ -39,6 +39,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Haemonculus | `unit_ork_wurrboyuniq*` |
 | Beastmaster | `unit_ork_bbosssquiguniq*` |
 | Alpha Khymera | `unit_ork_alphasquiguniq*` |
+| Devouring Shadow | `unit_ork_wurrboyjaw*` |
 
 ## Buildings
 
@@ -59,6 +60,9 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Beast Pens | `bdg_ork_squighut*` |
 | Splinter Turret | `bdg_ork_turretsmall*` |
 | Dark Foundry | `bdg_ork_workshop*` |
+| Blade Barricade | `bdg_ork_cover*` |
+| Kabal Gate | `bdg_ork_gate*` |
+| Dais of Destruction | `bdg_ork_gorkanaut*` |
 
 ## Install
 

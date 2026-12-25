@@ -13,10 +13,10 @@
       "scourge"
     ],
     "_nob": [
-      "incubi"
+      "warrior"
     ],
     "_meganob": [
-      "wracks"
+      "incubi"
     ],
     "_mekboy": [
       "wracks"
@@ -30,6 +30,9 @@
     ],
     "_squighogboy": [
       "reaver_jetbike"
+    ],
+    "_bombsquig": [
+      "warp_beast"
     ],
     "_wurrboy": [
       "mandrake"
@@ -49,17 +52,30 @@
     "_warbossuniq": [
       "archon"
     ],
+    "_archon": [
+      "archon"
+    ],
     "_wurrboyuniq": [
       "haemonculus"
     ],
+    "_haemonculus": [
+      "haemonculus"
+    ],
     "_bbossuniq": [
-      "archon"
+      "wych"
+    ],
+    "_succubus": [
+      "wych"
     ],
     "_bbosssquiguniq": [
       "beastmaster"
     ],
-    "_alphasquiguniq": [
+    "_beastmaster": [
       "beastmaster"
+    ],
+    "_alphasquiguniq": [
+      "clawed_fiend",
+      "warp_beast"
     ]
   },
   "default": [

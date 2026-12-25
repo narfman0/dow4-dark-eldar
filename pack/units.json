@@ -2,7 +2,9 @@
   "units": [
     {
       "id": "unit_dke_archon",
-      "donor": "unit_ork_warbossuniq_default"
+      "donor": "unit_ork_warbossuniq_default",
+      "hp": 0.8,
+      "speed": 1.1
     },
     {
       "id": "unit_dke_succubus",
@@ -18,16 +20,19 @@
     }
   ],
   "stats": {
-    "unit_ork_gretchin": { "hp": 0.8, "speed": 1.1 },
-    "unit_ork_shootaboy": { "hp": 0.8, "speed": 1.2, "damage": 1.1 },
-    "unit_ork_choppaboy": { "hp": 0.75, "speed": 1.3, "damage": 1.1 },
-    "unit_ork_stormboy": { "hp": 0.85, "speed": 1.15 },
-    "unit_ork_nob": { "hp": 0.9, "speed": 1.15, "damage": 1.15 },
-    "unit_ork_flashgitz": { "hp": 0.85, "speed": 1.15, "damage": 1.1 },
-    "unit_ork_beastboy": { "hp": 0.85, "speed": 1.2 },
-    "unit_ork_squighogboy": { "hp": 0.85, "speed": 1.2 },
-    "unit_ork_deffdread": { "speed": 1.15 },
+    "unit_ork_gretchin": { "hp": 1.3, "speed": 0.9, "cost": 0.9 },
+    "unit_ork_shootaboy": { "squad": 0.85, "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 0.95 },
+    "unit_ork_choppaboy": { "squad": 0.75, "hp": 1.3, "speed": 1.2, "damage": 1.35, "cost": 1.1 },
+    "unit_ork_stormboy": { "squad": 0.85, "hp": 1.15, "damage": 1.15 },
+    "unit_ork_meganob": { "hp": 0.9, "speed": 1.15, "damage": 1.15 },
+    "unit_ork_flashgitz": { "squad": 0.9, "hp": 1.3, "speed": 1.2, "damage": 1.1, "cost": 1.2 },
+    "unit_ork_beastboy": { "speed": 1.2 },
+    "unit_ork_squighogboy": { "hp": 0.8, "speed": 1.3 },
+    "unit_ork_wurrboybase": { "hp": 0.8, "speed": 1.15 },
+    "unit_ork_deffdread": { "hp": 0.7, "speed": 1.2, "cost": 0.9 },
     "unit_ork_deffkopta": { "hp": 0.8, "speed": 1.2 },
-    "unit_ork_gunwagon": { "hp": 0.7, "speed": 1.4 }
+    "unit_ork_gunwagon": { "hp": 0.75, "speed": 1.4 },
+    "unit_ork_gorkanaut": { "hp": 0.75, "speed": 1.4, "cost": 0.8 },
+    "unit_ork_warbossuniq": { "hp": 0.8, "speed": 1.1 }
   }
 }
