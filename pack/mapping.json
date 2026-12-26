@@ -195,6 +195,15 @@
       "height": 1.9,
       "melee": [
         "special_attack_1"
+      ],
+      "aim": [
+        {
+          "yaw": "rj_turret_base_horiz",
+          "arc": 60,
+          "pitch": [
+            "rj_turret_arm_vert"
+          ]
+        }
       ]
     },
     "drone": {
@@ -278,7 +287,16 @@
       "die": [
         "die_1"
       ],
-      "height": 4.2
+      "height": 4.2,
+      "aim": [
+        {
+          "yaw": "talos_turret_horiz",
+          "arc": 90,
+          "pitch": [
+            "talos_turret_vert"
+          ]
+        }
+      ]
     },
     "hellion": {
       "source": "hellion",
@@ -319,6 +337,15 @@
       "melee": [],
       "fire": [
         "aim_main_fire"
+      ],
+      "aim": [
+        {
+          "yaw": "raider_turret_horiz",
+          "arc": 90,
+          "pitch": [
+            "raider_turret_vert"
+          ]
+        }
       ]
     },
     "dais": {
@@ -334,6 +361,29 @@
       "melee": [],
       "fire": [
         "aim_main_fire"
+      ],
+      "aim": [
+        {
+          "yaw": "raider_turret_left_horiz",
+          "arc": 50,
+          "pitch": [
+            "raider_turret_left_vert"
+          ]
+        },
+        {
+          "yaw": "raider_turret_right_horiz",
+          "arc": 50,
+          "pitch": [
+            "raider_turret_right_vert"
+          ]
+        },
+        {
+          "yaw": "raider_turret_front_horiz",
+          "arc": 90,
+          "pitch": [
+            "raider_turret_front_vert"
+          ]
+        }
       ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
@@ -527,21 +577,36 @@
       "idle": [
         "idle_tier2"
       ],
-      "height": 7.6
+      "height": 7.6,
+      "aim": [
+        {
+          "yaw": "lp_aim_horiz"
+        }
+      ]
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
       "idle": [
         "idle_tier3"
       ],
-      "height": 9
+      "height": 9,
+      "aim": [
+        {
+          "yaw": "lp_aim_horiz"
+        }
+      ]
     },
     "bld_dark_lance": {
       "source": "bld_dark_lance",
       "idle": [
         "idle_darklances_tier3"
       ],
-      "height": 8.5
+      "height": 8.5,
+      "aim": [
+        {
+          "yaw": "lp_aim_horiz"
+        }
+      ]
     },
     "bld_beast_pens": {
       "source": "bld_beast_pens",
@@ -560,7 +625,30 @@
       "idle": [
         "idle_hull_1"
       ],
-      "height": 7.0
+      "height": 7.0,
+      "aim": [
+        {
+          "yaw": "raider_turret_left_horiz",
+          "arc": 50,
+          "pitch": [
+            "raider_turret_left_vert"
+          ]
+        },
+        {
+          "yaw": "raider_turret_right_horiz",
+          "arc": 50,
+          "pitch": [
+            "raider_turret_right_vert"
+          ]
+        },
+        {
+          "yaw": "raider_turret_front_horiz",
+          "arc": 90,
+          "pitch": [
+            "raider_turret_front_vert"
+          ]
+        }
+      ]
     }
   },
   "units": {
