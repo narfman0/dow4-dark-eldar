@@ -33,5 +33,19 @@
       "card": "beastmaster",
       "blurb": "Drives the beast packs on foot (Beastboss on Squigosaur rules)."
     }
-  ]
+  ],
+  "resource": {
+    "name": "Soul Essence",
+    "blurb": "Torn from the dying: every enemy your raiders kill feeds it.",
+    "donorIncome": false,
+    "income": {
+      "kill": {
+        "model": 0.2,
+        "vehicle": 1.5,
+        "structure": 0.5,
+        "manable": 0.25,
+        "hero": 4.0
+      }
+    }
+  }
 }
