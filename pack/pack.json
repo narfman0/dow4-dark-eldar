@@ -1,7 +1,7 @@
 {
   "id": "dke",
   "name": "Dark Eldar",
-  "value": 9,
+  "value": 29,
   "donor": "Ork",
   "hud": { "sprites": ["ORK_", "OKR_", "WAAAGH"], "from": [10, 70], "to": 170, "sat": 0.8, "val": 0.75 },
   "heroes": [
