@@ -81,7 +81,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | ![Incubi](docs/units/incubus.jpg)<br>Incubi | ![Scourges](docs/units/scourge.jpg)<br>Scourges | ![Hellions](docs/units/hellion.jpg)<br>Hellions |
 | ![Mandrakes](docs/units/mandrake.jpg)<br>Mandrakes | ![Wracks](docs/units/wrack.jpg)<br>Wracks | ![Khymerae Pack](docs/units/warp_beast.jpg)<br>Khymerae Pack |
 | ![Reaver Jetbikes](docs/units/reaver.jpg)<br>Reaver Jetbikes | ![Talos](docs/units/talos.jpg)<br>Talos | ![Raider](docs/units/raider.jpg)<br>Raider |
-| ![Dais of Destruction](docs/units/dais.jpg)<br>Dais of Destruction |  |  |
+| ![Dais of Destruction](docs/units/dais.jpg)<br>Dais of Destruction | ![Sybarite](docs/units/sybarite.jpg)<br>Sybarite | ![Shredder Drone](docs/units/drone.jpg)<br>Shredder Drone |
 
 ### Building pictures
 
@@ -92,13 +92,11 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | ![Slave Chamber](docs/buildings/bld_foundry.jpg)<br>Slave Chamber | ![Beast Pens](docs/buildings/bld_beast_pens.jpg)<br>Beast Pens | ![Dark Tower](docs/buildings/bld_listening_post.jpg)<br>Dark Tower |
 | ![Dark Tower (upgraded)](docs/buildings/bld_listening_post_2.jpg)<br>Dark Tower (upgraded) | ![Dark Lance Emplacement](docs/buildings/bld_dark_lance.jpg)<br>Dark Lance Emplacement | ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator |
 | ![Power Node](docs/buildings/bld_node.jpg)<br>Power Node | ![Blade Barricade](docs/buildings/bld_cover.jpg)<br>Blade Barricade | ![Kabal Gate](docs/buildings/bld_gate.jpg)<br>Kabal Gate |
-
-No usable picture yet: Shredder Drone, Sybarite.
 <!-- /shots -->
 
 ## State on 2026-12-25
 
-- **Models:** 36 of 38 shown in the last showcase run (never drawn: `bld_dais`, `sybarite`).
+- **Models:** 37 of 38 shown in the last showcase run (never drawn: `bld_dais`).
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 27 structures, 3 production buildings, 1 upgrade stages, 21 units of 7 kinds.
 - **Resource:** **Soul Essence** (in the Ork meter's slot; its levels work as the Ork meter's do). Earned only from enemies killed: model 0.2, vehicle 1.5, building 0.5, manned building 0.25, hero 4. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 52 of 70. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.

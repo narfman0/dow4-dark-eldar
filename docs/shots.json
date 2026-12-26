@@ -11,7 +11,7 @@
     ["great_beast", "Alpha Khymera"],
     ["slave", "Tormented Slaves"],
     ["warrior", "Kabalite Warriors"],
-    ["wych", "Wyches"],
+    ["wych", "Wyches", "bs4-dke"],
     ["trueborn", "Kabalite Trueborn"],
     ["incubus", "Incubi"],
     ["scourge", "Scourges", "rt4-dke"],
@@ -22,7 +22,9 @@
     ["reaver", "Reaver Jetbikes"],
     ["talos", "Talos"],
     ["raider", "Raider"],
-    ["dais", "Dais of Destruction"]
+    ["dais", "Dais of Destruction"],
+    ["sybarite", "Sybarite", "sf4-dke"],
+    ["drone", "Shredder Drone", "bs4-dke"]
   ],
   "buildings": [
     ["bld_hq", "Kabal Fortress"],
@@ -41,5 +43,5 @@
     ["bld_cover", "Blade Barricade"],
     ["bld_gate", "Kabal Gate"]
   ],
-  "missing": ["Shredder Drone", "Sybarite"]
+  "missing": []
 }
