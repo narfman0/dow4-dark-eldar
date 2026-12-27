@@ -1,0 +1,10 @@
+[
+  {"id": "blackheart", "name": "Black Heart", "primary": [20, 19, 37], "secondary": [192, 202, 205], "trim": [47, 46, 46]},
+  {"id": "allseeingeye", "name": "All-Seeing Eye", "primary": [28, 28, 28], "secondary": [128, 32, 0], "trim": [47, 46, 46]},
+  {"id": "bloodiedclaw", "name": "Bloodied Claw", "primary": [116, 29, 15], "secondary": [209, 215, 216], "trim": [41, 40, 40]},
+  {"id": "emasculators", "name": "Emasculators", "primary": [47, 47, 47], "secondary": [67, 2, 50], "trim": [139, 135, 135]},
+  {"id": "grief", "name": "Grief", "primary": [64, 98, 13], "secondary": [39, 39, 39], "trim": [39, 39, 39]},
+  {"id": "murder", "name": "Murder", "primary": [30, 30, 31], "secondary": [10, 9, 9], "trim": [56, 59, 67]},
+  {"id": "strife", "name": "Strife", "primary": [76, 58, 106], "secondary": [139, 14, 11], "trim": [35, 35, 35]},
+  {"id": "violation", "name": "Violation", "primary": [159, 6, 6], "secondary": [40, 42, 43], "trim": [178, 138, 9]}
+]
