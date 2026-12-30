@@ -44,6 +44,31 @@
       ],
       "height": 2.0
     },
+    "warrior_cannon": {
+      "source": "warrior_cannon",
+      "idle": [
+        "idle_1_splinter_cannon",
+        "idle_2_splinter_cannon",
+        "idle_3_splinter_cannon"
+      ],
+      "moveSpeed": 9,
+      "move": [
+        "move_sprifle"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_spcannon"
+      ],
+      "die": [
+        "die",
+        "die_2"
+      ],
+      "height": 2.0
+    },
     "wych": {
       "source": "wych",
       "idle": [
@@ -678,6 +703,8 @@
     "ork_shootaboy*": "warrior",
     "mod_ork_shootaboy*": "warrior",
     "dke_shootaboy*": "warrior",
+    "dke_wg_shootaboy_bigshoota*": "warrior_cannon",
+    "ork_shootaboy_bigshoota*": "warrior_cannon",
     "ork_choppaboy*": "wych",
     "mod_ork_choppaboy*": "wych",
     "dke_choppaboy*": "wych",
