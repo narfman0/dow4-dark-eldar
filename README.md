@@ -52,7 +52,7 @@ effects and sounds are stock.
 | Who | Ability |
 |---|---|
 | Tormented Slaves | Forced Labour: repairs vehicles and buildings, the only unit that does |
-| Kabalite Warriors | Plasma Grenades with the Sybarite |
+| Kabalite Warriors | Plasma Grenades with the Sybarite; the member bought with the splinter cannon carries it |
 | Wyches | **Combat Drugs** with their leader, the Hekatrix: 25 % faster, in walking and in attacks, for 10 s |
 | Scourges | Skyleap |
 | Incubi | **Perfect Stroke**: +25 % damage and more armour penetration for 8 s |
