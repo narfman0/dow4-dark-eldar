@@ -3,7 +3,20 @@
     "unit_dke_archon_name": "Archon",
     "unit_dke_succubus_name": "Succubus",
     "unit_dke_haemonculus_name": "Haemonculus",
-    "unit_dke_beastmaster_name": "Beastmaster"
+    "unit_dke_beastmaster_name": "Beastmaster",
+    "tooltip_ork_stratagem_container_content": "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.",
+    "rec_ork_build_banner_plain": "Build Soul Cages or kill enemies",
+    "rec_ork_dropzone": "Objective Available",
+    "res_dke_boost_waaagh_1_description": "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.",
+    "tooltip_abi_dke_bbosssquiguniq_battlecry_name": "Call of the Hunt",
+    "upg_dke_bbosssquiguniq_battlecry_title": "Call of the Hunt",
+    "tooltip_abi_dke_bbossuniq_global_offense_buff_name": "Lightning Dodge",
+    "ork_battlevoice_waaagh_threshold_early_1": "$speaker_ork_battlevoice$Their souls begin to flow!",
+    "ork_battlevoice_waaagh_threshold_mid_1": "$speaker_ork_battlevoice$Our essence grows!",
+    "ork_battlevoice_waaagh_threshold_late_1": "$speaker_ork_battlevoice$We are glutted with souls!",
+    "ork_bbosssquiguniq_action_upg_generatewaaagh_1": "$speaker_beastboss$Let them scream!",
+    "bdg_dke_gorkanaut_s1_role": "Super-Heavy Walker",
+    "unit_dke_gretchin_knife_default_role": "Utility Infantry"
   },
   "prefixes": {
     "unit_dke_gretchin": "Tormented Slaves",
@@ -215,132 +228,73 @@
     "abi_dke_warbossuniq_retreat_damage_buff": "Parting Cruelty",
     "abi_dke_wurrboybase_smite": "Baleblast",
     "abi_dke_wurrboybase_spawn_jaw": "Devouring Shadow",
-    "mod_dke_nob": "Sybarite"
+    "mod_dke_nob": "Sybarite",
+    "abi_dke_warbossuniq_attach_character": "Kabal Overlord",
+    "abi_dke_bbossuniq_attach_character": "Arena Champion",
+    "abi_dke_bbosssquiguniq_attach_character": "Pack Leader",
+    "abi_dke_warbossuniq_buff_hpregen": "Shared Cruelty",
+    "abi_dke_warbossuniq_rokdrop": "Dark Lance Barrage",
+    "upg_dke_stormboymoremodels": "More Scourges",
+    "res_dke_freebasic_speed_1": "Eager Raiders"
+  },
+  "weapons": {
+    "bigshoota": "Splinter Cannon",
+    "rokkit": "Heat Lance",
+    "megakannon": "Dark Lance",
+    "megablasta": "Haywire Blaster"
   },
   "words": [
-    [
-      "Beastboss on Squigosaur Squad",
-      "Beastmaster"
-    ],
-    [
-      "Beast Snagga Boyz Squad",
-      "Khymerae Pack"
-    ],
-    [
-      "Beastboss on Squigosaur",
-      "Beastmaster"
-    ],
-    [
-      "Shoota Boyz Squad",
-      "Kabalite Warriors"
-    ],
-    [
-      "Slugga Boyz Squad",
-      "Wyches"
-    ],
-    [
-      "Beast Snagga Boyz",
-      "Khymerae Pack"
-    ],
-    [
-      "Flash Gitz Squad",
-      "Kabalite Trueborn"
-    ],
-    [
-      "Beast Snagga Hut",
-      "Wych Cult Arena"
-    ],
-    [
-      "Gorkanaut Squad",
-      "Dais of Destruction"
-    ],
-    [
-      "Beastboss Squad",
-      "Succubus"
-    ],
-    [
-      "Listenin' Shack",
-      "Dark Tower"
-    ],
-    [
-      "Mekboy Workshop",
-      "Slave Chamber"
-    ],
-    [
-      "Gretchin Squad",
-      "Tormented Slaves"
-    ],
-    [
-      "Mega Bossbunka",
-      "Kabal Fortress"
-    ],
-    [
-      "Waaagh! Banner",
-      "Soul Cage"
-    ],
-    [
-      "Bomb Squig Pen",
-      "Beast Pens"
-    ],
-    [
-      "Warboss Squad",
-      "Archon"
-    ],
-    [
-      "Shoota Boyz",
-      "Kabalite Warriors"
-    ],
-    [
-      "Slugga Boyz",
-      "Wyches"
-    ],
-    [
-      "Flash Gitz",
-      "Kabalite Trueborn"
-    ],
-    [
-      "Scrap 'Eap",
-      "Skimmer Shop"
-    ],
-    [
-      "Gorkanaut",
-      "Dais of Destruction"
-    ],
-    [
-      "Beastboss",
-      "Succubus"
-    ],
-    [
-      "Boyz Fort",
-      "Hall of Blood"
-    ],
-    [
-      "Gretchin",
-      "Tormented Slaves"
-    ],
-    [
-      "WAAAGH!",
-      "Power from Pain"
-    ],
-    [
-      "Waaagh!",
-      "Power from Pain"
-    ],
-    [
-      "Warboss",
-      "Archon"
-    ],
-    [
-      "Mek Gun",
-      "Dark Lance Emplacement"
-    ],
-    [
-      "Orks",
-      "Dark Eldar"
-    ],
-    [
-      "Ork",
-      "Dark Eldar"
-    ]
+    ["Increase Waaagh! gain for units in range for a duration", "Works on enemies in range"],
+    ["The Squigosaur attempts to devour target unit", "The Beastmaster's pack savages target unit"],
+    ["damage dealt and Waaagh! gain for units", "damage dealt by units"],
+    ["maximum HP, Waaagh! gain, XP gain", "maximum HP, XP gain"],
+    ["Drop a rok from orbit on", "Call a dark lance barrage down on"],
+    ["Beastboss on Squigosaur", "Beastmaster"],
+    ["Beast Snagga units", "Khymerae and Reaver Jetbikes"],
+    ["Kustom Mega-kannon", "Dark Lance"],
+    ["Kustom Mega-blasta", "Haywire Blaster"],
+    ["Kustom Mega-Blasta", "Haywire Blaster"],
+    ["Beast Snagga Boyz", "Khymerae Pack"],
+    ["Beastchoppa Swing", "Whirling Blades"],
+    ["Beast Snagga Hut", "Wych Cult Arena"],
+    ["Bomb Squig Horde", "Shredder Drone"],
+    ["Listenin' Shack", "Dark Tower"],
+    ["Mekboy Workshop", "Slave Chamber"],
+    ["Throw Stikkbomb", "Plasma Grenades"],
+    ["hail of bullets", "hail of splinters"],
+    ["Mega Bossbunka", "Kabal Fortress"],
+    ["Waaagh! Banner", "Soul Cage"],
+    ["Bomb Squig Pen", "Beast Pens"],
+    ["Rokkit Launcha", "Heat Lance"],
+    ["Beast Snaggas", "Khymerae"],
+    ["Drop a rok on", "Call a dark lance barrage down on"],
+    ["Squighog Boyz", "Reaver Jetbikes"],
+    ["Shoota Boyz", "Kabalite Warriors"],
+    ["Slugga Boyz", "Wyches"],
+    ["Flash Gitz", "Kabalite Trueborn"],
+    ["Scrap 'Eap", "Skimmer Shop"],
+    ["Bomb Squig", "Shredder Drone"],
+    ["Eat Dakka!", "Splinter Storm"],
+    ["Deff Dread", "Talos"],
+    ["Squigosaur", "Alpha Khymera"],
+    ["Big Shoota", "Splinter Cannon"],
+    ["Boyz Forts", "Halls of Blood"],
+    ["Gorkanaut", "Dais of Destruction"],
+    ["Beastboss", "Succubus"],
+    ["Boyz Fort", "Hall of Blood"],
+    ["Stormboyz", "Scourges"],
+    ["Deffkopta", "Hellions"],
+    ["Gretchin", "Tormented Slaves"],
+    ["Meganobz", "Incubi"],
+    ["Gunwagon", "Raider"],
+    ["Buzzsnap", "Haemonculus"],
+    ["Generata", "Plasma Generator"],
+    ["Warboss", "Archon"],
+    ["Mek Gun", "Dark Lance Emplacement"],
+    ["Wurrboy", "Mandrakes"],
+    ["Mekboy", "Wracks"],
+    ["Cuvva", "Blade Barricade"],
+    ["Orks", "Dark Eldar"],
+    ["Ork", "Dark Eldar"]
   ]
 }
