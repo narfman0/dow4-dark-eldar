@@ -35,13 +35,20 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Mandrake | `unit_ork_wurrboy*` |
 | Talos | `unit_ork_deffdread*` |
 | Hellions | `unit_ork_deffkopta*` |
-| Raider | `unit_ork_gunwagon*` |
+| Raider (carries one squad) | `unit_ork_gunwagon*` |
 | Dais of Destruction | `unit_ork_gorkanaut*` |
 | Archon | `unit_ork_warbossuniq*` |
 | Succubus | `unit_ork_bbossuniq*` |
 | Haemonculus | `unit_ork_wurrboyuniq*` |
 | Beastmaster | `unit_ork_bbosssquiguniq*` |
 | Alpha Khymera | `unit_ork_alphasquiguniq*` |
+
+## Transports
+
+Not in 0.6.0. The Raider carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. Vehicles, walkers, Reaver Jetbikes, Hellions, the Khymerae and their Alpha, Shredder Drones and the Devouring Shadow stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
