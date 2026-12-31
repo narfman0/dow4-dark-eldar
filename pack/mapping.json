@@ -334,7 +334,19 @@
             "talos_turret_vert"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_skorcha_L_01": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_skorcha_R_01": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_kustommegablasta_L": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_kustommegablasta_R": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_rokkit_L_01": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_rokkit_L_02": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_rokkit_R_01": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_rokkit_R_02": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_bigshoota_L": ["talos_turret_fire", -0.03912, 4.48, 1.141],
+        "eff_bigshoota_R": ["talos_turret_fire", -0.03912, 4.48, 1.141]
+      }
     },
     "hellion": {
       "source": "hellion",
@@ -359,7 +371,16 @@
         "die",
         "die_2"
       ],
-      "height": 2.6
+      "height": 2.6,
+      "muzzle": {
+        "aim_target": ["hln_aim_fire_r", 0.6343, 1.008, 0.8613],
+        "eff_rokkit_01": ["hln_aim_fire_r", 0.6343, 1.008, 0.8613],
+        "eff_rokkit_02": ["hln_aim_fire_l", -0.64, 1.008, 0.8613],
+        "eff_rokkit_03": ["hln_aim_fire_r", 0.6343, 1.008, 0.8613],
+        "eff_rokkit_04": ["hln_aim_fire_l", -0.64, 1.008, 0.8613],
+        "eff_rokkit_05": ["hln_aim_fire_r", 0.6343, 1.008, 0.8613],
+        "eff_rokkit_06": ["hln_aim_fire_l", -0.64, 1.008, 0.8613]
+      }
     },
     "raider": {
       "source": "raider",
@@ -386,7 +407,16 @@
             "raider_turret_vert"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_kannon": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_mounted_bigshoota": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_L_bigshoota": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_R_bigshoota": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_lobba_gun": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_bigshoota": ["raider_turret_fire", -0.0003808, 2.759, 4.026],
+        "eff_zzapgun": ["raider_turret_fire", -0.0003808, 2.759, 4.026]
+      }
     },
     "dais": {
       "source": "dais",
@@ -425,7 +455,24 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_skorcha": ["raider_turret_front_fire", -0.000476, 3.579, 4.472],
+        "eff_weapon_twinBigShoota_01": ["raider_turret_right_fire", 1.308, 2.871, 2.067],
+        "eff_weapon_twinBigShoota_02": ["raider_turret_right_fire", 1.308, 2.871, 2.067],
+        "eff_weapon_twinBigShoota_03": ["raider_turret_right_fire", 1.308, 2.871, 2.067],
+        "eff_weapon_twinBigShoota_04": ["raider_turret_right_fire", 1.308, 2.871, 2.067],
+        "eff_weapon_gatling1": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_gatling2": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_gatling3": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_gatling4": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_gatling5": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_gatling6": ["raider_turret_left_fire", -1.309, 2.871, 2.067],
+        "eff_weapon_rokkitLauncha_01": ["raider_turret_front_fire", -0.000476, 3.579, 4.472],
+        "eff_weapon_rokkitLauncha_02": ["raider_turret_front_fire", -0.000476, 3.579, 4.472],
+        "eff_weapon_rokkitLauncha_03": ["raider_turret_front_fire", -0.000476, 3.579, 4.472],
+        "eff_weapon_rokkitLauncha_04": ["raider_turret_front_fire", -0.000476, 3.579, 4.472]
+      }
     },
     "archon": {
       "source": "archon",
@@ -523,7 +570,10 @@
         "die_1",
         "die_2"
       ],
-      "height": 2.3
+      "height": 2.3,
+      "muzzle": {
+        "eff_bigkustomshoota": ["bip01 r hand", 0.357, 1.398, 0.8362]
+      }
     },
     "great_beast": {
       "source": "great_beast",
