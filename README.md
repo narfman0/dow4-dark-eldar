@@ -45,7 +45,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 
 ## Transports
 
-Not in 0.6.0. The Raider carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Raider carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Reaver Jetbikes, Hellions, the Khymerae and their Alpha, Shredder Drones and the Devouring Shadow stay outside. The computer player
 does not load its transports.
