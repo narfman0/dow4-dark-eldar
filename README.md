@@ -45,7 +45,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 
 ## Abilities
 
-*On `main`, not in a release yet; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the Dark Eldar, and the
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Every unit has abilities that fit the Dark Eldar, and the
 computer player uses them too. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their
 effects and sounds are stock.
 
