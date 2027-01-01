@@ -1,0 +1,42 @@
+{
+  // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
+  "shots": [
+    { "note": "splinter weapons: thin green darts, no muzzle fire", "gun": ["weapon_pistol_slugga", "weapon_pistol_bigslugga", "weapon_pistol_grotpistol", "weapon_pistol_snazzgun", "weapon_rifle_*shoota", "weapon_gatling_bulletstorm"], "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#50ff60" },
+    { "note": "dark lances", "gun": "weapon_beam_zzapgun", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#a848ff" },
+    { "note": "cannons and rockets that fly: no muzzle fire", "gun": ["weapon_cannon_*", "weapon_grenade_*"], "flash": false },
+    { "note": "liquifier: green flames", "gun": "weapon_flamethrower_*", "colour": "#60ff40 whites=1" }
+  ],
+  "flying": [
+    { "note": "disintegrators and what the raider throws: violet balls", "what": ["prjctl_ork_*rokkit*", "prjctl_ork_gunwagon_*", "prjctl_ork_*thumpgun"], "like": "prjctl_ork_mekgun_kustommegakannon", "colour": "#a848ff", "size": 0.6 },
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#a848ff" }
+  ],
+  "blasts": [
+    { "what": ["*aoe_prjctl_ork_*rokkit*", "*aoe_prjctl_ork_gunwagon_*", "*aoe_prjctl_ork_*thumpgun"], "effect": "0f94923c3723ebe45872e6f489df78e8", "colour": "#a848ff", "form": "size=0.35 speed=0.35 light=0" },
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#a848ff" }
+  ],
+  "bursts": [
+    { "note": "gathering the bolt", "effect": "d2e045ca1555e3549be517014ee7e39a", "colour": "#a848ff" },
+    { "note": "gathering the bolt", "effect": "96eee940fa68ec942ba523fdf8ac7cf3", "colour": "#a848ff" }
+  ],
+  "glow": [
+    { "for": ["abi_dke_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#a848ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
+  ],
+  "damage": [
+    { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["raider"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.42 speed=1.8 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.2, 0.8, -1.5]] },
+    { "for": ["raider"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.32 speed=1.6 life=1.5 rate=0.4 trail", "at": [[0.3, 0.75, -1.0]] },
+    { "for": ["dais"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.5 speed=1.9 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.3, 0.85, -1.6]] },
+    { "for": ["dais"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.36 speed=1.7 life=1.5 rate=0.4 trail", "at": [[0.5, 0.75, -1.3]] },
+    { "for": ["talos"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.24 speed=1.7 life=1.6 rate=0.55 grey=3 trail", "at": [[0, 0.95, -0.8]] },
+    { "for": ["talos"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
+    { "for": ["hellion"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.18 speed=1.6 life=1.6 rate=0.5 grey=3 trail", "at": [[0, 0.8, -0.8]] },
+    { "for": ["raider"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.3, 0.7, -1.1]] },
+    { "for": ["dais"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.3, "at": [[0.5, 0.7, -1.0]] },
+    { "for": ["talos"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ],
+  "engine": [
+    { "for": ["raider", "dais"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#50ff60 light=0.6", "size": 1.1, "at": [[0, 0.05, 1], [0, 0.05, -1.5]] },
+    { "for": ["raider", "dais"], "effect": "ac7a7940d2ca22a4d9b431f22d308306" },
+    { "for": ["hellion"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#50ff60 light=0.6", "size": 0.45, "at": [[0, 0.1, 0]] }
+  ]
+}
