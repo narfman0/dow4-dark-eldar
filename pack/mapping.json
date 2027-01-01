@@ -126,6 +126,7 @@
       "move": [
         "move_spcannon"
       ],
+      "jump": ["jump_start", "jump_climb", "jump_descend", "jump_land"],
       "melee": [
         "melee_1",
         "melee_2",
