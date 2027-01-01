@@ -2,7 +2,7 @@
   // What the pack's units show in place of the Orks' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
     { "note": "splinter weapons: thin green darts, no muzzle fire", "gun": ["weapon_pistol_slugga", "weapon_pistol_bigslugga", "weapon_pistol_grotpistol", "weapon_pistol_snazzgun", "weapon_rifle_*shoota", "weapon_gatling_bulletstorm"], "like": "weapon_plasma_gun_Imp", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#50ff60", "light": 0 },
-    { "note": "dark lances", "gun": "weapon_beam_zzapgun", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#a848ff", "light": 0 },
+    { "note": "dark lances", "gun": "weapon_beam_zzapgun", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_eyezofmork", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#a848ff", "light": 0 },
     { "note": "cannons and rockets that fly: no muzzle fire", "gun": ["weapon_cannon_*", "weapon_grenade_*"], "flash": false, "light": 0 },
     { "note": "liquifier: green flames", "gun": "weapon_flamethrower_*", "colour": "#60ff40 whites=1", "light": 0 }
   ],
