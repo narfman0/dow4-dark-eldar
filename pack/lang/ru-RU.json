@@ -254,7 +254,9 @@
   "Listening Post 2": "Пост прослушивания 2",
   "Listening Post 3": "Пост прослушивания 3",
   "Cover": "Укрытие",
-  "Gate": "Ворота"
+  "Gate": "Ворота",
+  "Apex Beast": "Высший зверь",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Огромная прочность.</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

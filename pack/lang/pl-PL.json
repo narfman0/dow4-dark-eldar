@@ -254,7 +254,9 @@
   "Listening Post 2": "Posterunek Nasłuchowy 2",
   "Listening Post 3": "Posterunek Nasłuchowy 3",
   "Cover": "Osłona",
-  "Gate": "Wrota"
+  "Gate": "Wrota",
+  "Apex Beast": "Alfa Bestia",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

@@ -254,7 +254,9 @@
   "Listening Post 2": "Dinleme Karakolu 2",
   "Listening Post 3": "Dinleme Karakolu 3",
   "Cover": "Siper",
-  "Gate": "Geçit"
+  "Gate": "Geçit",
+  "Apex Beast": "Uç Yaratık",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Çok dayanıklı</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

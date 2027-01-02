@@ -254,7 +254,9 @@
   "Listening Post 2": "監聽站 2",
   "Listening Post 3": "監聽站 3",
   "Cover": "掩體",
-  "Gate": "大門"
+  "Gate": "大門",
+  "Apex Beast": "頂級野獸",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>耐力極高</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

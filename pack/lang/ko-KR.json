@@ -254,7 +254,9 @@
   "Listening Post 2": "청음 초소 2",
   "Listening Post 3": "청음 초소 3",
   "Cover": "엄폐물",
-  "Gate": "관문"
+  "Gate": "관문",
+  "Apex Beast": "최상위 야수",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>내구도 매우 높음</indent>"
  },
  "borrowed": {
   "bdg_ork_banner_s1_description": [

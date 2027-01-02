@@ -19,12 +19,21 @@
       "donor": "unit_ork_bbosssquiguniq_default"
     }
   ],
+  "extra": {
+    "unit_dke_alpha_khymera": { "donor": "unit_ork_squighogboy_standard_default", "card": "great_beast", "squad": 0.34, "hp": 6, "armor": 3, "damage": 3.2, "ap": 3, "population": 7, "upkeep": 32, "limit": 1, "boards": false }
+  },
+  "offers": [
+    { "at": "bdg_ork_production2", "like": "unit_ork_squighogboy_standard_default", "unit": "unit_dke_alpha_khymera", "price": [400, 40], "time": 25, "rating": 14 }
+  ],
+  "drop": {
+    "unit_dke_alpha_khymera": ["*"]
+  },
   "abilities": {
     "abi_dke_combat_drugs": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_ork_choppaboy"], "by": "upg_ork_boy_nob", "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.25}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.25]] },
     "abi_ork_general_grenade_throw": { "take": ["unit_ork_choppaboy"] },
     "abi_dke_perfect_stroke": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_ork_meganob"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
     "abi_dke_lance_volley": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_ork_flashgitz"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0.35} },
-    "abi_dke_pounce": { "like": "abi_ork_stormboy_rocketjump", "give": ["unit_ork_beastboy"], "range": 25, "cooldown": 35 },
+    "abi_dke_pounce": { "like": "abi_ork_stormboy_rocketjump", "give": ["unit_ork_beastboy", "unit_dke_alpha_khymera"], "range": 25, "cooldown": 35 },
     "abi_ork_squighogboy_stikka_throw": { "like": "abi_ork_gorkanaut_charge", "range": 40, "cooldown": 30, "damage": 0.2 },
     "abi_ork_mekboy_repair": { "like": "abi_spm_termcptuniq_offense_debuff", "radius": 25, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]], "auto": "aoe_damage_owner_center" },
     "abi_ork_wurrboybase_spawn_jaw": { "like": "abi_nec_deathmark_teleportjump", "range": 45, "cooldown": 40, "auto": "general_charge" },

@@ -1,5 +1,8 @@
 {
   "names": {
+    "unit_dke_alpha_khymera_name": "Alpha Khymera",
+    "unit_dke_alpha_khymera_role": "Apex Beast",
+    "unit_dke_alpha_khymera_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Very high durability</indent>",
     "unit_dke_choppaboy_choppa_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>",
     "unit_dke_shootaboy_shoota_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>",
     "res_dke_gretchin_repair_1_description": "Increases repair speed for Tormented Slaves.",

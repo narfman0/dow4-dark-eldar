@@ -41,7 +41,7 @@ skirmish lobby, playing on the Orks rules. Single-player skirmish only.
 | Succubus | `unit_ork_bbossuniq*` |
 | Haemonculus | `unit_ork_wurrboyuniq*` |
 | Beastmaster | `unit_ork_bbosssquiguniq*` |
-| Alpha Khymera | `unit_ork_alphasquiguniq*` |
+| Alpha Khymera | none: a unit of its own on `unit_ork_squighogboy*`, from the Wych Cult Arena for 400 requisition and 40 power, one at a time |
 
 ## Transports
 
@@ -63,7 +63,7 @@ computer player uses them too. They are built from abilities of the stock game (
 | Scourges | Skyleap |
 | Incubi | **Perfect Stroke**: +25 % damage and more armour penetration for 8 s |
 | Kabalite Trueborn | **Lance Volley**: 35 % faster fire for 8 s |
-| Khymerae Pack | **Pounce**: a jump of up to 25 m onto the enemy |
+| Khymerae Pack, Alpha Khymera | **Pounce**: a jump of up to 25 m onto the enemy |
 | Reaver Jetbikes | **Razor Pass**: a charge of up to 40 m through the enemy, knocks him down |
 | Wrack | **Paralysing Vapours**: enemies within 25 m are slower and deal less damage for 8 s |
 | Mandrake | **Shadow Step**: gone, and there again within 45 m |
