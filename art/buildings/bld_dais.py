@@ -294,7 +294,7 @@ with K.on("raider_hull"):
         slab(K, [(2.30, 3.05), (2.34, 3.90), (2.16, 4.40), (2.36, 4.52), (2.70, 4.34), (2.66, 3.95), (2.72, 3.40), (2.78, 3.05)], .42, "plum", .04)
         slab(K, [(2.40, 3.30), (2.44, 3.92), (2.32, 4.32), (2.42, 4.38), (2.60, 4.24), (2.56, 3.92), (2.62, 3.30)], .48, "bronze", .02)
     K.box((0, 2.56, 4.46), (.30, .20, .03), "violet", 0, rx(-28)); K.box((0, 2.56, 4.475), (.20, .06, .03), "core", 0, rx(-28))
-    with K.at(T(0, 3.44, 3.98)):
+    with K.group("crew_pilot", at=(.70, .76), way="put"), K.at(T(0, 3.44, 3.98)):
         pilot(K)
     count("pilot")
 
@@ -323,16 +323,16 @@ with K.on("raider_hull"):
     count("throne")
 
     # ---- crew that stands on the hull ------------------------------------------------------------------------------------------------------------------
-    with K.at(T(0, .86, 3.20)):
+    with K.group("crew_lord", at=(.90, .97), way="put"), K.at(T(0, .86, 3.20)):
         lord(K)
     count("lord")
     for s in (-1, 1):
-        with K.at(T(s * 1.10, 2.02, 2.16)):
+        with K.group(f"crew_incubus{s}", at=(.84 + .02 * s, .91 + .02 * s), way="put"), K.at(T(s * 1.10, 2.02, 2.16)):
             incubus(K, s)
     count("incubi")
-    with K.at(T(.42, -.34, 3.06), rz(180)):
+    with K.group("crew_captives", at=(.78, .84), way="put"), K.at(T(.42, -.34, 3.06), rz(180)):
         captive(K, "blond", True)
-    with K.at(T(-.42, -.34, 3.06), rz(180)):
+    with K.group("crew_captives", at=(.78, .84), way="put"), K.at(T(-.42, -.34, 3.06), rz(180)):
         captive(K, "hair", False)
     count("captives")
 
@@ -347,7 +347,7 @@ def gun(yaw, pitch, at, foot, length, gy, column=False):
             K.revolve([(.14, z), (.14, z + .05), (.09, z + .10), (.065, z + .16), (.065, -.30), (.11, -.26, "steel"), (.11, -.18, "steel"), (.07, -.14)], "iron", 9)
         for s in (-1, 1):                                       # fork
             K.loft([[(s * x, -y, zz), (s * x, y, zz), (s * (x + .05), y * .8, zz), (s * (x + .05), -y * .8, zz)] for x, y, zz in ((.02, .10, -.24), (.13, .11, -.12), (.145, .07, .10))], "steel")
-        with K.at(T(0, gy, foot - at[2])):
+        with K.group("crew_" + yaw.split("_")[2], at=(.74, .80), way="put"), K.at(T(0, gy, foot - at[2])):
             gunner(K)
     with K.on(pitch), K.at(T(*at)):
         L = length
