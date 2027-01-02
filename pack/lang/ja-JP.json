@@ -46,7 +46,7 @@
   "Dark Eldar nearby take less damage.": "周囲のダークエルダーの被ダメージが減少する",
   "Loose the Pack": "群れを放て",
   "Call a Khymerae Pack to the Commander's side.": "司令官のもとにカイメラの群れを呼び寄せる",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>敵陣を突き抜けて突撃する</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>敵陣を突き抜ける</indent>",
   "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>周囲の敵を弱体化させる</indent>\n• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>中程度の耐久力</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>姿を消して再び現れる</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>味方の痛みを鈍らせる</indent>",
@@ -593,9 +593,21 @@
    "7746ca4f",
    "アルファ・カイメラ"
   ],
+  "unit_ork_alphasquiguniq_default_role": [
+   "4eafe1a3",
+   "頂点の獣"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>機動力に優れた散兵</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>味方を強化する</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "03523484",
    "ビーストマスター"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>機動力に優れた散兵</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>味方を強化する</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "03523484",
@@ -609,9 +621,17 @@
    "03523484",
    "ビーストマスター"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>機動力に優れた散兵</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>味方を強化する</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "03523484",
    "ビーストマスター"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>容赦のない万能ユニット</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "411c418c",
@@ -633,6 +653,10 @@
    "e14c0cfc",
    "ウィッチ"
   ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>中程度の耐久力</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "69ac8a73",
    "タロス"
@@ -640,6 +664,10 @@
   "unit_ork_deffdread_megablasta_name": [
    "69ac8a73",
    "タロス"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>中程度の耐久力</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "69ac8a73",
@@ -653,13 +681,25 @@
    "69ac8a73",
    "タロス"
   ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>障害物をほぼ無視する</indent>"
+  ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "d2e40113",
    "ヘリオン"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>近接攻撃は大の苦手</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "6c24e878",
    "カバライト・トゥルーボーン"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "109204b9",
@@ -681,9 +721,17 @@
    "533188f0",
    "レイダー"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "533188f0",
    "レイダー"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "3dc2ef6c",
@@ -713,17 +761,33 @@
    "8e00f0c5",
    "ダークエルダーの死体"
   ],
+  "unit_ork_warbossuniq_default_description": [
+   "095650ac",
+   "• <indent=3%>頑丈な近接ユニット</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>安全な場所へテレポート</indent>"
+  ],
   "unit_ork_warbossuniq_default_name": [
    "2e1a5c49",
    "アーコン"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_description": [
+   "095650ac",
+   "• <indent=3%>頑丈な近接ユニット</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>安全な場所へテレポート</indent>"
   ],
   "unit_ork_warbossuniq_kustommegablasta_name": [
    "2e1a5c49",
    "アーコン"
   ],
+  "unit_ork_warbossuniq_shokkrifle_description": [
+   "095650ac",
+   "• <indent=3%>頑丈な近接ユニット</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>安全な場所へテレポート</indent>"
+  ],
   "unit_ork_warbossuniq_shokkrifle_name": [
    "2e1a5c49",
    "アーコン"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_description": [
+   "095650ac",
+   "• <indent=3%>頑丈な近接ユニット</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>安全な場所へテレポート</indent>"
   ],
   "unit_ork_warbossuniq_twinbigshoota_name": [
    "2e1a5c49",

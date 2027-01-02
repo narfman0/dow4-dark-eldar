@@ -12,7 +12,7 @@
   "Drives the beast packs on foot.": "Mène à pied les meutes de bêtes.",
   "Soul Essence": "Essence d'âme",
   "Torn from the dying: every enemy your raiders kill feeds it.": "Arrachée aux mourants : chaque ennemi tué par vos pillards la nourrit.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit à pleine Essence</indent>",
   "Increases repair speed for Tormented Slaves.": "Augmente la vitesse de réparation des Esclaves Tourmentés.",
   "Combat Drugs": "Drogues de combat",
   "Moves and attacks faster for a duration.": "Augmente temporairement la vitesse de déplacement et d'attaque.",
@@ -46,17 +46,17 @@
   "Dark Eldar nearby take less damage.": "Réduit les dégâts subis par les Eldars Noirs proches.",
   "Loose the Pack": "Lâchez la meute",
   "Call a Khymerae Pack to the Commander's side.": "Appelle une Meute de Khymères aux côtés du commandant.",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Charge à travers les ennemis</indent>",
-  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Affaiblit les ennemis proches</indent>\n• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Durabilité moyenne</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Peut disparaître et réapparaître</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Atténue la douleur des alliés</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Fonce dans l'ennemi</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Affaiblit les ennemis proches</indent>\n• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Durabilité moyenne</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Disparaît et réapparaît</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Atténue la douleur des alliés</indent>",
   "Shadow Infantry": "Infanterie de l'ombre",
   "Flesh-Sculptor": "Sculpteur de chair",
   "Explosive Drones": "Drones explosifs",
   "All-Purpose Pain Engine": "Engin de douleur polyvalent",
-  "Melee Pain Engine": "Engin de douleur au corps-à-corps",
-  "Anti-Armour Pain Engine": "Engin de douleur anti-armure",
-  "Anti-Infantry Pain Engine": "Engin de douleur anti-infanterie",
+  "Melee Pain Engine": "Engin de mêlée",
+  "Anti-Armour Pain Engine": "Engin anti-armure",
+  "Anti-Infantry Pain Engine": "Engin anti-infanterie",
   "Super-Heavy Skimmer": "Antigrav très lourd",
   "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Les stratagèmes des Eldars Noirs se déverrouillent à mesure que l'Essence d'âme augmente. Chaque ennemi tué par vos pillards en rapporte, tout comme la construction de Cages à âmes.",
   "Build Soul Cages or kill enemies": "Construisez des Cages à âmes ou tuez des ennemis",
@@ -335,7 +335,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "268afcd8",
-   "• <indent=3%>Déploie des Drones Lacérateurs</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Temps de recharge élevé</indent>"
+   "• <indent=3%>Déploie des Drones Lacérateurs</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Temps de recharge élevé</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "ef801403",
@@ -589,13 +589,25 @@
    "3c936eea",
    "Déploie une unité de Motojets Reavers à l'emplacement ciblé."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Durabilité très élevée</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "7746ca4f",
    "Khymère Alpha"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Escarmoucheur mobile</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Renforce les alliés</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "03523484",
    "Belluaire"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Escarmoucheur mobile</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Renforce les alliés</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "03523484",
@@ -609,17 +621,33 @@
    "03523484",
    "Belluaire"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Escarmoucheur mobile</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Renforce les alliés</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "03523484",
    "Belluaire"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Brute polyvalente</indent>\n• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Renforce les alliés</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "411c418c",
    "Succube"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Durabilité moyenne</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "1e840639",
    "Meute de Khymères"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Explose au contact</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "387b8248",
@@ -627,63 +655,127 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "186b0745",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "e14c0cfc",
    "Cérastes"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Durabilité moyenne</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité moyenne</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité moyenne</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Durabilité moyenne</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Durabilité moyenne</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Ignore bien des obstacles</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "d2e40113",
    "Hellions"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Faible en mêlée</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "6c24e878",
    "Kabalites Vrais-Nés"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_role": [
+   "f7c288c1",
+   "Infanterie anti-char"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "109204b9",
    "Dais de la Destruction"
   ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Peut réparer</indent>\n• <indent=3%>Peu efficace au combat</indent>\n• <indent=3%>Durabilité très faible</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "781d55ed",
    "Esclaves Tourmentés"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Peut réparer</indent>\n• <indent=3%>Peu efficace au combat</indent>\n• <indent=3%>Durabilité très faible</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "781d55ed",
    "Esclaves Tourmentés"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité élevée</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "533188f0",
    "Raider"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Durabilité élevée</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "533188f0",
    "Raider"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Durabilité élevée</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "533188f0",
    "Raider"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité élevée</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "3dc2ef6c",
@@ -695,7 +787,7 @@
   ],
   "unit_ork_shootaboy_shoota_default_description": [
    "186b0745",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "88130f40",
@@ -705,6 +797,14 @@
    "6e640c5d",
    "Motojets Reavers"
   ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>"
+  ],
   "unit_ork_stormboy_choppa_default_name": [
    "592a9e5c",
    "Fléaux"
@@ -713,17 +813,33 @@
    "8e00f0c5",
    "Cadavre d'Eldar Noir"
   ],
+  "unit_ork_warbossuniq_default_description": [
+   "095650ac",
+   "• <indent=3%>Bagarreur très durable</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Se téléporte à l'abri</indent>"
+  ],
   "unit_ork_warbossuniq_default_name": [
    "2e1a5c49",
    "Voïvode"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_description": [
+   "095650ac",
+   "• <indent=3%>Bagarreur très durable</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Se téléporte à l'abri</indent>"
   ],
   "unit_ork_warbossuniq_kustommegablasta_name": [
    "2e1a5c49",
    "Voïvode"
   ],
+  "unit_ork_warbossuniq_shokkrifle_description": [
+   "095650ac",
+   "• <indent=3%>Bagarreur très durable</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Se téléporte à l'abri</indent>"
+  ],
   "unit_ork_warbossuniq_shokkrifle_name": [
    "2e1a5c49",
    "Voïvode"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_description": [
+   "095650ac",
+   "• <indent=3%>Bagarreur très durable</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Se téléporte à l'abri</indent>"
   ],
   "unit_ork_warbossuniq_twinbigshoota_name": [
    "2e1a5c49",
@@ -839,7 +955,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "b7fedc8e",
-   "• <indent=3%>Améliore les armes par défaut</indent>\n• <indent=3%>Excelle contre l'infanterie</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tempête d'éclats</b></indent>"
+   "• <indent=3%>Améliore les armes par défaut</indent>\n• <indent=3%>Excelle : infanterie</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tempête d'éclats</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "518875ea",

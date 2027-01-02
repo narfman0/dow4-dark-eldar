@@ -12,7 +12,7 @@
   "Drives the beast packs on foot.": "Canavar sürülerini yaya olarak güder.",
   "Soul Essence": "Ruh Özü",
   "Torn from the dying: every enemy your raiders kill feeds it.": "Ölenlerden koparılır: Akıncılarının öldürdüğü her düşman onu besler.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü doluyken bedelsizdir</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Ruh Özü doluyken bedava</indent>",
   "Increases repair speed for Tormented Slaves.": "Azap Çeken Kölelerin onarım hızını artırır.",
   "Combat Drugs": "Savaş İlaçları",
   "Moves and attacks faster for a duration.": "Bir süreliğine daha hızlı hareket eder ve saldırır.",
@@ -46,10 +46,10 @@
   "Dark Eldar nearby take less damage.": "Yakındaki Kara Eldarlar daha az hasar alır.",
   "Loose the Pack": "Sürüyü Sal",
   "Call a Khymerae Pack to the Commander's side.": "Komutan'ın yanına bir Khymera Sürüsü çağırır.",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Düşmanların arasından hücum eder</indent>",
-  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Yakındaki düşmanları zayıflatır</indent>\n• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Orta seviye dayanıklılığa sahiptir</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Gözden kaybolup yeniden belirebilir</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Müttefiklerin acısını dindirir</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Düşmanı yarıp geçer</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Düşmanları zayıflatır</indent>\n• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Kaybolup yeniden belirir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Müttefiklerin acısını dindirir</indent>",
   "Shadow Infantry": "Gölge Piyadesi",
   "Flesh-Sculptor": "Et Heykeltıraşı",
   "Explosive Drones": "Patlayan Dronlar",
@@ -259,7 +259,7 @@
  "borrowed": {
   "bdg_ork_banner_s1_description": [
    "72677e3e",
-   "• <indent=3%>İnşa edilince Ruh Özünü artırır</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>İnşa edilince Ruh Özünü artırır</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "bdg_ork_banner_s1_name": [
    "52618b0e",
@@ -335,7 +335,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "268afcd8",
-   "• <indent=3%>Doğrayıcı Dronlar konuşlandırır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
+   "• <indent=3%>Doğrayıcı Dronlar konuşlandırır</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "ef801403",
@@ -589,13 +589,25 @@
    "3c936eea",
    "Hedef konuma bir Talancı Jet Motosikleti birimi konuşlandır."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "7746ca4f",
    "Alfa Khymera"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "03523484",
    "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "03523484",
@@ -609,17 +621,33 @@
    "03523484",
    "Canavar Terbiyecisi"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Hareketli çatışmacıdır</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "03523484",
    "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Acımasız ve çok yönlü</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "411c418c",
    "Sukkubus"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "1e840639",
    "Khymera Sürüsü"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Temasta patlar</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "387b8248",
@@ -627,63 +655,123 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "186b0745",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "e14c0cfc",
    "Cadılar"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Orta dayanıklılık</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Çoğu engeli umursamaz</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "d2e40113",
    "Zebaniler"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yakın dövüşte zayıf</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "6c24e878",
    "Kabal Asildoğanları"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "109204b9",
    "Yıkım Kürsüsü"
   ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Savaşta etkisiz</indent>\n• <indent=3%>Çok düşük dayanıklılık</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "781d55ed",
    "Azap Çeken Köleler"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Savaşta etkisiz</indent>\n• <indent=3%>Çok düşük dayanıklılık</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "781d55ed",
    "Azap Çeken Köleler"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "533188f0",
    "Baskıncı"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "533188f0",
    "Baskıncı"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "533188f0",
    "Baskıncı"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "3dc2ef6c",
@@ -695,7 +783,7 @@
   ],
   "unit_ork_shootaboy_shoota_default_description": [
    "186b0745",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "88130f40",
@@ -705,6 +793,14 @@
    "6e640c5d",
    "Talancı Jet Motosikletleri"
   ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
+  ],
   "unit_ork_stormboy_choppa_default_name": [
    "592a9e5c",
    "Musibetler"
@@ -713,17 +809,33 @@
    "8e00f0c5",
    "Kara Eldar Cesedi"
   ],
+  "unit_ork_warbossuniq_default_description": [
+   "095650ac",
+   "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Güvenli yere ışınlanır</indent>"
+  ],
   "unit_ork_warbossuniq_default_name": [
    "2e1a5c49",
    "Arkon"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_description": [
+   "095650ac",
+   "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Güvenli yere ışınlanır</indent>"
   ],
   "unit_ork_warbossuniq_kustommegablasta_name": [
    "2e1a5c49",
    "Arkon"
   ],
+  "unit_ork_warbossuniq_shokkrifle_description": [
+   "095650ac",
+   "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Güvenli yere ışınlanır</indent>"
+  ],
   "unit_ork_warbossuniq_shokkrifle_name": [
    "2e1a5c49",
    "Arkon"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_description": [
+   "095650ac",
+   "• <indent=3%>Dayanıklı dövüşçü</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Güvenli yere ışınlanır</indent>"
   ],
   "unit_ork_warbossuniq_twinbigshoota_name": [
    "2e1a5c49",
@@ -839,7 +951,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "b7fedc8e",
-   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kıymık Fırtınası</b></indent>"
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kıymık Fırtınası</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "518875ea",

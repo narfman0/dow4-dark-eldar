@@ -12,7 +12,7 @@
   "Drives the beast packs on foot.": "Pieszo pędzi stada bestii.",
   "Soul Essence": "Esencja Dusz",
   "Torn from the dying: every enemy your raiders kill feeds it.": "Wydarta umierającym: karmi ją każdy wróg zabity przez twoich najeźdźców.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy pełnej esencji dusz</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe: pełna esencja</indent>",
   "Increases repair speed for Tormented Slaves.": "Zwiększa szybkość napraw dokonywanych przez Udręczonych Niewolników.",
   "Combat Drugs": "Narkotyki Bojowe",
   "Moves and attacks faster for a duration.": "Przez pewien czas porusza się i atakuje szybciej.",
@@ -46,17 +46,17 @@
   "Dark Eldar nearby take less damage.": "Pobliscy Mroczni Eldarzy odnoszą mniejsze obrażenia.",
   "Loose the Pack": "Spuść Sforę",
   "Call a Khymerae Pack to the Commander's side.": "Przywołaj Sforę Khymer do boku Dowódcy.",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Szarżuje przez wrogów</indent>",
-  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Osłabia pobliskich wrogów</indent>\n• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Umiarkowana wytrzymałość</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Może znikać i pojawiać się</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Tłumi ból sojuszników</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Szarżuje przez wrogów</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Osłabia pobliskich wrogów</indent>\n• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Średnia trwałość</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Może znikać i pojawiać się</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Tłumi ból sojuszników</indent>",
   "Shadow Infantry": "Piechota Cienia",
   "Flesh-Sculptor": "Rzeźbiarz Ciał",
   "Explosive Drones": "Wybuchowe Drony",
   "All-Purpose Pain Engine": "Uniwersalna Machina Bólu",
-  "Melee Pain Engine": "Machina Bólu walcząca wręcz",
-  "Anti-Armour Pain Engine": "Przeciwpancerna Machina Bólu",
-  "Anti-Infantry Pain Engine": "Przeciwpiechotna Machina Bólu",
+  "Melee Pain Engine": "Machina do zwarcia",
+  "Anti-Armour Pain Engine": "Machina na pancerz",
+  "Anti-Infantry Pain Engine": "Machina na piechotę",
   "Super-Heavy Skimmer": "Superciężki Ślizgacz",
   "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Fortele Mrocznych Eldarów odblokowują się wraz ze wzrostem esencji dusz. Zapewnia ją każdy wróg zabity przez twoich najeźdźców, a także budowa Klatek Dusz.",
   "Build Soul Cages or kill enemies": "Buduj Klatki Dusz lub zabijaj wrogów",
@@ -68,7 +68,7 @@
   "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Nasza esencja rośnie!",
   "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Jesteśmy syci dusz!",
   "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Niech krzyczą!",
-  "Utility Infantry": "Piechota Techniczna",
+  "Utility Infantry": "Technicy",
   "Splinter Pods": "Zasobniki Drzazgowe",
   "Pack Leader": "Przywódca Sfory",
   "Trueborn Levy": "Pobór Czystokrwistych",
@@ -335,7 +335,7 @@
   ],
   "bdg_ork_squighut_s1_description": [
    "268afcd8",
-   "• <indent=3%>Rozmieszcza Drony Rozpruwacze</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Długi czas odnowienia</indent>"
+   "• <indent=3%>Rozmieszcza Drony Rozpruwacze</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Długi czas odnowienia</indent>"
   ],
   "bdg_ork_squighut_s1_name": [
    "ef801403",
@@ -589,13 +589,25 @@
    "3c936eea",
    "Rozmieść jednostkę Ścigaczy Łupieżców w wybranej lokalizacji."
   ],
+  "unit_ork_alphasquiguniq_default_description": [
+   "5e64b9ec",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
   "unit_ork_alphasquiguniq_default_name": [
    "7746ca4f",
    "Khymera Alfa"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "03523484",
    "Władca Bestii"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "03523484",
@@ -609,17 +621,33 @@
    "03523484",
    "Władca Bestii"
   ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>Mobilny harcownik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
+  ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "03523484",
    "Władca Bestii"
+  ],
+  "unit_ork_bbossuniq_default_description": [
+   "99a9c7db",
+   "• <indent=3%>Brutalne i uniwersalne</indent>\n• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_ork_bbossuniq_default_name": [
    "411c418c",
    "Sukkub"
   ],
+  "unit_ork_beastboy_choppa_default_description": [
+   "986d0364",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_beastboy_choppa_default_name": [
    "1e840639",
    "Sfora Khymer"
+  ],
+  "unit_ork_bombsquig_standard_default_description": [
+   "a66e77da",
+   "• <indent=3%>Wybucha przy dotyku</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_ork_bombsquig_standard_default_name": [
    "387b8248",
@@ -627,63 +655,135 @@
   ],
   "unit_ork_choppaboy_choppa_default_description": [
    "186b0745",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej esencji dusz</indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej esencji dusz</indent>"
   ],
   "unit_ork_choppaboy_choppa_default_name": [
    "e14c0cfc",
    "Wiedźmy"
   ],
+  "unit_ork_choppaboy_choppa_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_megablasta_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_melee_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_description": [
+   "4eaa1be8",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Średnia trwałość</indent>"
   ],
   "unit_ork_deffdread_rokkit_name": [
    "69ac8a73",
    "Talos"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Średnia trwałość</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "69ac8a73",
    "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Ignoruje wiele przeszkód</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "d2e40113",
    "Hellioni"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Słabe w zwarciu</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "6c24e878",
    "Czystokrwiści Kabały"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "109204b9",
    "Podest Zniszczenia"
   ],
+  "unit_ork_gretchin_blasta_default_description": [
+   "38f170e1",
+   "• <indent=3%>Może naprawiać</indent>\n• <indent=3%>Nieskuteczność w walce</indent>\n• <indent=3%>Znikoma wytrzymałość</indent>"
+  ],
   "unit_ork_gretchin_blasta_default_name": [
    "781d55ed",
    "Udręczeni Niewolnicy"
+  ],
+  "unit_ork_gretchin_blasta_default_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
+  "unit_ork_gretchin_knife_default_description": [
+   "38f170e1",
+   "• <indent=3%>Może naprawiać</indent>\n• <indent=3%>Nieskuteczność w walce</indent>\n• <indent=3%>Znikoma wytrzymałość</indent>"
   ],
   "unit_ork_gretchin_knife_default_name": [
    "781d55ed",
    "Udręczeni Niewolnicy"
   ],
+  "unit_ork_gretchin_knife_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "533188f0",
    "Najeźdźca"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "533188f0",
    "Najeźdźca"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "533188f0",
    "Najeźdźca"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "3dc2ef6c",
@@ -693,9 +793,13 @@
    "59645c8d",
    "Wrak"
   ],
+  "unit_ork_mekboy_standard_default_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
   "unit_ork_shootaboy_shoota_default_description": [
    "186b0745",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej esencji dusz</indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Darmowe przy maksymalnej esencji dusz</indent>"
   ],
   "unit_ork_shootaboy_shoota_default_name": [
    "88130f40",
@@ -705,6 +809,14 @@
    "6e640c5d",
    "Ścigacze Łupieżców"
   ],
+  "unit_ork_squighogboy_standard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
+  ],
   "unit_ork_stormboy_choppa_default_name": [
    "592a9e5c",
    "Siepacze"
@@ -713,17 +825,33 @@
    "8e00f0c5",
    "Zwłoki Mrocznego Eldara"
   ],
+  "unit_ork_warbossuniq_default_description": [
+   "095650ac",
+   "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może się teleportować</indent>"
+  ],
   "unit_ork_warbossuniq_default_name": [
    "2e1a5c49",
    "Archont"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_description": [
+   "095650ac",
+   "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może się teleportować</indent>"
   ],
   "unit_ork_warbossuniq_kustommegablasta_name": [
    "2e1a5c49",
    "Archont"
   ],
+  "unit_ork_warbossuniq_shokkrifle_description": [
+   "095650ac",
+   "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może się teleportować</indent>"
+  ],
   "unit_ork_warbossuniq_shokkrifle_name": [
    "2e1a5c49",
    "Archont"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_description": [
+   "095650ac",
+   "• <indent=3%>Wytrzymały osiłek</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może się teleportować</indent>"
   ],
   "unit_ork_warbossuniq_twinbigshoota_name": [
    "2e1a5c49",
@@ -839,7 +967,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "b7fedc8e",
-   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko piechocie</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Burza Drzazg</b></indent>"
+   "• <indent=3%>Ulepsza uzbrojenie domyślne</indent>\n• <indent=3%>Świetne na piechotę</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Burza Drzazg</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "518875ea",

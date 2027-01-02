@@ -12,7 +12,7 @@
   "Drives the beast packs on foot.": "두 발로 뛰며 야수 무리를 몬다.",
   "Soul Essence": "영혼 정수",
   "Torn from the dying: every enemy your raiders kill feeds it.": "죽어 가는 자에게서 뜯어낸다. 습격자들이 적을 죽일 때마다 차오른다.",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>영혼 정수가 최대치일 때 무료</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>영혼 정수 최대 시 무료</indent>",
   "Increases repair speed for Tormented Slaves.": "고통받는 노예의 수리 속도가 빨라집니다.",
   "Combat Drugs": "전투 약물",
   "Moves and attacks faster for a duration.": "일정 시간 동안 이동 속도와 공격 속도가 증가합니다.",
@@ -48,8 +48,8 @@
   "Call a Khymerae Pack to the Commander's side.": "지휘관 곁으로 카이메라 무리를 부릅니다.",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>적을 뚫고 돌격함</indent>",
   "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>주변의 적을 약화시킴</indent>\n• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>내구도 보통</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>사라졌다가 다시 나타날 수 있음</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>동맹의 고통을 무디게 함</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>사라졌다 다시 나타남</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>동맹의 고통을 무디게 함</indent>",
   "Shadow Infantry": "그림자 보병",
   "Flesh-Sculptor": "살점 조각가",
   "Explosive Drones": "폭발성 드론",
@@ -593,9 +593,17 @@
    "7746ca4f",
    "알파 카이메라"
   ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
+  ],
   "unit_ork_bbosssquiguniq_bigthumpgun_name": [
    "03523484",
    "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_default_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
   ],
   "unit_ork_bbosssquiguniq_default_name": [
    "03523484",
@@ -608,6 +616,10 @@
   "unit_ork_bbosssquiguniq_kustomshoota_name": [
    "03523484",
    "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_description": [
+   "2600f9d6",
+   "• <indent=3%>기동력 좋은 척후병</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>"
   ],
   "unit_ork_bbosssquiguniq_thumpgun_name": [
    "03523484",
@@ -633,13 +645,25 @@
    "e14c0cfc",
    "위치"
   ],
+  "unit_ork_deffdread_bigshoota_default_description": [
+   "5a1164ee",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_bigshoota_default_name": [
    "69ac8a73",
    "탈로스"
   ],
+  "unit_ork_deffdread_megablasta_description": [
+   "3354d921",
+   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_megablasta_name": [
    "69ac8a73",
    "탈로스"
+  ],
+  "unit_ork_deffdread_melee_description": [
+   "03157475",
+   "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 보통</indent>"
   ],
   "unit_ork_deffdread_melee_name": [
    "69ac8a73",
@@ -649,17 +673,33 @@
    "69ac8a73",
    "탈로스"
   ],
+  "unit_ork_deffdread_skorcha_description": [
+   "df5ba6ba",
+   "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 보통</indent>"
+  ],
   "unit_ork_deffdread_skorcha_name": [
    "69ac8a73",
    "탈로스"
+  ],
+  "unit_ork_deffkopta_rokkit_default_description": [
+   "f5589e10",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>장애물 대부분 무시</indent>"
   ],
   "unit_ork_deffkopta_rokkit_default_name": [
    "d2e40113",
    "헬리온"
   ],
+  "unit_ork_flashgitz_snazzgun_default_description": [
+   "2f340d1d",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>근접전에 비효율적</indent>"
+  ],
   "unit_ork_flashgitz_snazzgun_default_name": [
    "6c24e878",
    "카발라이트 트루본"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_description": [
+   "1de2fc21",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_ork_gorkanaut_megashoota_default_name": [
    "109204b9",
@@ -673,17 +713,33 @@
    "781d55ed",
    "고통받는 노예"
   ],
+  "unit_ork_gunwagon_kannon_default_description": [
+   "d908c689",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_ork_gunwagon_kannon_default_name": [
    "533188f0",
    "레이더"
+  ],
+  "unit_ork_gunwagon_killkannon_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_ork_gunwagon_killkannon_name": [
    "533188f0",
    "레이더"
   ],
+  "unit_ork_gunwagon_zzapgun_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_ork_gunwagon_zzapgun_name": [
    "533188f0",
    "레이더"
+  ],
+  "unit_ork_meganob_kustomshoota_default_description": [
+   "0de5c1ba",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_ork_meganob_kustomshoota_default_name": [
    "3dc2ef6c",
@@ -705,6 +761,10 @@
    "6e640c5d",
    "리버 제트바이크"
   ],
+  "unit_ork_stormboy_choppa_default_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
+  ],
   "unit_ork_stormboy_choppa_default_name": [
    "592a9e5c",
    "스커지"
@@ -713,17 +773,33 @@
    "8e00f0c5",
    "다크 엘다 시체"
   ],
+  "unit_ork_warbossuniq_default_description": [
+   "095650ac",
+   "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>안전지대로 순간이동</indent>"
+  ],
   "unit_ork_warbossuniq_default_name": [
    "2e1a5c49",
    "아콘"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_description": [
+   "095650ac",
+   "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>안전지대로 순간이동</indent>"
   ],
   "unit_ork_warbossuniq_kustommegablasta_name": [
    "2e1a5c49",
    "아콘"
   ],
+  "unit_ork_warbossuniq_shokkrifle_description": [
+   "095650ac",
+   "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>안전지대로 순간이동</indent>"
+  ],
   "unit_ork_warbossuniq_shokkrifle_name": [
    "2e1a5c49",
    "아콘"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_description": [
+   "095650ac",
+   "• <indent=3%>튼튼한 싸움꾼</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>안전지대로 순간이동</indent>"
   ],
   "unit_ork_warbossuniq_twinbigshoota_name": [
    "2e1a5c49",
@@ -839,7 +915,7 @@
   ],
   "upg_ork_warbossuniq_weapon_twin_description": [
    "b7fedc8e",
-   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병을 상대로 매우 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>스플린터 폭풍</b></indent>"
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병에 매우 강함</indent>\n\n능력 부여:\n• <indent=3%><b>스플린터 폭풍</b></indent>"
   ],
   "upg_ork_warbossuniq_weapon_twin_name": [
    "518875ea",
