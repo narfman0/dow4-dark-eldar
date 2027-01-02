@@ -599,6 +599,7 @@
       "fire": []
     },
     "bld_hq": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_hq",
       "idle": [
         "idle_1"
@@ -606,6 +607,7 @@
       "height": 28
     },
     "bld_hall_of_blood": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_hall_of_blood",
       "idle": [
         "idle_1"
@@ -613,6 +615,7 @@
       "height": 10
     },
     "bld_arena": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_arena",
       "idle": [
         "idle_1"
@@ -620,6 +623,7 @@
       "height": 10
     },
     "bld_skimmer_shop": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_skimmer_shop",
       "idle": [
         "idle_1"
@@ -627,6 +631,7 @@
       "height": 13.5
     },
     "bld_foundry": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_foundry",
       "idle": [
         "idle_1"
@@ -634,6 +639,7 @@
       "height": 7.5
     },
     "bld_soul_cage": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_soul_cage",
       "idle": [
         "idle_1"
@@ -641,6 +647,7 @@
       "height": 11
     },
     "bld_laboratory": {
+      "stages": {"build": "build", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_laboratory",
       "idle": [
         "idle_1"
@@ -648,6 +655,7 @@
       "height": 8
     },
     "bld_generator": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_generator",
       "idle": [
         "idle_1"
@@ -655,6 +663,7 @@
       "height": 5.5
     },
     "bld_node": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_node",
       "idle": [
         "idle_1"
@@ -662,6 +671,7 @@
       "height": 10
     },
     "bld_listening_post": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post",
       "idle": [
         "idle_tier1"
@@ -669,6 +679,7 @@
       "height": 7
     },
     "bld_listening_post_2": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post_2",
       "idle": [
         "idle_tier2"
@@ -681,6 +692,7 @@
       ]
     },
     "bld_listening_post_3": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post_3",
       "idle": [
         "idle_tier3"
@@ -693,6 +705,7 @@
       ]
     },
     "bld_dark_lance": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_dark_lance",
       "idle": [
         "idle_darklances_tier3"
@@ -705,18 +718,25 @@
       ]
     },
     "bld_beast_pens": {
+      "idle": ["idle_1"],
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_beast_pens",
       "height": 8
     },
     "bld_cover": {
+      "idle": ["idle_1"],
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_cover",
       "height": 3.5
     },
     "bld_gate": {
+      "idle": ["idle_1"],
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_gate",
       "height": 7
     },
     "bld_dais": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_dais",
       "idle": [
         "idle_hull_1"
