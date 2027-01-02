@@ -67,7 +67,7 @@
     "tooltip_abi_dke_bbosssquiguniq_spawn_bombsquig_content": "Call a Khymerae Pack to the Commander's side.",
     "upg_dke_bbosssquiguniq_spawn_bombsquig_name": "Loose the Pack",
     "upg_dke_bbosssquiguniq_spawn_bombsquig_description": "Call a Khymerae Pack to the Commander's side.",
-    "unit_dke_squighogboy_standard_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>",
+    "unit_dke_squighogboy_standard_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through foes</indent>",
     "unit_dke_mekboy_standard_default_description": "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>",
     "unit_dke_wurrboybase_default_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>",
     "unit_dke_haemonculus_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>",

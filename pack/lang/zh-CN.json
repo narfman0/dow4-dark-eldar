@@ -46,7 +46,7 @@
   "Dark Eldar nearby take less damage.": "降低附近黑暗灵族受到的伤害。",
   "Loose the Pack": "放出兽群",
   "Call a Khymerae Pack to the Commander's side.": "召唤一个凯美拉兽群至指挥官身边。",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>可冲锋穿过敌人</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through foes</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>可冲锋穿过敌人</indent>",
   "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>可削弱附近的敌人</indent>\n• <indent=3%>短射程效果佳</indent>\n• <indent=3%>耐力中等</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可消失并重新出现</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可麻痹友军的痛楚</indent>",
