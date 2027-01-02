@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into es-ES, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Eldars Oscuros",
+  "Archon": "Arconte",
+  "Kabal lord leading the raid.": "Señor de la Cábala al frente de la incursión.",
+  "Succubus": "Súcubo",
+  "Arena champion of a Wych Cult.": "Campeona de la arena de un Culto de Brujas.",
+  "Haemonculus": "Hemónculo",
+  "Flesh-sculptor of the covens.": "Escultor de carne de los aquelarres.",
+  "Beastmaster": "Señor de las Bestias",
+  "Drives the beast packs on foot.": "Azuza a pie a las manadas de bestias.",
+  "Soul Essence": "Esencia de almas",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Arrancada a los moribundos: cada enemigo que matan tus saqueadores la alimenta.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con la esencia al máximo</indent>",
+  "Increases repair speed for Tormented Slaves.": "Aumenta la velocidad de reparación de los Esclavos Atormentados.",
+  "Combat Drugs": "Drogas de combate",
+  "Moves and attacks faster for a duration.": "Se mueve y ataca más rápido durante un tiempo.",
+  "Hekatrix": "Hekatrix",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Añade un miembro a esta unidad</indent>\n• <indent=3%>Aumenta todo el daño infligido</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Drogas de combate</b></indent>",
+  "Perfect Stroke": "Golpe perfecto",
+  "Deals more damage and cuts deeper into armour for a duration.": "Inflige más daño y perfora más el blindaje durante un tiempo.",
+  "Lance Volley": "Salva de lanzas",
+  "Increases attack speed for a duration.": "Aumenta la velocidad de ataque durante un tiempo.",
+  "Pounce": "Abalanzarse",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Salta a la ubicación objetivo, ignora los obstáculos e inflige daño al aterrizar.",
+  "Razor Pass": "Pasada cortante",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Carga hacia la ubicación objetivo, inflige daño a los enemigos alcanzados y los derriba.",
+  "Paralysing Vapours": "Vapores paralizantes",
+  "Enemies in range move slower and deal less damage for a duration.": "Los enemigos dentro del alcance se mueven más despacio e infligen menos daño durante un tiempo.",
+  "Shadow Step": "Paso de sombras",
+  "Vanish and appear at target location in range.": "Desaparece y reaparece en la ubicación objetivo dentro del alcance.",
+  "Reap": "Segar",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Desgarra al enemigo objetivo, mata a un miembro y restaura salud si estaba vivo. A las máquinas les inflige daño.",
+  "Hit and Run": "Golpear y huir",
+  "Moves faster and takes less damage for a duration.": "Se mueve más rápido y recibe menos daño durante un tiempo.",
+  "Night Veil": "Velo nocturno",
+  "Takes less damage for a duration.": "Recibe menos daño durante un tiempo.",
+  "Splinter Racks": "Cargadores cristalinos",
+  "Soul Trap": "Trampa de almas",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Arrebata la vida a un miembro del enemigo objetivo y restaura salud. Los comandantes y las máquinas reciben daño.",
+  "Arena Leap": "Salto de la arena",
+  "Crucible of Malediction": "Crisol de maldición",
+  "Release tormented souls at target location, dealing area damage.": "Libera almas atormentadas en la ubicación objetivo e inflige daño en área.",
+  "Dulled Nerves": "Nervios embotados",
+  "Dark Eldar nearby take less damage.": "Los Eldars Oscuros cercanos reciben menos daño.",
+  "Loose the Pack": "Soltar la manada",
+  "Call a Khymerae Pack to the Commander's side.": "Llama a una Manada de Khymeras al lado del comandante.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Carga a través de los enemigos</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Debilita a los enemigos cercanos</indent>\n• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Resistencia moderada</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Puede desaparecer y reaparecer</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Embota el dolor de los aliados</indent>",
+  "Shadow Infantry": "Infantería de las sombras",
+  "Flesh-Sculptor": "Escultor de carne",
+  "Explosive Drones": "Drones explosivos",
+  "All-Purpose Pain Engine": "Ingenio de dolor polivalente",
+  "Melee Pain Engine": "Ingenio de dolor cuerpo a cuerpo",
+  "Anti-Armour Pain Engine": "Ingenio de dolor antiblindaje",
+  "Anti-Infantry Pain Engine": "Ingenio de dolor antiinfantería",
+  "Super-Heavy Skimmer": "Gravítico superpesado",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Las estratagemas de los Eldars Oscuros se desbloquean a medida que crece la esencia de almas. La alimentan cada enemigo que matan tus saqueadores y la construcción de Jaulas de Almas.",
+  "Build Soul Cages or kill enemies": "Construye Jaulas de Almas o mata enemigos",
+  "Objective Available": "Objetivo disponible",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Sin efecto para los Eldars Oscuros: La esencia de almas se obtiene al matar, no al infligir daño.",
+  "Blood Frenzy": "Frenesí de sangre",
+  "Arena Beasts": "Bestias de la arena",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$¡Sus almas empiezan a fluir!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$¡Nuestra esencia crece!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$¡Estamos ahítos de almas!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$¡Que griten!",
+  "Utility Infantry": "Infantería de apoyo",
+  "Splinter Pods": "Módulos cristalinos",
+  "Pack Leader": "Líder de la manada",
+  "Trueborn Levy": "Leva de Sangre Pura",
+  "Stolen Vitality": "Vitalidad robada",
+  "Parting Cruelty": "Crueldad de despedida",
+  "Splinter Storm": "Tormenta cristalina",
+  "Toughened Hide": "Piel endurecida",
+  "Hellglaive": "Guja infernal",
+  "Agoniser": "Agonizador",
+  "Expendable Retinue": "Séquito prescindible",
+  "Howl of the Pack": "Aullido de la manada",
+  "Beastmaster's Whip": "Látigo del Señor de las Bestias",
+  "Webway Strike": "Ataque desde la Telaraña",
+  "Great Kabal Levy": "Gran leva de la Cábala",
+  "Shardnet": "Red de fragmentos",
+  "Huskblade Sweep": "Barrido de espada marchitadora",
+  "Grenade Stockpile": "Arsenal de granadas",
+  "Slave Labour": "Trabajo esclavo",
+  "Kabal Overlord": "Amo supremo de la Cábala",
+  "Blade Dancer": "Danzarina de cuchillas",
+  "Power from Pain": "Poder del dolor",
+  "Razorflails": "Flagelos cuchilla",
+  "Kabal Muster": "Movilización de la Cábala",
+  "Shadow Field": "Campo de sombras",
+  "Beast Charge": "Carga de las bestias",
+  "Impaler": "Empalador",
+  "Splinter Pistol": "Pistola cristalina",
+  "Fortified Posts": "Puestos fortificados",
+  "Whirling Blades": "Cuchillas arremolinadas",
+  "Plasma Grenades": "Granadas de plasma",
+  "Arena Champion": "Campeón de la arena",
+  "Blast Pistol": "Pistola bláster",
+  "Webway Muster": "Movilización por la Telaraña",
+  "Reaver Outriders": "Batidores Guadaña",
+  "Kabal Levy": "Leva de la Cábala",
+  "Wych Cult Levy": "Leva del Culto de Brujas",
+  "Release Drones": "Liberar drones",
+  "Master Marksman": "Maestro tirador",
+  "Savage Bite": "Mordisco salvaje",
+  "Blaster": "Bláster",
+  "Dais of Destruction": "Estrado de la destrucción",
+  "Shared Cruelty": "Crueldad compartida",
+  "Soul Harvest": "Cosecha de almas",
+  "Webway Link": "Enlace con la Telaraña",
+  "More Reavers": "Más Guadañas",
+  "Twin Splinter Rifle": "Rifle cristalino doble",
+  "Post Armaments": "Armamento de puestos",
+  "Reaver Raid": "Incursión de Guadañas",
+  "Armed Tower": "Torre armada",
+  "Great Tower": "Gran torre",
+  "Hardened Drones": "Drones endurecidos",
+  "Kabalite Armour": "Armadura de la Cábala",
+  "Detonate": "Detonar",
+  "Ghostplate Armour I": "Armadura de placas fantasma I",
+  "Ghostplate Armour II": "Armadura de placas fantasma II",
+  "Reinforced Spires": "Agujas reforzadas",
+  "Reinforced Hulls I": "Cascos reforzados I",
+  "Reinforced Hulls II": "Cascos reforzados II",
+  "Veteran Raiders": "Saqueadores veteranos",
+  "Khymerae Hunt": "Cacería de Khymeras",
+  "More Wyches": "Más Brujas",
+  "Haywire Blaster": "Bláster de disrupción",
+  "More Hellions": "Más Infernales",
+  "More Trueborn": "Más Sangre Pura",
+  "Shredders": "Trituradores",
+  "More Warriors": "Más Guerreros",
+  "Cult Fury": "Furia del Culto",
+  "Skyleap": "Salto al cielo",
+  "Larger Pack": "Manada más grande",
+  "Disintegrator Cannon": "Cañón desintegrador",
+  "Blasters": "Blásteres",
+  "Splinter Cannon": "Cañón cristalino",
+  "More Scourges": "Más Azotes",
+  "Dark Lance Barrage": "Andanada de lanzas oscuras",
+  "Honed Blades": "Cuchillas afiladas",
+  "Night Shields I": "Escudos de la noche I",
+  "Night Shields II": "Escudos de la noche II",
+  "Slave Tithe I": "Diezmo de esclavos I",
+  "Slave Tithe II": "Diezmo de esclavos II",
+  "Slave Tithe III": "Diezmo de esclavos III",
+  "Drone Swarm": "Enjambre de drones",
+  "More Incubi": "Más Íncubos",
+  "Poisoned Blades I": "Cuchillas envenenadas I",
+  "Poisoned Blades II": "Cuchillas envenenadas II",
+  "Spire Armaments I": "Armamento de agujas I",
+  "Spire Armaments II": "Armamento de agujas II",
+  "Wychsuits": "Trajes de Bruja",
+  "Self-Mending Hulls": "Cascos autorregenerables",
+  "Torment": "Tormento",
+  "Razorwing Flock": "Bandada de alas cuchilla",
+  "Liquifier Guns": "Licuadores",
+  "Dark Lance Battery": "Batería de lanzas oscuras",
+  "Baleblast": "Ráfaga funesta",
+  "Sharpened Talons": "Garras aguzadas",
+  "Slave Artisans": "Artesanos esclavos",
+  "Raider Plating": "Blindaje de Incursor",
+  "Splinter Potency": "Potencia cristalina",
+  "Eager Raiders": "Saqueadores ansiosos",
+  "Envenomed Volley": "Salva envenenada",
+  "Heat Lance": "Lanza térmica",
+  "Shock Prow": "Proa de choque",
+  "Dark Lance": "Lanza oscura",
+  "Disintegrator Battery": "Batería desintegradora",
+  "Elite Conditioning I": "Condicionamiento de élite I",
+  "Elite Conditioning II": "Condicionamiento de élite II",
+  "Emplacement Armaments I": "Armamento de emplazamientos I",
+  "Emplacement Armaments II": "Armamento de emplazamientos II",
+  "Alpha Khymera": "Khymera Alfa",
+  "Shredder": "Triturador",
+  "Macro-Scalpels": "Macroescalpelos",
+  "Plasma Output I": "Producción de plasma I",
+  "Plasma Output II": "Producción de plasma II",
+  "Plasma Output III": "Producción de plasma III",
+  "Dark Schemes": "Planes oscuros",
+  "Forced Labour": "Trabajos forzados",
+  "Plasma Generator": "Generador de plasma",
+  "Larger Squad": "Escuadra más grande",
+  "Toxin Refinement I": "Refinado de toxinas I",
+  "Toxin Refinement II": "Refinado de toxinas II",
+  "Soul Thirst": "Sed de almas",
+  "Plasma Siphons I": "Sifones de plasma I",
+  "Plasma Siphons II": "Sifones de plasma II",
+  "Plasma Siphons III": "Sifones de plasma III",
+  "Dark Tower": "Torre Oscura",
+  "Reaver Jetbikes": "Motos a Reacción Guadaña",
+  "Hall of Blood": "Salón de la Sangre",
+  "Wych Cult Arena": "Arena del Culto de Brujas",
+  "Skimmer Shop": "Taller de Gravíticos",
+  "Haemonculus Laboratory": "Laboratorio del Hemónculo",
+  "Devouring Shadow": "Sombra Devoradora",
+  "Kabalite Warriors": "Guerreros de la Cábala",
+  "Wyches": "Brujas",
+  "Kabalite Trueborn": "Sangre Pura de la Cábala",
+  "Shredder Drones": "Drones Trituradores",
+  "Talos": "Talos",
+  "Hellions": "Infernales",
+  "Arena Training": "Entrenamiento en la arena",
+  "Tormented Slaves": "Esclavos Atormentados",
+  "Scourges": "Azotes",
+  "Khymerae Pack": "Manada de Khymeras",
+  "Raider": "Incursor",
+  "Power Node": "Nodo de energía",
+  "Incubi": "Íncubos",
+  "Mandrake": "Mandrágora",
+  "Beast Pens": "Corrales de Bestias",
+  "Slave Chamber": "Cámara de Esclavos",
+  "Wrack": "Despojo",
+  "Sybarite": "Sibarita",
+  "Soul Cage": "Jaula de Almas",
+  "Dark Lance Emplacement": "Emplazamiento de lanza oscura",
+  "Blade Barricade": "Barricada de cuchillas",
+  "Kabal Gate": "Puerta de la Cábala",
+  "Kabal Fortress": "Fortaleza de la Cábala",
+  "Black Heart": "Corazón Negro",
+  "All-Seeing Eye": "Ojo Omnividente",
+  "Bloodied Claw": "Garra Ensangrentada",
+  "Emasculators": "Emasculadores",
+  "Grief": "Pesar",
+  "Murder": "Asesinato",
+  "Strife": "Contienda",
+  "Violation": "Profanación",
+  "Slave": "Esclavo",
+  "Warrior": "Guerrero",
+  "Warrior Cannon": "Guerrero con cañón",
+  "Wych": "Bruja",
+  "Scourge": "Azote",
+  "Incubus": "Íncubo",
+  "Trueborn": "Sangre Pura",
+  "Warp Beast": "Bestia de la disformidad",
+  "Reaver": "Guadaña",
+  "Drone": "Dron",
+  "Hellion": "Infernal",
+  "Dais": "Estrado",
+  "Great Beast": "Gran bestia",
+  "Headquarters": "Cuartel general",
+  "Hall Of Blood": "Salón de la Sangre",
+  "Arena": "Arena",
+  "Foundry": "Fundición",
+  "Laboratory": "Laboratorio",
+  "Generator": "Generador",
+  "Node": "Nodo",
+  "Listening Post": "Puesto de escucha",
+  "Listening Post 2": "Puesto de escucha 2",
+  "Listening Post 3": "Puesto de escucha 3",
+  "Cover": "Cobertura",
+  "Gate": "Puerta"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Aumenta la esencia de almas al construirse</indent>\n• <indent=3%>Tiene montado un cañón cristalino</indent>\n• <indent=3%>Resistencia baja</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Jaula de Almas"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Barricada de cuchillas"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Estrado de la destrucción"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Fortaleza de la Cábala"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montado un cañón cristalino</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Torre Oscura I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montada una lanza térmica</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Torre Oscura II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montada una lanza oscura</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Torre Oscura III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Emplazamiento de lanza oscura"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Produce infantería</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montado un cañón cristalino</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Salón de la Sangre"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Produce Khymeras y Motos a Reacción Guadaña</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montado un cañón cristalino</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Arena del Culto de Brujas"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Produce vehículos</indent>\n• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montados cañones cristalinos</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Taller de Gravíticos"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Despliega Drones Trituradores</indent>\n• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Tiempo de recarga largo</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Corrales de Bestias"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Proporciona investigación</indent>\n• <indent=3%>Tiene montados cañones cristalinos</indent>\n• <indent=3%>Tiene montado un bláster de disrupción</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Cámara de Esclavos"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Obtención de esencia de almas"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Esencia de almas obtenida"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Obtención de esencia de almas"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Esencia de almas insuficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Construye más Salones de la Sangre para producir unidades en paralelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Produce Khymeras más rápido"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Construye más Arenas del Culto de Brujas para producir unidades en paralelo"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Construye un Salón de la Sangre"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Construye una Arena del Culto de Brujas"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Constrúyela para producir Khymeras y Motos a Reacción Guadaña"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Construye un Taller de Gravíticos"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Construye una Cámara de Esclavos"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Investigación disponible: Salón de la Sangre"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Investigación disponible: Arena del Culto de Brujas"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Investigación disponible: Taller de Gravíticos"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Investigación disponible: Cámara de Esclavos"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Aumenta la perforación de blindaje de estas unidades:\n• <indent=3%>Manada de Khymeras</indent>\n• <indent=3%>Motos a Reacción Guadaña</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Aumenta el blindaje de toda la infantería de los Eldars Oscuros.\n\nNo se aplica a:\n• <indent=3%>Motos a Reacción Guadaña</indent>\n• <indent=3%>Íncubos</indent>\n• <indent=3%>Infernales</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Aumenta la obtención de esencia de almas al infligir daño a los enemigos."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Mayor esencia de almas"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Aumenta el blindaje de estas unidades:\n• <indent=3%>Brujas</indent>\n• <indent=3%>Azotes</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Reduce los costes de producción de todas las estructuras.\n\nNo se aplica a:\n• <indent=3%>Estrado de la destrucción</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Reduce el tiempo de producción de estas unidades:\n• <indent=3%>Brujas</indent>\n• <indent=3%>Guerreros de la Cábala</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Aumenta la velocidad de reparación de estas unidades:\n• <indent=3%>Esclavos Atormentados</indent>\n• <indent=3%>Despojos</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Aumenta la salud máxima de los Incursores."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Aumenta el blindaje de estas unidades:\n• <indent=3%>Infernales</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Incursor</indent>\n• <indent=3%>Estrado de la destrucción</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Reduce el tiempo de producción de las unidades de los Salones de la Sangre."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Aumenta todo el daño que infligen estas unidades:\n• <indent=3%>Guerreros de la Cábala</indent>\n• <indent=3%>Sangre Pura de la Cábala</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Aumenta la velocidad de captura de las Motos a Reacción Guadaña."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Reduce los costes de producción de estas unidades:\n• <indent=3%>Sangre Pura de la Cábala</indent>\n• <indent=3%>Íncubos</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Reduce los costes de producción de las unidades de las Arenas del Culto de Brujas."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Estas unidades empiezan con nivel de veteranía 1 al producirse:\n• <indent=3%>Brujas</indent>\n• <indent=3%>Guerreros de la Cábala</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Manada de Khymeras</indent>\n• <indent=3%>Motos a Reacción Guadaña</indent>\n• <indent=3%>Drones Trituradores</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Reduce todo el daño que infligen los enemigos durante un tiempo</indent>\n• <indent=3%>Afecta a los enemigos dentro del alcance</indent>\n• <indent=3%>Matar enemigos dentro del alcance reduce el tiempo de reutilización de esta habilidad</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Despliega 2 grupos de Drones Trituradores cerca del comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "La manada del Señor de las Bestias destroza a la unidad objetivo, inflige daño y restaura salud si el objetivo era biológico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Despliega un grupo de Drones Trituradores cerca del comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Manada de Khymeras</indent>\n• <indent=3%>Motos a Reacción Guadaña</indent>\n• <indent=3%>Drones Trituradores</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Cuchillas arremolinadas"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Granadas de plasma"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta la salud máxima, la obtención de EXP y el daño que inflige la unidad incorporada."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta la salud máxima, la obtención de EXP y el daño que inflige la unidad incorporada."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Dispara una lluvia de cristales sobre la ubicación objetivo e inflige daño en área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Dispara una lluvia de cristales sobre la ubicación objetivo e inflige daño en área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Tormenta cristalina"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Tormenta cristalina"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Lanza una andanada de lanzas oscuras sobre la ubicación objetivo e inflige daño en área</indent>\n• <indent=3%>Puede desplegar unidades aleatorias de Eldars Oscuros</indent>\n• <indent=3%>Las unidades desplegadas así no se recuperan al morir</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "No hay suficiente esencia de almas"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Estratagemas de los Eldars Oscuros"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Despliega varios Drones Trituradores incontrolables en la ubicación objetivo."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Estampida de Drones Trituradores"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Lanza una andanada de lanzas oscuras sobre la ubicación objetivo, inflige daño en área y despliega unidades aleatorias de Eldars Oscuros."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Aumenta la velocidad de ataque y el daño que infligen todas las unidades y estructuras durante un tiempo</indent>\n• <indent=3%>El efecto aumenta cerca de las Jaulas de Almas</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Desatar la esencia de almas"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Despliega una Manada de Khymeras en la ubicación objetivo."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Despliega una unidad de Motos a Reacción Guadaña en la ubicación objetivo."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Khymera Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Señor de las Bestias"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Señor de las Bestias"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Señor de las Bestias"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Señor de las Bestias"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Señor de las Bestias"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Súcubo"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Manada de Khymeras"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Drones Trituradores"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con la esencia de almas al máximo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Brujas"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Infernales"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Sangre Pura de la Cábala"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Estrado de la destrucción"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Esclavos Atormentados"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Esclavos Atormentados"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Íncubos"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Despojo"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>\n• <indent=3%>Gratis con la esencia de almas al máximo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Guerreros de la Cábala"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Motos a Reacción Guadaña"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Azotes"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Cadáver de Eldar Oscuro"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandrágora"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Hemónculo"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Despliega 2 grupos de Drones Trituradores cerca del comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Manada de Khymeras</indent>\n• <indent=3%>Motos a Reacción Guadaña</indent>\n• <indent=3%>Drones Trituradores</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Reduce todo el daño que infligen los enemigos durante un tiempo</indent>\n• <indent=3%>Afecta a los enemigos dentro del alcance</indent>\n• <indent=3%>Matar enemigos dentro del alcance reduce el tiempo de reutilización de esta habilidad</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Despliega 2 grupos de Drones Trituradores cerca del comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "La manada del Señor de las Bestias destroza a la unidad objetivo, inflige daño y restaura salud si el objetivo era biológico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Despliega un grupo de Drones Trituradores cerca del comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Reduce el daño de vehículos que reciben estas unidades:\n• <indent=3%>Manada de Khymeras</indent>\n• <indent=3%>Motos a Reacción Guadaña</indent>\n• <indent=3%>Drones Trituradores</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Mejora el arma predeterminada</indent>\n• <indent=3%>Competente contra la mayoría de los objetivos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Cuchillas arremolinadas</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Añade un miembro a esta unidad</indent>\n• <indent=3%>Aumenta todo el daño infligido</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Granadas de plasma</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Blásteres de disrupción"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Lanzas térmicas"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Torre Oscura I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Torre Oscura II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Torre Oscura III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Combilanza térmica"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Cañón cristalino"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta la salud máxima, la obtención de EXP y el daño infligido de la unidad incorporada."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Cañón cristalino"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Bláster de disrupción"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Mejora el arma predeterminada</indent>\n• <indent=3%>Demoledor contra infantería</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Tormenta cristalina</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Cañón cristalino doble"
+  ]
+ }
+}

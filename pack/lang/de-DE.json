@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into de-DE, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Dark Eldar",
+  "Archon": "Archon",
+  "Kabal lord leading the raid.": "Kabalenfürst, der den Raubzug anführt.",
+  "Succubus": "Sukkubus",
+  "Arena champion of a Wych Cult.": "Arenachampion eines Hagashîn-Kults.",
+  "Haemonculus": "Haemonculus",
+  "Flesh-sculptor of the covens.": "Fleischformer der Zirkel.",
+  "Beastmaster": "Bestienmeister",
+  "Drives the beast packs on foot.": "Treibt die Bestienrudel zu Fuß an.",
+  "Soul Essence": "Seelenessenz",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Den Sterbenden entrissen: Jeder Feind, den deine Plünderer töten, nährt sie.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>\n• <indent=3%>Kostenlos bei voller Essenz</indent>",
+  "Increases repair speed for Tormented Slaves.": "Erhöht die Reparaturgeschwindigkeit für Gequälte Sklaven.",
+  "Combat Drugs": "Kampfdrogen",
+  "Moves and attacks faster for a duration.": "Bewegt sich für kurze Zeit schneller und greift schneller an.",
+  "Hekatrix": "Hekatrix",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Fügt dieser Einheit ein Mitglied hinzu</indent>\n• <indent=3%>Erhöht gesamten verursachten Schaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Kampfdrogen</b></indent>",
+  "Perfect Stroke": "Perfekter Hieb",
+  "Deals more damage and cuts deeper into armour for a duration.": "Verursacht für kurze Zeit mehr Schaden und hat höheren Durchschlag.",
+  "Lance Volley": "Lanzensalve",
+  "Increases attack speed for a duration.": "Erhöht für kurze Zeit die Angriffsgeschwindigkeit.",
+  "Pounce": "Anspringen",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Springt zum Zielort, ignoriert Hindernisse und verursacht bei der Landung Schaden.",
+  "Razor Pass": "Klingenflug",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden.",
+  "Paralysing Vapours": "Lähmende Dämpfe",
+  "Enemies in range move slower and deal less damage for a duration.": "Feinde in Reichweite bewegen sich für kurze Zeit langsamer und verursachen weniger Schaden.",
+  "Shadow Step": "Schattenschritt",
+  "Vanish and appear at target location in range.": "Verschwindet und erscheint an einem Zielort in Reichweite.",
+  "Reap": "Ernten",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Zerfleischt das feindliche Ziel, tötet ein Mitglied und stellt LP wieder her, falls es lebendig war. Fügt Maschinen stattdessen Schaden zu.",
+  "Hit and Run": "Blitzüberfall",
+  "Moves faster and takes less damage for a duration.": "Bewegt sich für kurze Zeit schneller und erleidet weniger Schaden.",
+  "Night Veil": "Nachtschleier",
+  "Takes less damage for a duration.": "Erleidet für kurze Zeit weniger Schaden.",
+  "Splinter Racks": "Splittermagazine",
+  "Soul Trap": "Seelenfalle",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Raubt einem Mitglied des feindlichen Ziels das Leben und stellt LP wieder her. Kommandanten und Maschinen erleiden stattdessen Schaden.",
+  "Arena Leap": "Arenasprung",
+  "Crucible of Malediction": "Tiegel der Verwünschung",
+  "Release tormented souls at target location, dealing area damage.": "Entfesselt gequälte Seelen am Zielort und verursacht Flächenschaden.",
+  "Dulled Nerves": "Abgestumpfte Nerven",
+  "Dark Eldar nearby take less damage.": "Dark Eldar in der Nähe erleiden weniger Schaden.",
+  "Loose the Pack": "Lasst das Rudel los",
+  "Call a Khymerae Pack to the Commander's side.": "Ruft ein Khymärenrudel an die Seite des Kommandanten.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Hohe Mobilität</indent>\n• <indent=3%>Stürmt durch Feinde hindurch</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Schwächt Feinde in der Nähe</indent>\n• <indent=3%>Effektiv auf kurze Distanz</indent>\n• <indent=3%>Mittlere Widerstandskraft</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Kann verschwinden und wieder auftauchen</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Betäubt den Schmerz Verbündeter</indent>",
+  "Shadow Infantry": "Schatten-Infanterie",
+  "Flesh-Sculptor": "Fleischformer",
+  "Explosive Drones": "Explosive Drohnen",
+  "All-Purpose Pain Engine": "Allzweck-Schmerzmaschine",
+  "Melee Pain Engine": "Nahkampf-Schmerzmaschine",
+  "Anti-Armour Pain Engine": "Anti-Rüstungs-Schmerzmaschine",
+  "Anti-Infantry Pain Engine": "Anti-Infanterie-Schmerzmaschine",
+  "Super-Heavy Skimmer": "Superschwerer Gleiter",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Dark-Eldar-Gefechtsoptionen werden mit wachsender Seelenessenz freigeschaltet. Jeder Feind, den deine Plünderer töten, nährt sie, ebenso der Bau von Seelenkäfigen.",
+  "Build Soul Cages or kill enemies": "Baue Seelenkäfige oder töte Feinde.",
+  "Objective Available": "Ziel verfügbar",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Keine Wirkung für Dark Eldar: Seelenessenz entsteht durch getötete Feinde, nicht durch verursachten Schaden.",
+  "Blood Frenzy": "Blutrausch",
+  "Arena Beasts": "Arenabestien",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$Ihre Seelen beginnen zu fließen!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Unsere Essenz wächst!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Wir sind satt von Seelen!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Lasst sie schreien!",
+  "Utility Infantry": "Hilfsinfanterie",
+  "Splinter Pods": "Splitterkapseln",
+  "Pack Leader": "Rudelführer",
+  "Trueborn Levy": "Fleischgeborenen-Aushebung",
+  "Stolen Vitality": "Gestohlene Lebenskraft",
+  "Parting Cruelty": "Grausamer Abschied",
+  "Splinter Storm": "Splittersturm",
+  "Toughened Hide": "Zähe Haut",
+  "Hellglaive": "Höllenglefe",
+  "Agoniser": "Peiniger",
+  "Expendable Retinue": "Entbehrliches Gefolge",
+  "Howl of the Pack": "Geheul des Rudels",
+  "Beastmaster's Whip": "Peitsche des Bestienmeisters",
+  "Webway Strike": "Netzangriff",
+  "Great Kabal Levy": "Große Kabalenaushebung",
+  "Shardnet": "Splitternetz",
+  "Huskblade Sweep": "Hüllenklingen-Rundumschlag",
+  "Grenade Stockpile": "Granatenvorrat",
+  "Slave Labour": "Sklavenarbeit",
+  "Kabal Overlord": "Kabalenherrscher",
+  "Blade Dancer": "Klingentänzer",
+  "Power from Pain": "Kraft durch Schmerz",
+  "Razorflails": "Klingenflegel",
+  "Kabal Muster": "Kabalenaufgebot",
+  "Shadow Field": "Schattenfeld",
+  "Beast Charge": "Bestienansturm",
+  "Impaler": "Pfähler",
+  "Splinter Pistol": "Splitterpistole",
+  "Fortified Posts": "Befestigte Posten",
+  "Whirling Blades": "Wirbelnde Klingen",
+  "Plasma Grenades": "Plasmagranaten",
+  "Arena Champion": "Arenachampion",
+  "Blast Pistol": "Blasterpistole",
+  "Webway Muster": "Netzaufgebot",
+  "Reaver Outriders": "Reaver-Vorreiter",
+  "Kabal Levy": "Kabalenaushebung",
+  "Wych Cult Levy": "Hagashîn-Aushebung",
+  "Release Drones": "Drohnen freisetzen",
+  "Master Marksman": "Meisterschütze",
+  "Savage Bite": "Wilder Biss",
+  "Blaster": "Blaster",
+  "Dais of Destruction": "Thron der Zerstörung",
+  "Shared Cruelty": "Geteilte Grausamkeit",
+  "Soul Harvest": "Seelenernte",
+  "Webway Link": "Netzverbindung",
+  "More Reavers": "Mehr Reaver",
+  "Twin Splinter Rifle": "Zwillingssplittergewehr",
+  "Post Armaments": "Postenbewaffnung",
+  "Reaver Raid": "Reaver-Überfall",
+  "Armed Tower": "Bewaffneter Turm",
+  "Great Tower": "Großer Turm",
+  "Hardened Drones": "Gehärtete Drohnen",
+  "Kabalite Armour": "Kabalenrüstung",
+  "Detonate": "Detonieren",
+  "Ghostplate Armour I": "Geisterpanzer I",
+  "Ghostplate Armour II": "Geisterpanzer II",
+  "Reinforced Spires": "Verstärkte Türme",
+  "Reinforced Hulls I": "Verstärkte Rümpfe I",
+  "Reinforced Hulls II": "Verstärkte Rümpfe II",
+  "Veteran Raiders": "Veteranen-Plünderer",
+  "Khymerae Hunt": "Khymärenjagd",
+  "More Wyches": "Mehr Hagashîn",
+  "Haywire Blaster": "Impulsblaster",
+  "More Hellions": "Mehr Hellions",
+  "More Trueborn": "Mehr Fleischgeborene",
+  "Shredders": "Schredder",
+  "More Warriors": "Mehr Krieger",
+  "Cult Fury": "Kultzorn",
+  "Skyleap": "Himmelssprung",
+  "Larger Pack": "Größeres Rudel",
+  "Disintegrator Cannon": "Desintegratorkanone",
+  "Blasters": "Blaster",
+  "Splinter Cannon": "Splitterkanone",
+  "More Scourges": "Mehr Harpyien",
+  "Dark Lance Barrage": "Schattenlanzen-Sperrfeuer",
+  "Honed Blades": "Geschärfte Klingen",
+  "Night Shields I": "Nachtschilde I",
+  "Night Shields II": "Nachtschilde II",
+  "Slave Tithe I": "Sklavenzehnt I",
+  "Slave Tithe II": "Sklavenzehnt II",
+  "Slave Tithe III": "Sklavenzehnt III",
+  "Drone Swarm": "Drohnenschwarm",
+  "More Incubi": "Mehr Inkubi",
+  "Poisoned Blades I": "Vergiftete Klingen I",
+  "Poisoned Blades II": "Vergiftete Klingen II",
+  "Spire Armaments I": "Turmbewaffnung I",
+  "Spire Armaments II": "Turmbewaffnung II",
+  "Wychsuits": "Hagashîn-Anzüge",
+  "Self-Mending Hulls": "Selbstheilende Rümpfe",
+  "Torment": "Qual",
+  "Razorwing Flock": "Sichelflügelschwarm",
+  "Liquifier Guns": "Verflüssiger",
+  "Dark Lance Battery": "Schattenlanzen-Batterie",
+  "Baleblast": "Unheilstoß",
+  "Sharpened Talons": "Geschärfte Krallen",
+  "Slave Artisans": "Sklavenhandwerker",
+  "Raider Plating": "Schattenbarken-Panzerung",
+  "Splinter Potency": "Splitterwirkung",
+  "Eager Raiders": "Begierige Plünderer",
+  "Envenomed Volley": "Vergiftete Salve",
+  "Heat Lance": "Hitzelanze",
+  "Shock Prow": "Schockbug",
+  "Dark Lance": "Schattenlanze",
+  "Disintegrator Battery": "Desintegrator-Batterie",
+  "Elite Conditioning I": "Elite-Konditionierung I",
+  "Elite Conditioning II": "Elite-Konditionierung II",
+  "Emplacement Armaments I": "Stellungsbewaffnung I",
+  "Emplacement Armaments II": "Stellungsbewaffnung II",
+  "Alpha Khymera": "Alpha-Khymäre",
+  "Shredder": "Schredder",
+  "Macro-Scalpels": "Makroskalpelle",
+  "Plasma Output I": "Plasmaleistung I",
+  "Plasma Output II": "Plasmaleistung II",
+  "Plasma Output III": "Plasmaleistung III",
+  "Dark Schemes": "Dunkle Ränke",
+  "Forced Labour": "Zwangsarbeit",
+  "Plasma Generator": "Plasmagenerator",
+  "Larger Squad": "Größerer Trupp",
+  "Toxin Refinement I": "Toxinverfeinerung I",
+  "Toxin Refinement II": "Toxinverfeinerung II",
+  "Soul Thirst": "Seelendurst",
+  "Plasma Siphons I": "Plasmasiphons I",
+  "Plasma Siphons II": "Plasmasiphons II",
+  "Plasma Siphons III": "Plasmasiphons III",
+  "Dark Tower": "Dunkler Turm",
+  "Reaver Jetbikes": "Reaver-Jetbikes",
+  "Hall of Blood": "Halle des Blutes",
+  "Wych Cult Arena": "Hagashîn-Arena",
+  "Skimmer Shop": "Gleiterwerkstatt",
+  "Haemonculus Laboratory": "Haemonculus-Labor",
+  "Devouring Shadow": "Verschlingender Schatten",
+  "Kabalite Warriors": "Kabalenkrieger",
+  "Wyches": "Hagashîn",
+  "Kabalite Trueborn": "Fleischgeborene der Kabale",
+  "Shredder Drones": "Schredder-Drohnen",
+  "Talos": "Talos",
+  "Hellions": "Hellions",
+  "Arena Training": "Arenatraining",
+  "Tormented Slaves": "Gequälte Sklaven",
+  "Scourges": "Harpyien",
+  "Khymerae Pack": "Khymärenrudel",
+  "Raider": "Schattenbarke",
+  "Power Node": "Energieknoten",
+  "Incubi": "Inkubi",
+  "Mandrake": "Mandrak",
+  "Beast Pens": "Bestienpferche",
+  "Slave Chamber": "Sklavenkammer",
+  "Wrack": "Folterer",
+  "Sybarite": "Sybarit",
+  "Soul Cage": "Seelenkäfig",
+  "Dark Lance Emplacement": "Schattenlanzen-Stellung",
+  "Blade Barricade": "Klingenbarrikade",
+  "Kabal Gate": "Kabalentor",
+  "Kabal Fortress": "Kabalenfestung",
+  "Black Heart": "Schwarzes Herz",
+  "All-Seeing Eye": "Allsehendes Auge",
+  "Bloodied Claw": "Blutige Klaue",
+  "Emasculators": "Entmanner",
+  "Grief": "Kummer",
+  "Murder": "Mord",
+  "Strife": "Hader",
+  "Violation": "Schändung",
+  "Slave": "Sklave",
+  "Warrior": "Krieger",
+  "Warrior Cannon": "Krieger (Kanone)",
+  "Wych": "Hagashîn",
+  "Scourge": "Harpyie",
+  "Incubus": "Inkubus",
+  "Trueborn": "Fleischgeborener",
+  "Warp Beast": "Warpbestie",
+  "Reaver": "Reaver",
+  "Drone": "Drohne",
+  "Hellion": "Hellion",
+  "Dais": "Thron der Zerstörung",
+  "Great Beast": "Große Bestie",
+  "Headquarters": "Hauptquartier",
+  "Hall Of Blood": "Halle des Blutes",
+  "Arena": "Arena",
+  "Foundry": "Gießerei",
+  "Laboratory": "Labor",
+  "Generator": "Generator",
+  "Node": "Knoten",
+  "Listening Post": "Horchposten",
+  "Listening Post 2": "Horchposten 2",
+  "Listening Post 3": "Horchposten 3",
+  "Cover": "Deckung",
+  "Gate": "Tor"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Erhöht Seelenessenz, wenn gebaut</indent>\n• <indent=3%>Mit Splitterkanone bewaffnet</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Seelenkäfig"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Klingenbarrikade"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Thron der Zerstörung"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Kabalenfestung"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Splitterkanone bewaffnet</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Dunkler Turm I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Hitzelanze bewaffnet</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Dunkler Turm II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Schattenlanze bewaffnet</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Dunkler Turm III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Schattenlanzen-Stellung"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Produziert Infanterie</indent>\n• <indent=3%>Leistet Forschung</indent>\n• <indent=3%>Mit Splitterkanone bewaffnet</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Halle des Blutes"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Produziert Khymären und Reaver-Jetbikes</indent>\n• <indent=3%>Leistet Forschung</indent>\n• <indent=3%>Mit Splitterkanone bewaffnet</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Hagashîn-Arena"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Produziert Fahrzeuge</indent>\n• <indent=3%>Leistet Forschung</indent>\n• <indent=3%>Mit Splitterkanonen bewaffnet</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Gleiterwerkstatt"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Stellt Schredder-Drohnen auf</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Lange Nachladezeit</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Bestienpferche"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Leistet Forschung</indent>\n• <indent=3%>Mit Splitterkanonen bewaffnet</indent>\n• <indent=3%>Mit Impulsblaster bewaffnet</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Sklavenkammer"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Seelenessenz-Gewinn"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Seelenessenz erhalten"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Seelenessenz-Gewinn"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Nicht genügend Seelenessenz"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Baue weitere Hallen des Blutes, um Einheiten parallel zu produzieren."
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Khymären schneller produzieren"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Baue weitere Hagashîn-Arenen, um Einheiten parallel zu produzieren."
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Halle des Blutes errichten"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Hagashîn-Arena errichten"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Baue dieses Gebäude, um Khymären und Reaver-Jetbikes zu produzieren."
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Gleiterwerkstatt errichten"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Sklavenkammer errichten"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Forschung verfügbar: Halle des Blutes"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Forschung verfügbar: Hagashîn-Arena"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Forschung verfügbar: Gleiterwerkstatt"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Forschung verfügbar: Sklavenkammer"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Erhöht den Durchschlag der folgenden Einheiten:\n• <indent=3%>Khymärenrudel</indent>\n• <indent=3%>Reaver-Jetbikes</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Erhöht die Rüstung aller Dark-Eldar-Infanterie.\n\nGilt nicht für:\n• <indent=3%>Reaver-Jetbikes</indent>\n• <indent=3%>Inkubi</indent>\n• <indent=3%>Hellions</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Erhöht den Seelenessenz-Gewinn, wenn Feinden Schaden zugefügt wird."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Größere Seelenessenz"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Erhöht die Rüstung der folgenden Einheiten:\n• <indent=3%>Hagashîn</indent>\n• <indent=3%>Harpyien</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Verringert die Baukosten für alle Gebäude.\n\nGilt nicht für:\n• <indent=3%>Thron der Zerstörung</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Verringert die Produktionszeit für die folgenden Einheiten:\n• <indent=3%>Hagashîn</indent>\n• <indent=3%>Kabalenkrieger</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Erhöht die Reparaturgeschwindigkeit für die folgenden Einheiten:\n• <indent=3%>Gequälte Sklaven</indent>\n• <indent=3%>Folterer</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Erhöht die maximalen LP für Schattenbarken."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Erhöht die Rüstung der folgenden Einheiten:\n• <indent=3%>Hellions</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Schattenbarke</indent>\n• <indent=3%>Thron der Zerstörung</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Verringert die Produktionszeit für Einheiten aus Hallen des Blutes."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Erhöht den gesamten verursachten Schaden der folgenden Einheiten:\n• <indent=3%>Kabalenkrieger</indent>\n• <indent=3%>Fleischgeborene der Kabale</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Erhöht die Einnahmegeschwindigkeit für Reaver-Jetbikes."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Verringert die Produktionskosten für die folgenden Einheiten:\n• <indent=3%>Fleischgeborene der Kabale</indent>\n• <indent=3%>Inkubi</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Verringert die Produktionskosten für Einheiten aus Hagashîn-Arenen."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Diese Einheiten beginnen nach der Produktion mit Veteranenrang 1:\n• <indent=3%>Hagashîn</indent>\n• <indent=3%>Kabalenkrieger</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Verringert den durch Fahrzeuge erlittenen Schaden der folgenden Einheiten:\n• <indent=3%>Khymärenrudel</indent>\n• <indent=3%>Reaver-Jetbikes</indent>\n• <indent=3%>Schredder-Drohnen</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Verringert für kurze Zeit den gesamten von Feinden verursachten Schaden</indent>\n• <indent=3%>Wirkt auf Feinde in Reichweite</indent>\n• <indent=3%>Das Töten von Feinden in Reichweite verringert die Abklingzeit dieser Fähigkeit</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Stellt 2 Schredder-Drohnen in der Nähe des Kommandanten auf."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "Das Rudel des Bestienmeisters zerfleischt die Zieleinheit, verursacht Schaden und stellt LP wieder her, falls das Ziel organisch war."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Stellt Schredder-Drohnen in der Nähe des Kommandanten auf."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Verringert den durch Fahrzeuge erlittenen Schaden der folgenden Einheiten:\n• <indent=3%>Khymärenrudel</indent>\n• <indent=3%>Reaver-Jetbikes</indent>\n• <indent=3%>Schredder-Drohnen</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Wirbelnde Klingen"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Plasmagranaten"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Erhöht maximale LP, EP-Gewinn und verursachten Schaden der angeschlossenen Einheit."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Erhöht maximale LP, EP-Gewinn und verursachten Schaden der angeschlossenen Einheit."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Feuert einen Splitterhagel auf den Zielort und verursacht Flächenschaden."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Feuert einen Splitterhagel auf den Zielort und verursacht Flächenschaden."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Splittersturm"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Splittersturm"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Ruft Schattenlanzen-Sperrfeuer auf den Zielort herab und verursacht Flächenschaden</indent>\n• <indent=3%>Hat eine Chance, zufällige Dark-Eldar-Einheiten aufzustellen</indent>\n• <indent=3%>Auf diese Weise aufgestellte Einheiten werden nach dem Tod nicht wiederhergestellt</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Nicht genug Seelenessenz"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Dark-Eldar-Gefechtsoptionen"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Stellt mehrere unkontrollierbare Schredder-Drohnen am Zielort auf."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Schredder-Drohnen-Ansturm"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Ruft Schattenlanzen-Sperrfeuer auf den Zielort herab, verursacht Flächenschaden und stellt zufällige Dark-Eldar-Einheiten auf."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Erhöht für kurze Zeit Angriffsgeschwindigkeit und verursachten Schaden aller Einheiten und Gebäude</indent>\n• <indent=3%>Erhöhte Wirksamkeit in der Nähe von Seelenkäfigen</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Entfesselt die Seelenessenz"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Stellt ein Khymärenrudel am Zielort auf."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Stellt eine Einheit Reaver-Jetbikes am Zielort auf."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Alpha-Khymäre"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Bestienmeister"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Bestienmeister"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Bestienmeister"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Bestienmeister"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Bestienmeister"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Sukkubus"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Khymärenrudel"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Schredder-Drohnen"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>\n• <indent=3%>Kostenlos bei maximaler Seelenessenz</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Hagashîn"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Hellions"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Fleischgeborene der Kabale"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Thron der Zerstörung"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Gequälte Sklaven"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Gequälte Sklaven"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Schattenbarke"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Schattenbarke"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Schattenbarke"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Inkubi"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Folterer"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Niedrige Widerstandskraft</indent>\n• <indent=3%>Kostenlos bei maximaler Seelenessenz</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Kabalenkrieger"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Reaver-Jetbikes"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Harpyien"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Dark-Eldar-Leiche"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Archon"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Archon"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Archon"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Archon"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandrak"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Haemonculus"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Stellt 2 Schredder-Drohnen in der Nähe des Kommandanten auf."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Verringert den durch Fahrzeuge erlittenen Schaden der folgenden Einheiten:\n• <indent=3%>Khymärenrudel</indent>\n• <indent=3%>Reaver-Jetbikes</indent>\n• <indent=3%>Schredder-Drohnen</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Verringert für kurze Zeit den gesamten von Feinden verursachten Schaden</indent>\n• <indent=3%>Wirkt auf Feinde in Reichweite</indent>\n• <indent=3%>Das Töten von Feinden in Reichweite verringert die Abklingzeit dieser Fähigkeit</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Stellt 2 Schredder-Drohnen in der Nähe des Kommandanten auf."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "Das Rudel des Bestienmeisters zerfleischt die Zieleinheit, verursacht Schaden und stellt LP wieder her, falls das Ziel organisch war."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Stellt Schredder-Drohnen in der Nähe des Kommandanten auf."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Verringert den durch Fahrzeuge erlittenen Schaden der folgenden Einheiten:\n• <indent=3%>Khymärenrudel</indent>\n• <indent=3%>Reaver-Jetbikes</indent>\n• <indent=3%>Schredder-Drohnen</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Verbessert die Standardbewaffnung</indent>\n• <indent=3%>Gut gegen die meisten Ziele</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Wirbelnde Klingen</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Fügt dieser Einheit ein Mitglied hinzu</indent>\n• <indent=3%>Erhöht gesamten verursachten Schaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasmagranaten</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Impulsblaster"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Hitzelanzen"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Dunkler Turm I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Dunkler Turm II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Dunkler Turm III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Kombi-Hitzelanze"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Splitterkanone"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Erhöht maximale LP, EP-Gewinn und verursachten Schaden der angeschlossenen Einheit."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Splitterkanone"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Impulsblaster"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Verbessert die Standardbewaffnung</indent>\n• <indent=3%>Hervorragend gegen Infanterie</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Splittersturm</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Zwillingssplitterkanone"
+  ]
+ }
+}

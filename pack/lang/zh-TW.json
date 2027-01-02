@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "黑暗靈族",
+  "Archon": "執政官",
+  "Kabal lord leading the raid.": "率領劫掠的陰謀團領主。",
+  "Succubus": "魅魔",
+  "Arena champion of a Wych Cult.": "巫靈教派的競技場冠軍。",
+  "Haemonculus": "血伶人",
+  "Flesh-sculptor of the covens.": "血伶人巫會的血肉雕塑家。",
+  "Beastmaster": "馴獸師",
+  "Drives the beast packs on foot.": "徒步驅趕獸群。",
+  "Soul Essence": "靈魂精華",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "從垂死者身上撕扯而來：你的劫掠者每擊殺一名敵人，都能增加靈魂精華。",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>靈魂精華爆滿時免費</indent>",
+  "Increases repair speed for Tormented Slaves.": "提升受虐奴隸的維修速度。",
+  "Combat Drugs": "戰鬥藥劑",
+  "Moves and attacks faster for a duration.": "一段時間內提升移動與攻擊速度。",
+  "Hekatrix": "赫卡特里克斯",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>在此單位中再增加一個成員</indent>\n• <indent=3%>提升所有造成的傷害</indent>\n\n賦予能力：\n• <indent=3%><b>戰鬥藥劑</b></indent>",
+  "Perfect Stroke": "完美一擊",
+  "Deals more damage and cuts deeper into armour for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Lance Volley": "光矛齊射",
+  "Increases attack speed for a duration.": "一段時間內提升攻擊速度。",
+  "Pounce": "猛撲",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "躍向目標位置，無視障礙物，並在落地時造成傷害。",
+  "Razor Pass": "剃刀掠襲",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Paralysing Vapours": "麻痺毒霧",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Shadow Step": "暗影步",
+  "Vanish and appear at target location in range.": "消失並出現在範圍內的目標位置。",
+  "Reap": "收割",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "撕裂目標敵人，擊殺一個成員，若目標為活物則補充生命值。對機械則改為造成傷害。",
+  "Hit and Run": "打帶跑",
+  "Moves faster and takes less damage for a duration.": "一段時間內提升移動速度，並降低受到的傷害。",
+  "Night Veil": "暗夜面紗",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Splinter Racks": "裂片彈架",
+  "Soul Trap": "靈魂陷阱",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "奪走目標敵人一個成員的性命，並補充生命值。對指揮官與機械則改為造成傷害。",
+  "Arena Leap": "競技場跳躍",
+  "Crucible of Malediction": "詛咒坩堝",
+  "Release tormented souls at target location, dealing area damage.": "在目標位置釋放受折磨的靈魂，造成範圍傷害。",
+  "Dulled Nerves": "鈍化神經",
+  "Dark Eldar nearby take less damage.": "降低附近黑暗靈族受到的傷害。",
+  "Loose the Pack": "放出獸群",
+  "Call a Khymerae Pack to the Commander's side.": "召喚一個凱美拉獸群至指揮官身旁。",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>可衝過敵人</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>削弱附近敵人</indent>\n• <indent=3%>短射程效果佳</indent>\n• <indent=3%>耐力中等</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>可消失並重新出現</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>減輕友軍痛楚</indent>",
+  "Shadow Infantry": "暗影步兵",
+  "Flesh-Sculptor": "血肉雕塑家",
+  "Explosive Drones": "爆炸無人機",
+  "All-Purpose Pain Engine": "多功能痛苦引擎",
+  "Melee Pain Engine": "近戰痛苦引擎",
+  "Anti-Armour Pain Engine": "對裝甲痛苦引擎",
+  "Anti-Infantry Pain Engine": "對步兵痛苦引擎",
+  "Super-Heavy Skimmer": "超重型反重力載具",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "黑暗靈族策略會隨靈魂精華增加而解鎖。你的劫掠者每擊殺一名敵人都能獲得靈魂精華，建造靈魂牢籠亦然。",
+  "Build Soul Cages or kill enemies": "建造靈魂牢籠或擊殺敵人",
+  "Objective Available": "目標出現",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "對黑暗靈族無效：靈魂精華來自擊殺，而非造成的傷害。",
+  "Blood Frenzy": "鮮血狂亂",
+  "Arena Beasts": "競技場野獸",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$他們的靈魂開始流淌！",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$我們的精華日益增長！",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$靈魂多得滿溢！",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$讓他們尖叫吧！",
+  "Utility Infantry": "輔助步兵",
+  "Splinter Pods": "裂片莢艙",
+  "Pack Leader": "獸群首領",
+  "Trueborn Levy": "真裔徵召",
+  "Stolen Vitality": "竊取活力",
+  "Parting Cruelty": "臨別殘虐",
+  "Splinter Storm": "裂片風暴",
+  "Toughened Hide": "堅韌外皮",
+  "Hellglaive": "地獄長刃",
+  "Agoniser": "痛苦鞭",
+  "Expendable Retinue": "棄子親衛隊",
+  "Howl of the Pack": "獸群嚎叫",
+  "Beastmaster's Whip": "馴獸師之鞭",
+  "Webway Strike": "網道突襲",
+  "Great Kabal Levy": "陰謀團大徵召",
+  "Shardnet": "碎刃網",
+  "Huskblade Sweep": "枯骨刃橫掃",
+  "Grenade Stockpile": "手榴彈儲備",
+  "Slave Labour": "奴隸勞役",
+  "Kabal Overlord": "陰謀團霸主",
+  "Blade Dancer": "刀刃舞者",
+  "Power from Pain": "痛苦之力",
+  "Razorflails": "剃刀連枷",
+  "Kabal Muster": "陰謀團集結",
+  "Shadow Field": "暗影力場",
+  "Beast Charge": "野獸衝鋒",
+  "Impaler": "穿刺戟",
+  "Splinter Pistol": "裂片手槍",
+  "Fortified Posts": "加固崗哨",
+  "Whirling Blades": "迴旋之刃",
+  "Plasma Grenades": "電漿手榴彈",
+  "Arena Champion": "競技場冠軍",
+  "Blast Pistol": "爆能手槍",
+  "Webway Muster": "網道集結",
+  "Reaver Outriders": "掠奪者先遣者",
+  "Kabal Levy": "陰謀團徵召",
+  "Wych Cult Levy": "巫靈教派徵召",
+  "Release Drones": "釋放無人機",
+  "Master Marksman": "射擊大師",
+  "Savage Bite": "凶殘啃咬",
+  "Blaster": "爆槍",
+  "Dais of Destruction": "毀滅王座",
+  "Shared Cruelty": "共享殘虐",
+  "Soul Harvest": "靈魂收割",
+  "Webway Link": "網道連結",
+  "More Reavers": "更多掠奪者",
+  "Twin Splinter Rifle": "雙聯裂片步槍",
+  "Post Armaments": "崗哨武裝",
+  "Reaver Raid": "掠奪者突襲",
+  "Armed Tower": "武裝塔樓",
+  "Great Tower": "宏偉塔樓",
+  "Hardened Drones": "強化無人機",
+  "Kabalite Armour": "陰謀團護甲",
+  "Detonate": "引爆",
+  "Ghostplate Armour I": "幽靈護甲 I",
+  "Ghostplate Armour II": "幽靈護甲 II",
+  "Reinforced Spires": "強化尖塔",
+  "Reinforced Hulls I": "強化車體 I",
+  "Reinforced Hulls II": "強化車體 II",
+  "Veteran Raiders": "老練劫掠者",
+  "Khymerae Hunt": "凱美拉獸狩獵",
+  "More Wyches": "更多巫靈",
+  "Haywire Blaster": "電磁爆槍",
+  "More Hellions": "更多地獄惡徒",
+  "More Trueborn": "更多真裔",
+  "Shredders": "撕裂槍",
+  "More Warriors": "更多戰士",
+  "Cult Fury": "教派之怒",
+  "Skyleap": "凌空躍升",
+  "Larger Pack": "大型獸群",
+  "Disintegrator Cannon": "分解砲",
+  "Blasters": "爆槍",
+  "Splinter Cannon": "裂片砲",
+  "More Scourges": "更多天罰者",
+  "Dark Lance Barrage": "黑暗光矛彈幕",
+  "Honed Blades": "精進刀刃",
+  "Night Shields I": "暗夜護盾 I",
+  "Night Shields II": "暗夜護盾 II",
+  "Slave Tithe I": "奴隸貢賦 I",
+  "Slave Tithe II": "奴隸貢賦 II",
+  "Slave Tithe III": "奴隸貢賦 III",
+  "Drone Swarm": "無人機蜂群",
+  "More Incubi": "更多夢魘",
+  "Poisoned Blades I": "淬毒刀刃 I",
+  "Poisoned Blades II": "淬毒刀刃 II",
+  "Spire Armaments I": "尖塔武裝 I",
+  "Spire Armaments II": "尖塔武裝 II",
+  "Wychsuits": "巫靈戰衣",
+  "Self-Mending Hulls": "自癒車體",
+  "Torment": "折磨",
+  "Razorwing Flock": "剃翼鳥群",
+  "Liquifier Guns": "液化槍",
+  "Dark Lance Battery": "黑暗光矛砲組",
+  "Baleblast": "災厄爆破",
+  "Sharpened Talons": "銳化利爪",
+  "Slave Artisans": "奴隸工匠",
+  "Raider Plating": "掠襲者裝甲",
+  "Splinter Potency": "裂片毒效",
+  "Eager Raiders": "急切劫掠者",
+  "Envenomed Volley": "淬毒齊射",
+  "Heat Lance": "熱能光矛",
+  "Shock Prow": "衝擊艦首",
+  "Dark Lance": "黑暗光矛",
+  "Disintegrator Battery": "分解砲砲組",
+  "Elite Conditioning I": "精英磨練 I",
+  "Elite Conditioning II": "精英磨練 II",
+  "Emplacement Armaments I": "砲台武裝 I",
+  "Emplacement Armaments II": "砲台武裝 II",
+  "Alpha Khymera": "凱美拉獸首領",
+  "Shredder": "撕裂槍",
+  "Macro-Scalpels": "巨型解剖刀",
+  "Plasma Output I": "電漿輸出 I",
+  "Plasma Output II": "電漿輸出 II",
+  "Plasma Output III": "電漿輸出 III",
+  "Dark Schemes": "黑暗詭計",
+  "Forced Labour": "強制勞役",
+  "Plasma Generator": "電漿發電機",
+  "Larger Squad": "大型小隊",
+  "Toxin Refinement I": "毒素精煉 I",
+  "Toxin Refinement II": "毒素精煉 II",
+  "Soul Thirst": "靈魂渴求",
+  "Plasma Siphons I": "電漿虹吸器 I",
+  "Plasma Siphons II": "電漿虹吸器 II",
+  "Plasma Siphons III": "電漿虹吸器 III",
+  "Dark Tower": "黑暗塔樓",
+  "Reaver Jetbikes": "掠奪者噴射機車",
+  "Hall of Blood": "鮮血大廳",
+  "Wych Cult Arena": "巫靈教派競技場",
+  "Skimmer Shop": "反重力載具工坊",
+  "Haemonculus Laboratory": "血伶人實驗室",
+  "Devouring Shadow": "吞噬之影",
+  "Kabalite Warriors": "陰謀團戰士",
+  "Wyches": "巫靈",
+  "Kabalite Trueborn": "陰謀團真裔",
+  "Shredder Drones": "撕裂無人機",
+  "Talos": "塔洛斯",
+  "Hellions": "地獄惡徒",
+  "Arena Training": "競技場訓練",
+  "Tormented Slaves": "受虐奴隸",
+  "Scourges": "天罰者",
+  "Khymerae Pack": "凱美拉獸群",
+  "Raider": "掠襲者",
+  "Power Node": "電力節點",
+  "Incubi": "夢魘",
+  "Mandrake": "曼德雷克",
+  "Beast Pens": "獸欄",
+  "Slave Chamber": "奴隸室",
+  "Wrack": "殘軀者",
+  "Sybarite": "錫巴里特",
+  "Soul Cage": "靈魂牢籠",
+  "Dark Lance Emplacement": "黑暗光矛砲台",
+  "Blade Barricade": "刀刃路障",
+  "Kabal Gate": "陰謀團大門",
+  "Kabal Fortress": "陰謀團要塞",
+  "Black Heart": "黑心陰謀團",
+  "All-Seeing Eye": "全視之眼",
+  "Bloodied Claw": "染血之爪",
+  "Emasculators": "閹割者",
+  "Grief": "悲慟",
+  "Murder": "謀殺",
+  "Strife": "紛爭",
+  "Violation": "侵犯",
+  "Slave": "奴隸",
+  "Warrior": "戰士",
+  "Warrior Cannon": "戰士裂片砲",
+  "Wych": "巫靈",
+  "Scourge": "天罰者",
+  "Incubus": "夢魘",
+  "Trueborn": "真裔",
+  "Warp Beast": "亞空間野獸",
+  "Reaver": "掠奪者",
+  "Drone": "無人機",
+  "Hellion": "地獄惡徒",
+  "Dais": "王座",
+  "Great Beast": "巨獸",
+  "Headquarters": "總部",
+  "Hall Of Blood": "鮮血大廳",
+  "Arena": "競技場",
+  "Foundry": "鑄造廠",
+  "Laboratory": "實驗室",
+  "Generator": "發電機",
+  "Node": "節點",
+  "Listening Post": "監聽站",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Cover": "掩體",
+  "Gate": "大門"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>建造完畢時增加靈魂精華</indent>\n• <indent=3%>裝備裂片砲</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "靈魂牢籠"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "刀刃路障"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "毀滅王座"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "陰謀團要塞"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備裂片砲</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "黑暗塔樓 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備熱能光矛</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "黑暗塔樓 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備黑暗光矛</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "黑暗塔樓 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "黑暗光矛砲台"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>生產步兵</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備裂片砲</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "鮮血大廳"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>生產凱美拉獸與掠奪者噴射機車</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備裂片砲</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "巫靈教派競技場"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>生產載具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>裝備裂片砲</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "反重力載具工坊"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>部署撕裂無人機</indent>\n• <indent=3%>對載具效果佳</indent>\n• <indent=3%>充能時間長</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "獸欄"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>提供研究</indent>\n• <indent=3%>裝備裂片砲</indent>\n• <indent=3%>裝備電磁爆槍</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "奴隸室"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "靈魂精華獲得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "已獲得靈魂精華"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "靈魂精華獲得量"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "靈魂精華不足"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "建造更多鮮血大廳，可同時生產多個單位"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "凱美拉獸生產速度加快"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "建造更多巫靈教派競技場，可同時生產多個單位"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "建造鮮血大廳"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "建造巫靈教派競技場"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "建造以生產凱美拉獸與掠奪者噴射機車"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "建造反重力載具工坊"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "建造奴隸室"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "可進行研究：鮮血大廳"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "可進行研究：巫靈教派競技場"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "可進行研究：反重力載具工坊"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "可進行研究：奴隸室"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "提升下列單位的穿甲：\n• <indent=3%>凱美拉獸群</indent>\n• <indent=3%>掠奪者噴射機車</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "提升所有黑暗靈族步兵的護甲。\n\n不適用於：\n• <indent=3%>掠奪者噴射機車</indent>\n• <indent=3%>夢魘</indent>\n• <indent=3%>地獄惡徒</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "增加對敵人造成傷害時的靈魂精華獲得量。"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "更多靈魂精華"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "提升下列單位的護甲：\n• <indent=3%>巫靈</indent>\n• <indent=3%>天罰者</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "降低所有建築的建造費用。\n\n不適用於：\n• <indent=3%>毀滅王座</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "縮短下列單位的生產時間：\n• <indent=3%>巫靈</indent>\n• <indent=3%>陰謀團戰士</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "提升下列單位的維修速度：\n• <indent=3%>受虐奴隸</indent>\n• <indent=3%>殘軀者</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "增加掠襲者的最大生命值。"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "提升下列單位的護甲：\n• <indent=3%>地獄惡徒</indent>\n• <indent=3%>塔洛斯</indent>\n• <indent=3%>掠襲者</indent>\n• <indent=3%>毀滅王座</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "縮短鮮血大廳單位的生產時間。"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "提升下列單位造成的所有傷害：\n• <indent=3%>陰謀團戰士</indent>\n• <indent=3%>陰謀團真裔</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "提升掠奪者噴射機車的佔領速度。"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "降低下列單位的生產成本：\n• <indent=3%>陰謀團真裔</indent>\n• <indent=3%>夢魘</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "降低巫靈教派競技場單位的生產成本。"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "下列單位生產時初始即為老兵等級 1：\n• <indent=3%>巫靈</indent>\n• <indent=3%>陰謀團戰士</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>凱美拉獸群</indent>\n• <indent=3%>掠奪者噴射機車</indent>\n• <indent=3%>撕裂無人機</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一段時間內降低敵人造成的所有傷害</indent>\n• <indent=3%>對範圍內的敵人生效</indent>\n• <indent=3%>擊殺範圍內的敵人可縮短此能力的冷卻時間</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "在指揮官附近部署 2 架撕裂無人機。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "馴獸師的獸群撕咬目標單位，造成傷害，若目標為生物則補充生命值。"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "在指揮官附近部署一架撕裂無人機。"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>凱美拉獸群</indent>\n• <indent=3%>掠奪者噴射機車</indent>\n• <indent=3%>撕裂無人機</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "迴旋之刃"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "電漿手榴彈"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "朝目標位置發射如雨的裂片，造成範圍傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "朝目標位置發射如雨的裂片，造成範圍傷害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "裂片風暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "裂片風暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>對目標位置降下黑暗光矛彈幕，造成範圍傷害</indent>\n• <indent=3%>有機率部署隨機黑暗靈族單位</indent>\n• <indent=3%>以此方式部署的單位陣亡後無法補充</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "靈魂精華不足"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "黑暗靈族策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "在目標位置部署多架無法控制的撕裂無人機。"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "撕裂無人機狂奔"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "對目標位置降下黑暗光矛彈幕，造成範圍傷害並部署隨機黑暗靈族單位。"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>一段時間內提升所有單位與建築的攻擊速度和造成的傷害</indent>\n• <indent=3%>在靈魂牢籠附近效果更高</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "釋放靈魂精華"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "將一個凱美拉獸群單位部署至目標位置。"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "將一個掠奪者噴射機車單位部署至目標位置。"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "凱美拉獸首領"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "馴獸師"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "馴獸師"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "馴獸師"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "馴獸師"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "馴獸師"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "魅魔"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "凱美拉獸群"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "撕裂無人機"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>靈魂精華爆滿時免費</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "巫靈"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "地獄惡徒"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "陰謀團真裔"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "毀滅王座"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "受虐奴隸"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "受虐奴隸"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "掠襲者"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "掠襲者"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "掠襲者"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "夢魘"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "殘軀者"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>靈魂精華爆滿時免費</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "陰謀團戰士"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "掠奪者噴射機車"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "天罰者"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "黑暗靈族屍體"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "執政官"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "執政官"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "執政官"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "執政官"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "曼德雷克"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "血伶人"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "在指揮官附近部署 2 架撕裂無人機。"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>凱美拉獸群</indent>\n• <indent=3%>掠奪者噴射機車</indent>\n• <indent=3%>撕裂無人機</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一段時間內降低敵人造成的所有傷害</indent>\n• <indent=3%>對範圍內的敵人生效</indent>\n• <indent=3%>擊殺範圍內的敵人可縮短此能力的冷卻時間</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "在指揮官附近部署 2 架撕裂無人機。"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "馴獸師的獸群撕咬目標單位，造成傷害，若目標為生物則補充生命值。"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "在指揮官附近部署一架撕裂無人機。"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "降低下列單位受到的載具傷害：\n• <indent=3%>凱美拉獸群</indent>\n• <indent=3%>掠奪者噴射機車</indent>\n• <indent=3%>撕裂無人機</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段時間內提升範圍內單位造成的傷害。"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>升級預設武器</indent>\n• <indent=3%>對大多數目標效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>迴旋之刃</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>在此單位中再增加一個成員</indent>\n• <indent=3%>提升所有造成的傷害</indent>\n\n賦予能力：\n• <indent=3%><b>電漿手榴彈</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "電磁爆槍"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "熱能光矛"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "黑暗塔樓 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "黑暗塔樓 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "黑暗塔樓 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "組合熱能光矛"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "裂片砲"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "提升附編單位的最大生命值、經驗值獲得量和造成的傷害。"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "裂片砲"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "電磁爆槍"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>升級預設武器</indent>\n• <indent=3%>對步兵效果極佳</indent>\n\n賦予能力：\n• <indent=3%><b>裂片風暴</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "雙聯裂片砲"
+  ]
+ }
+}

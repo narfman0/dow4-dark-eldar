@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "다크 엘다",
+  "Archon": "아콘",
+  "Kabal lord leading the raid.": "습격을 이끄는 카발의 군주.",
+  "Succubus": "서큐버스",
+  "Arena champion of a Wych Cult.": "위치 컬트의 투기장 챔피언.",
+  "Haemonculus": "해몬쿨루스",
+  "Flesh-sculptor of the covens.": "코븐의 살점 조각가.",
+  "Beastmaster": "비스트마스터",
+  "Drives the beast packs on foot.": "두 발로 뛰며 야수 무리를 몬다.",
+  "Soul Essence": "영혼 정수",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "죽어 가는 자에게서 뜯어낸다. 습격자들이 적을 죽일 때마다 차오른다.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>영혼 정수가 최대치일 때 무료</indent>",
+  "Increases repair speed for Tormented Slaves.": "고통받는 노예의 수리 속도가 빨라집니다.",
+  "Combat Drugs": "전투 약물",
+  "Moves and attacks faster for a duration.": "일정 시간 동안 이동 속도와 공격 속도가 증가합니다.",
+  "Hekatrix": "헤카트릭스",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>이 유닛에 분대원을 추가함</indent>\n• <indent=3%>주는 모든 피해 증가</indent>\n\n능력 부여:\n• <indent=3%><b>전투 약물</b></indent>",
+  "Perfect Stroke": "완벽한 일격",
+  "Deals more damage and cuts deeper into armour for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Lance Volley": "랜스 일제사격",
+  "Increases attack speed for a duration.": "일정 시간 동안 공격 속도가 증가합니다.",
+  "Pounce": "덮치기",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "장애물을 무시하고 대상 지점으로 도약하여 착지할 때 피해를 줍니다.",
+  "Razor Pass": "면도날 질주",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Paralysing Vapours": "마비 증기",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Shadow Step": "그림자 걸음",
+  "Vanish and appear at target location in range.": "사라졌다가 범위 내의 대상 지점에 나타납니다.",
+  "Reap": "수확",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "적 대상을 물어뜯어 분대원 하나를 처치하고, 살아있는 대상이면 체력을 회복합니다. 기계에는 대신 피해를 줍니다.",
+  "Hit and Run": "치고 빠지기",
+  "Moves faster and takes less damage for a duration.": "일정 시간 동안 이동 속도가 증가하고 받는 피해량이 감소합니다.",
+  "Night Veil": "밤의 장막",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Splinter Racks": "스플린터 랙",
+  "Soul Trap": "영혼의 덫",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "적 대상의 분대원 하나의 목숨을 빼앗고 체력을 회복합니다. 지휘관과 기계는 대신 피해를 받습니다.",
+  "Arena Leap": "투기장 도약",
+  "Crucible of Malediction": "저주의 도가니",
+  "Release tormented souls at target location, dealing area damage.": "대상 지점에 고통받는 영혼을 풀어 광역 피해를 줍니다.",
+  "Dulled Nerves": "무뎌진 신경",
+  "Dark Eldar nearby take less damage.": "주변의 다크 엘다가 받는 피해량이 감소합니다.",
+  "Loose the Pack": "무리 풀기",
+  "Call a Khymerae Pack to the Commander's side.": "지휘관 곁으로 카이메라 무리를 부릅니다.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>적을 뚫고 돌격함</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>주변의 적을 약화시킴</indent>\n• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>내구도 보통</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>사라졌다가 다시 나타날 수 있음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>동맹의 고통을 무디게 함</indent>",
+  "Shadow Infantry": "그림자 보병",
+  "Flesh-Sculptor": "살점 조각가",
+  "Explosive Drones": "폭발성 드론",
+  "All-Purpose Pain Engine": "만능형 페인 엔진",
+  "Melee Pain Engine": "근접 페인 엔진",
+  "Anti-Armour Pain Engine": "대장갑 페인 엔진",
+  "Anti-Infantry Pain Engine": "대보병 페인 엔진",
+  "Super-Heavy Skimmer": "초중형 스키머",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "다크 엘다 스트라타젬은 영혼 정수가 쌓이면 잠금 해제됩니다. 습격자들이 적을 죽이거나 영혼 감옥을 건설하면 영혼 정수를 얻습니다.",
+  "Build Soul Cages or kill enemies": "영혼 감옥을 건설하거나 적을 처치하십시오",
+  "Objective Available": "목표 준비됨",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "다크 엘다에게는 효과 없음: 영혼 정수는 주는 피해가 아니라 처치를 통해 얻습니다.",
+  "Blood Frenzy": "피의 광란",
+  "Arena Beasts": "투기장의 야수",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$놈들의 영혼이 흘러나오기 시작한다!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$우리의 정수가 차오른다!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$영혼이 넘쳐흐른다!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$비명을 지르게 해 주마!",
+  "Utility Infantry": "보조 보병",
+  "Splinter Pods": "스플린터 포드",
+  "Pack Leader": "무리 우두머리",
+  "Trueborn Levy": "트루본 징집",
+  "Stolen Vitality": "빼앗은 활력",
+  "Parting Cruelty": "마지막 잔혹함",
+  "Splinter Storm": "스플린터 폭풍",
+  "Toughened Hide": "질겨진 가죽",
+  "Hellglaive": "헬글레이브",
+  "Agoniser": "애거나이저",
+  "Expendable Retinue": "소모용 수행대",
+  "Howl of the Pack": "무리의 울부짖음",
+  "Beastmaster's Whip": "비스트마스터의 채찍",
+  "Webway Strike": "웹웨이 강습",
+  "Great Kabal Levy": "위대한 카발 징집",
+  "Shardnet": "샤드넷",
+  "Huskblade Sweep": "허스크블레이드 휩쓸기",
+  "Grenade Stockpile": "수류탄 비축",
+  "Slave Labour": "노예 노동",
+  "Kabal Overlord": "카발의 대군주",
+  "Blade Dancer": "칼날 무희",
+  "Power from Pain": "고통에서 얻는 힘",
+  "Razorflails": "레이저플레일",
+  "Kabal Muster": "카발 소집",
+  "Shadow Field": "섀도우 필드",
+  "Beast Charge": "야수 돌격",
+  "Impaler": "임페일러",
+  "Splinter Pistol": "스플린터 피스톨",
+  "Fortified Posts": "초소 요새화",
+  "Whirling Blades": "소용돌이치는 칼날",
+  "Plasma Grenades": "플라스마 수류탄",
+  "Arena Champion": "투기장 챔피언",
+  "Blast Pistol": "블래스트 피스톨",
+  "Webway Muster": "웹웨이 소집",
+  "Reaver Outriders": "리버 선봉대",
+  "Kabal Levy": "카발 징집",
+  "Wych Cult Levy": "위치 컬트 징집",
+  "Release Drones": "드론 방출",
+  "Master Marksman": "저격의 대가",
+  "Savage Bite": "흉포한 물어뜯기",
+  "Blaster": "블래스터",
+  "Dais of Destruction": "파괴의 단상",
+  "Shared Cruelty": "나누는 잔혹함",
+  "Soul Harvest": "영혼 수확",
+  "Webway Link": "웹웨이 연결",
+  "More Reavers": "리버 추가",
+  "Twin Splinter Rifle": "트윈 스플린터 라이플",
+  "Post Armaments": "초소 무장",
+  "Reaver Raid": "리버 습격",
+  "Armed Tower": "무장한 탑",
+  "Great Tower": "거대한 탑",
+  "Hardened Drones": "드론 강화",
+  "Kabalite Armour": "카발라이트 갑옷",
+  "Detonate": "기폭",
+  "Ghostplate Armour I": "고스트플레이트 갑옷 I",
+  "Ghostplate Armour II": "고스트플레이트 갑옷 II",
+  "Reinforced Spires": "첨탑 보강",
+  "Reinforced Hulls I": "선체 보강 I",
+  "Reinforced Hulls II": "선체 보강 II",
+  "Veteran Raiders": "베테랑 습격자",
+  "Khymerae Hunt": "카이메라 사냥",
+  "More Wyches": "위치 분대원 추가",
+  "Haywire Blaster": "헤이와이어 블래스터",
+  "More Hellions": "헬리온 추가",
+  "More Trueborn": "트루본 추가",
+  "Shredders": "슈레더",
+  "More Warriors": "워리어 추가",
+  "Cult Fury": "컬트의 분노",
+  "Skyleap": "하늘 도약",
+  "Larger Pack": "더 큰 무리",
+  "Disintegrator Cannon": "디스인티그레이터 캐논",
+  "Blasters": "블래스터",
+  "Splinter Cannon": "스플린터 캐논",
+  "More Scourges": "스커지 추가",
+  "Dark Lance Barrage": "다크 랜스 포격",
+  "Honed Blades": "연마된 칼날",
+  "Night Shields I": "나이트 실드 I",
+  "Night Shields II": "나이트 실드 II",
+  "Slave Tithe I": "노예 공물 I",
+  "Slave Tithe II": "노예 공물 II",
+  "Slave Tithe III": "노예 공물 III",
+  "Drone Swarm": "드론 떼",
+  "More Incubi": "인큐비 추가",
+  "Poisoned Blades I": "독 묻은 칼날 I",
+  "Poisoned Blades II": "독 묻은 칼날 II",
+  "Spire Armaments I": "첨탑 무장 I",
+  "Spire Armaments II": "첨탑 무장 II",
+  "Wychsuits": "위치슈트",
+  "Self-Mending Hulls": "자가 수선 선체",
+  "Torment": "고통",
+  "Razorwing Flock": "레이저윙 떼",
+  "Liquifier Guns": "리퀴파이어 건",
+  "Dark Lance Battery": "다크 랜스 포열",
+  "Baleblast": "베일블래스트",
+  "Sharpened Talons": "날 선 발톱",
+  "Slave Artisans": "노예 장인",
+  "Raider Plating": "레이더 장갑판",
+  "Splinter Potency": "스플린터 독성",
+  "Eager Raiders": "굶주린 습격자",
+  "Envenomed Volley": "맹독 일제사격",
+  "Heat Lance": "히트 랜스",
+  "Shock Prow": "쇼크 프라우",
+  "Dark Lance": "다크 랜스",
+  "Disintegrator Battery": "디스인티그레이터 포열",
+  "Elite Conditioning I": "정예 훈련 I",
+  "Elite Conditioning II": "정예 훈련 II",
+  "Emplacement Armaments I": "포대 무장 I",
+  "Emplacement Armaments II": "포대 무장 II",
+  "Alpha Khymera": "알파 카이메라",
+  "Shredder": "슈레더",
+  "Macro-Scalpels": "대형 메스",
+  "Plasma Output I": "플라스마 출력 I",
+  "Plasma Output II": "플라스마 출력 II",
+  "Plasma Output III": "플라스마 출력 III",
+  "Dark Schemes": "어둠의 계략",
+  "Forced Labour": "강제 노역",
+  "Plasma Generator": "플라스마 발전기",
+  "Larger Squad": "더 큰 분대",
+  "Toxin Refinement I": "독소 정제 I",
+  "Toxin Refinement II": "독소 정제 II",
+  "Soul Thirst": "영혼의 갈증",
+  "Plasma Siphons I": "플라스마 흡수기 I",
+  "Plasma Siphons II": "플라스마 흡수기 II",
+  "Plasma Siphons III": "플라스마 흡수기 III",
+  "Dark Tower": "어둠의 탑",
+  "Reaver Jetbikes": "리버 제트바이크",
+  "Hall of Blood": "피의 전당",
+  "Wych Cult Arena": "위치 컬트 투기장",
+  "Skimmer Shop": "스키머 작업장",
+  "Haemonculus Laboratory": "해몬쿨루스 실험실",
+  "Devouring Shadow": "집어삼키는 그림자",
+  "Kabalite Warriors": "카발라이트 워리어",
+  "Wyches": "위치",
+  "Kabalite Trueborn": "카발라이트 트루본",
+  "Shredder Drones": "슈레더 드론",
+  "Talos": "탈로스",
+  "Hellions": "헬리온",
+  "Arena Training": "투기장 훈련",
+  "Tormented Slaves": "고통받는 노예",
+  "Scourges": "스커지",
+  "Khymerae Pack": "카이메라 무리",
+  "Raider": "레이더",
+  "Power Node": "전력 노드",
+  "Incubi": "인큐비",
+  "Mandrake": "맨드레이크",
+  "Beast Pens": "야수 우리",
+  "Slave Chamber": "노예 감방",
+  "Wrack": "랙",
+  "Sybarite": "시버라이트",
+  "Soul Cage": "영혼 감옥",
+  "Dark Lance Emplacement": "다크 랜스 포대",
+  "Blade Barricade": "칼날 방벽",
+  "Kabal Gate": "카발 관문",
+  "Kabal Fortress": "카발 요새",
+  "Black Heart": "블랙 하트",
+  "All-Seeing Eye": "모든 것을 보는 눈",
+  "Bloodied Claw": "피 묻은 발톱",
+  "Emasculators": "이매스큘레이터",
+  "Grief": "비탄",
+  "Murder": "살육",
+  "Strife": "분쟁",
+  "Violation": "유린",
+  "Slave": "노예",
+  "Warrior": "워리어",
+  "Warrior Cannon": "워리어 캐논",
+  "Wych": "위치",
+  "Scourge": "스커지",
+  "Incubus": "인큐비",
+  "Trueborn": "트루본",
+  "Warp Beast": "워프 비스트",
+  "Reaver": "리버",
+  "Drone": "드론",
+  "Hellion": "헬리온",
+  "Dais": "단상",
+  "Great Beast": "거대 야수",
+  "Headquarters": "본부",
+  "Hall Of Blood": "피의 전당",
+  "Arena": "투기장",
+  "Foundry": "주조소",
+  "Laboratory": "실험실",
+  "Generator": "발전기",
+  "Node": "노드",
+  "Listening Post": "청음 초소",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Cover": "엄폐물",
+  "Gate": "관문"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>건설 시 영혼 정수 증가</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "영혼 감옥"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "칼날 방벽"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "파괴의 단상"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "카발 요새"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "어둠의 탑 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>히트 랜스로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "어둠의 탑 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>다크 랜스로 무장함</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "어둠의 탑 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "다크 랜스 포대"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>보병을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "피의 전당"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>카이메라와 리버 제트바이크를 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "위치 컬트 투기장"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>차량을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "스키머 작업장"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>슈레더 드론을 배치함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>충전 시간이 오래 걸림</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "야수 우리"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>연구를 제공함</indent>\n• <indent=3%>스플린터 캐논으로 무장함</indent>\n• <indent=3%>헤이와이어 블래스터로 무장함</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "노예 감방"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "영혼 정수 획득량"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "영혼 정수 획득"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "영혼 정수 획득량"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "영혼 정수 부족"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "피의 전당을 더 건설하여 유닛을 동시에 생산하십시오"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "더 빠르게 카이메라 생산하기"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "위치 컬트 투기장을 더 건설하여 유닛을 동시에 생산하십시오"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "피의 전당 건설"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "위치 컬트 투기장 건설"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "건설 시 카이메라와 리버 제트바이크를 생산할 수 있습니다"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "스키머 작업장 건설"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "노예 감방 건설"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "연구 가능: 피의 전당"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "연구 가능: 위치 컬트 투기장"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "연구 가능: 스키머 작업장"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "연구 가능: 노예 감방"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "다음 유닛의 장갑 관통이 증가합니다.\n• <indent=3%>카이메라 무리</indent>\n• <indent=3%>리버 제트바이크</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "모든 다크 엘다 보병의 장갑이 증가합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>리버 제트바이크</indent>\n• <indent=3%>인큐비</indent>\n• <indent=3%>헬리온</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "적에게 피해를 주었을 때 획득하는 영혼 정수가 증가합니다."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "더 큰 영혼 정수"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>위치</indent>\n• <indent=3%>스커지</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "모든 구조물의 건설 비용이 감소합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>파괴의 단상</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "다음 유닛의 생산 시간이 감소합니다.\n• <indent=3%>위치</indent>\n• <indent=3%>카발라이트 워리어</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "다음 유닛의 수리 속도가 빨라집니다.\n• <indent=3%>고통받는 노예</indent>\n• <indent=3%>랙</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "레이더의 최대 체력이 증가합니다."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>헬리온</indent>\n• <indent=3%>탈로스</indent>\n• <indent=3%>레이더</indent>\n• <indent=3%>파괴의 단상</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "피의 전당에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "다음 유닛이 주는 모든 피해량이 증가합니다.\n• <indent=3%>카발라이트 워리어</indent>\n• <indent=3%>카발라이트 트루본</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "리버 제트바이크의 점령 속도가 향상됩니다."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "다음 유닛의 생산 비용이 감소합니다.\n• <indent=3%>카발라이트 트루본</indent>\n• <indent=3%>인큐비</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "위치 컬트 투기장에서 생산되는 유닛의 생산 비용이 감소합니다."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "다음 유닛이 생산될 때 숙련도 레벨 1로 시작합니다.\n• <indent=3%>위치</indent>\n• <indent=3%>카발라이트 워리어</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>카이메라 무리</indent>\n• <indent=3%>리버 제트바이크</indent>\n• <indent=3%>슈레더 드론</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>일정 시간 동안 적이 주는 모든 피해량이 감소함</indent>\n• <indent=3%>범위 내에 있는 적에게 적용됨</indent>\n• <indent=3%>범위 내에 있는 적을 처치하면 이 능력의 재사용 대기시간이 감소함</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "지휘관 근처에 슈레더 드론 2기를 배치합니다."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "비스트마스터의 무리가 대상 유닛을 물어뜯어 피해를 주고, 생물 대상이면 체력을 회복합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "지휘관 근처에 슈레더 드론을 배치합니다."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>카이메라 무리</indent>\n• <indent=3%>리버 제트바이크</indent>\n• <indent=3%>슈레더 드론</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "소용돌이치는 칼날"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "플라스마 수류탄"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "대상 지점에 스플린터를 퍼부어 광역 피해를 줍니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "대상 지점에 스플린터를 퍼부어 광역 피해를 줍니다."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "스플린터 폭풍"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "스플린터 폭풍"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>대상 지점에 다크 랜스 포격을 퍼부어 광역 피해를 줌</indent>\n• <indent=3%>일정 확률로 무작위 다크 엘다 유닛을 배치함</indent>\n• <indent=3%>이 방식으로 배치된 유닛은 처치되어도 복구되지 않음</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "영혼 정수 부족"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "다크 엘다 스트라타젬"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "대상 지점에 통제할 수 없는 슈레더 드론을 다수 배치합니다."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "슈레더 드론 대이동"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "대상 지점에 다크 랜스 포격을 퍼부어 광역 피해를 주고 무작위 다크 엘다 유닛을 배치합니다."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>일정 시간 동안 모든 유닛과 구조물의 공격 속도와 주는 피해량이 증가함</indent>\n• <indent=3%>영혼 감옥 근처에서 효과가 증가함</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "영혼 정수를 풀어라"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "대상 지점에 카이메라 무리 유닛을 배치합니다."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "대상 지점에 리버 제트바이크 유닛을 배치합니다."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "알파 카이메라"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "비스트마스터"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "비스트마스터"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "서큐버스"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "카이메라 무리"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "슈레더 드론"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>영혼 정수가 최대치일 때 무료</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "위치"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "탈로스"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "탈로스"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "탈로스"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "탈로스"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "탈로스"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "헬리온"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "카발라이트 트루본"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "파괴의 단상"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "고통받는 노예"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "고통받는 노예"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "레이더"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "레이더"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "레이더"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "인큐비"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "랙"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>영혼 정수가 최대치일 때 무료</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "카발라이트 워리어"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "리버 제트바이크"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "스커지"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "다크 엘다 시체"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "아콘"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "아콘"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "아콘"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "아콘"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "맨드레이크"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "해몬쿨루스"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "지휘관 근처에 슈레더 드론 2기를 배치합니다."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>카이메라 무리</indent>\n• <indent=3%>리버 제트바이크</indent>\n• <indent=3%>슈레더 드론</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>일정 시간 동안 적이 주는 모든 피해량이 감소함</indent>\n• <indent=3%>범위 내에 있는 적에게 적용됨</indent>\n• <indent=3%>범위 내에 있는 적을 처치하면 이 능력의 재사용 대기시간이 감소함</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "지휘관 근처에 슈레더 드론 2기를 배치합니다."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "비스트마스터의 무리가 대상 유닛을 물어뜯어 피해를 주고, 생물 대상이면 체력을 회복합니다."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "지휘관 근처에 슈레더 드론을 배치합니다."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "다음 유닛이 차량에게 받는 피해량이 감소합니다.\n• <indent=3%>카이메라 무리</indent>\n• <indent=3%>리버 제트바이크</indent>\n• <indent=3%>슈레더 드론</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>대부분의 대상을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>소용돌이치는 칼날</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>이 유닛에 분대원을 추가함</indent>\n• <indent=3%>주는 모든 피해 증가</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 수류탄</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "헤이와이어 블래스터"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "히트 랜스"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "어둠의 탑 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "어둠의 탑 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "어둠의 탑 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "콤비 히트 랜스"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "스플린터 캐논"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "합류한 유닛의 최대 체력, 경험치 획득량, 주는 피해량이 증가합니다."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "스플린터 캐논"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "헤이와이어 블래스터"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>기본 장비를 업그레이드함</indent>\n• <indent=3%>보병을 상대로 매우 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>스플린터 폭풍</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "트윈 스플린터 캐논"
+  ]
+ }
+}

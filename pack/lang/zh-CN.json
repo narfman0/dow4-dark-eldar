@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "黑暗灵族",
+  "Archon": "执政官",
+  "Kabal lord leading the raid.": "率领劫掠的阴谋团之主。",
+  "Succubus": "魅魔",
+  "Arena champion of a Wych Cult.": "巫灵教派的竞技场冠军。",
+  "Haemonculus": "血伶人",
+  "Flesh-sculptor of the covens.": "巫会中的血肉雕塑师。",
+  "Beastmaster": "驯兽大师",
+  "Drives the beast packs on foot.": "徒步驱赶兽群。",
+  "Soul Essence": "灵魂精华",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "自垂死者身上撕扯而来：掠袭者每击杀一个敌人都会使其增长。",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>灵魂精华爆满时免费</indent>",
+  "Increases repair speed for Tormented Slaves.": "提升受虐奴隶的维修速度。",
+  "Combat Drugs": "战斗药剂",
+  "Moves and attacks faster for a duration.": "一段时间内提升移动与攻击速度。",
+  "Hekatrix": "巫灵长",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>为此单位增加一个成员</indent>\n• <indent=3%>提升所有造成的伤害</indent>\n\n获得能力：\n• <indent=3%><b>战斗药剂</b></indent>",
+  "Perfect Stroke": "完美一击",
+  "Deals more damage and cuts deeper into armour for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Lance Volley": "暗矛齐射",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Pounce": "扑击",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "跃至目标位置，无视障碍物，落地时造成伤害。",
+  "Razor Pass": "剃刀掠袭",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Paralysing Vapours": "麻痹毒雾",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Shadow Step": "暗影步",
+  "Vanish and appear at target location in range.": "消失并出现在范围内的目标位置。",
+  "Reap": "收割",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "撕咬目标敌人，击杀一个成员，若目标为活物则恢复生命值。对机械则改为造成伤害。",
+  "Hit and Run": "打了就跑",
+  "Moves faster and takes less damage for a duration.": "一段时间内提升移动速度，并降低受到的伤害。",
+  "Night Veil": "暗夜帷幕",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Splinter Racks": "碎晶弹架",
+  "Soul Trap": "灵魂陷阱",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "夺取目标敌人一个成员的性命并恢复生命值。对指挥官和机械则改为造成伤害。",
+  "Arena Leap": "竞技飞跃",
+  "Crucible of Malediction": "诅咒坩埚",
+  "Release tormented souls at target location, dealing area damage.": "在目标位置释放受折磨的灵魂，造成范围伤害。",
+  "Dulled Nerves": "麻木神经",
+  "Dark Eldar nearby take less damage.": "降低附近黑暗灵族受到的伤害。",
+  "Loose the Pack": "放出兽群",
+  "Call a Khymerae Pack to the Commander's side.": "召唤一个凯美拉兽群至指挥官身边。",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>可冲锋穿过敌人</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>可削弱附近的敌人</indent>\n• <indent=3%>短射程效果佳</indent>\n• <indent=3%>耐力中等</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可消失并重新出现</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可麻痹友军的痛楚</indent>",
+  "Shadow Infantry": "暗影步兵",
+  "Flesh-Sculptor": "血肉雕塑师",
+  "Explosive Drones": "爆炸无人机",
+  "All-Purpose Pain Engine": "多功能苦痛引擎",
+  "Melee Pain Engine": "近战苦痛引擎",
+  "Anti-Armour Pain Engine": "对装甲苦痛引擎",
+  "Anti-Infantry Pain Engine": "对步兵苦痛引擎",
+  "Super-Heavy Skimmer": "超重型反重力艇",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "黑暗灵族策略随灵魂精华增长而解锁。掠袭者每击杀一个敌人都会使其增长，建造灵魂牢笼亦然。",
+  "Build Soul Cages or kill enemies": "建造灵魂牢笼或击杀敌人",
+  "Objective Available": "目标出现",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "对黑暗灵族无效：灵魂精华来自击杀，而非造成的伤害。",
+  "Blood Frenzy": "鲜血狂热",
+  "Arena Beasts": "竞技场野兽",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$他们的灵魂开始涌来！",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$我们的精华正在增长！",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$我们已饱餐灵魂！",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$让他们尖叫吧！",
+  "Utility Infantry": "辅助步兵",
+  "Splinter Pods": "碎晶弹舱",
+  "Pack Leader": "兽群头领",
+  "Trueborn Levy": "真生者征召",
+  "Stolen Vitality": "窃取活力",
+  "Parting Cruelty": "临别残虐",
+  "Splinter Storm": "碎晶风暴",
+  "Toughened Hide": "强韧外皮",
+  "Hellglaive": "地狱长刃",
+  "Agoniser": "痛苦之鞭",
+  "Expendable Retinue": "消耗性扈从",
+  "Howl of the Pack": "兽群嚎叫",
+  "Beastmaster's Whip": "驯兽大师之鞭",
+  "Webway Strike": "网道突袭",
+  "Great Kabal Levy": "大阴谋团征召",
+  "Shardnet": "碎片网",
+  "Huskblade Sweep": "枯萎之刃横扫",
+  "Grenade Stockpile": "手雷储备",
+  "Slave Labour": "奴隶劳力",
+  "Kabal Overlord": "阴谋团霸主",
+  "Blade Dancer": "利刃舞者",
+  "Power from Pain": "苦痛之力",
+  "Razorflails": "剃刀链枷",
+  "Kabal Muster": "阴谋团集结",
+  "Shadow Field": "暗影力场",
+  "Beast Charge": "野兽冲锋",
+  "Impaler": "穿刺叉",
+  "Splinter Pistol": "碎晶手枪",
+  "Fortified Posts": "加固哨站",
+  "Whirling Blades": "旋舞之刃",
+  "Plasma Grenades": "等离子手雷",
+  "Arena Champion": "竞技场冠军",
+  "Blast Pistol": "爆破手枪",
+  "Webway Muster": "网道集结",
+  "Reaver Outriders": "劫掠者先遣队",
+  "Kabal Levy": "阴谋团征召",
+  "Wych Cult Levy": "巫灵教派征召",
+  "Release Drones": "释放无人机",
+  "Master Marksman": "神射大师",
+  "Savage Bite": "野蛮撕咬",
+  "Blaster": "爆破枪",
+  "Dais of Destruction": "毁灭高台",
+  "Shared Cruelty": "共享残虐",
+  "Soul Harvest": "灵魂收割",
+  "Webway Link": "网道连接",
+  "More Reavers": "更多劫掠者",
+  "Twin Splinter Rifle": "双联碎晶步枪",
+  "Post Armaments": "哨站武装",
+  "Reaver Raid": "劫掠者突袭",
+  "Armed Tower": "武装高塔",
+  "Great Tower": "巨塔",
+  "Hardened Drones": "坚固无人机",
+  "Kabalite Armour": "阴谋团护甲",
+  "Detonate": "引爆",
+  "Ghostplate Armour I": "幽影板甲 I",
+  "Ghostplate Armour II": "幽影板甲 II",
+  "Reinforced Spires": "强化尖塔",
+  "Reinforced Hulls I": "强化艇体 I",
+  "Reinforced Hulls II": "强化艇体 II",
+  "Veteran Raiders": "老练掠袭者",
+  "Khymerae Hunt": "凯美拉狩猎",
+  "More Wyches": "更多巫灵",
+  "Haywire Blaster": "电磁爆破枪",
+  "More Hellions": "更多地狱恶徒",
+  "More Trueborn": "更多真生者",
+  "Shredders": "撕裂枪",
+  "More Warriors": "更多武士",
+  "Cult Fury": "教派狂怒",
+  "Skyleap": "凌空跃击",
+  "Larger Pack": "扩编兽群",
+  "Disintegrator Cannon": "分解炮",
+  "Blasters": "爆破枪",
+  "Splinter Cannon": "碎晶炮",
+  "More Scourges": "更多天灾武士",
+  "Dark Lance Barrage": "暗矛弹幕",
+  "Honed Blades": "精磨刀刃",
+  "Night Shields I": "暗夜护盾 I",
+  "Night Shields II": "暗夜护盾 II",
+  "Slave Tithe I": "奴隶贡赋 I",
+  "Slave Tithe II": "奴隶贡赋 II",
+  "Slave Tithe III": "奴隶贡赋 III",
+  "Drone Swarm": "无人机蜂群",
+  "More Incubi": "更多梦魇",
+  "Poisoned Blades I": "淬毒刀刃 I",
+  "Poisoned Blades II": "淬毒刀刃 II",
+  "Spire Armaments I": "尖塔武装 I",
+  "Spire Armaments II": "尖塔武装 II",
+  "Wychsuits": "巫灵战衣",
+  "Self-Mending Hulls": "自愈艇体",
+  "Torment": "折磨",
+  "Razorwing Flock": "剃刀翼鸟群",
+  "Liquifier Guns": "液化枪",
+  "Dark Lance Battery": "暗矛炮组",
+  "Baleblast": "祸害冲击",
+  "Sharpened Talons": "锋利利爪",
+  "Slave Artisans": "奴隶工匠",
+  "Raider Plating": "掠袭艇装甲",
+  "Splinter Potency": "碎晶毒效",
+  "Eager Raiders": "渴战掠袭者",
+  "Envenomed Volley": "淬毒齐射",
+  "Heat Lance": "热矛",
+  "Shock Prow": "震击艇首",
+  "Dark Lance": "暗矛",
+  "Disintegrator Battery": "分解炮组",
+  "Elite Conditioning I": "精英训练 I",
+  "Elite Conditioning II": "精英训练 II",
+  "Emplacement Armaments I": "炮位武装 I",
+  "Emplacement Armaments II": "炮位武装 II",
+  "Alpha Khymera": "凯美拉首领",
+  "Shredder": "撕裂枪",
+  "Macro-Scalpels": "巨型手术刀",
+  "Plasma Output I": "等离子产能 I",
+  "Plasma Output II": "等离子产能 II",
+  "Plasma Output III": "等离子产能 III",
+  "Dark Schemes": "黑暗阴谋",
+  "Forced Labour": "强迫劳动",
+  "Plasma Generator": "等离子发电机",
+  "Larger Squad": "扩编小队",
+  "Toxin Refinement I": "毒素精炼 I",
+  "Toxin Refinement II": "毒素精炼 II",
+  "Soul Thirst": "灵魂渴望",
+  "Plasma Siphons I": "等离子虹吸 I",
+  "Plasma Siphons II": "等离子虹吸 II",
+  "Plasma Siphons III": "等离子虹吸 III",
+  "Dark Tower": "黑暗之塔",
+  "Reaver Jetbikes": "劫掠者喷气摩托",
+  "Hall of Blood": "鲜血大厅",
+  "Wych Cult Arena": "巫灵教派竞技场",
+  "Skimmer Shop": "反重力艇工坊",
+  "Haemonculus Laboratory": "血伶人实验室",
+  "Devouring Shadow": "吞噬之影",
+  "Kabalite Warriors": "阴谋团武士",
+  "Wyches": "巫灵",
+  "Kabalite Trueborn": "阴谋团真生者",
+  "Shredder Drones": "撕裂无人机",
+  "Talos": "塔洛斯",
+  "Hellions": "地狱恶徒",
+  "Arena Training": "竞技场训练",
+  "Tormented Slaves": "受虐奴隶",
+  "Scourges": "天灾武士",
+  "Khymerae Pack": "凯美拉兽群",
+  "Raider": "掠袭艇",
+  "Power Node": "电力节点",
+  "Incubi": "梦魇",
+  "Mandrake": "曼德拉",
+  "Beast Pens": "兽栏",
+  "Slave Chamber": "奴隶室",
+  "Wrack": "残躯者",
+  "Sybarite": "享乐者",
+  "Soul Cage": "灵魂牢笼",
+  "Dark Lance Emplacement": "暗矛炮位",
+  "Blade Barricade": "刀刃路障",
+  "Kabal Gate": "阴谋团大门",
+  "Kabal Fortress": "阴谋团堡垒",
+  "Black Heart": "黑心",
+  "All-Seeing Eye": "全视之眼",
+  "Bloodied Claw": "血爪",
+  "Emasculators": "阉割者",
+  "Grief": "哀恸",
+  "Murder": "谋杀",
+  "Strife": "纷争",
+  "Violation": "侵犯",
+  "Slave": "奴隶",
+  "Warrior": "武士",
+  "Warrior Cannon": "武士(碎晶炮)",
+  "Wych": "巫灵",
+  "Scourge": "天灾武士",
+  "Incubus": "梦魇",
+  "Trueborn": "真生者",
+  "Warp Beast": "亚空间兽",
+  "Reaver": "劫掠者",
+  "Drone": "无人机",
+  "Hellion": "地狱恶徒",
+  "Dais": "毁灭高台",
+  "Great Beast": "巨兽",
+  "Headquarters": "总部",
+  "Hall Of Blood": "鲜血大厅",
+  "Arena": "竞技场",
+  "Foundry": "铸造厂",
+  "Laboratory": "实验室",
+  "Generator": "发电机",
+  "Node": "节点",
+  "Listening Post": "监听哨",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Cover": "掩体",
+  "Gate": "大门"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>建造完毕时增加灵魂精华</indent>\n• <indent=3%>装备碎晶炮</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "灵魂牢笼"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "刀刃路障"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "毁灭高台"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "阴谋团堡垒"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备碎晶炮</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "黑暗之塔 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备热矛</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "黑暗之塔 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备暗矛</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "黑暗之塔 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "暗矛炮位"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>生产步兵</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备碎晶炮</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "鲜血大厅"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>生产凯美拉与劫掠者喷气摩托</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备碎晶炮</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "巫灵教派竞技场"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>生产载具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>装备碎晶炮</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "反重力艇工坊"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>部署撕裂无人机</indent>\n• <indent=3%>对载具效果佳</indent>\n• <indent=3%>充能时间长</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "兽栏"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>提供研究</indent>\n• <indent=3%>装备碎晶炮</indent>\n• <indent=3%>装备电磁爆破枪</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "奴隶室"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "灵魂精华获得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "已获得的灵魂精华"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "灵魂精华获得量"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "灵魂精华不足"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "建造更多鲜血大厅以同时生产多个单位"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "凯美拉生产速度加快"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "建造更多巫灵教派竞技场以同时生产多个单位"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "建造鲜血大厅"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "建造巫灵教派竞技场"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "建造以生产凯美拉与劫掠者喷气摩托"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "建造反重力艇工坊"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "建造奴隶室"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "可进行研究：鲜血大厅"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "可进行研究：巫灵教派竞技场"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "可进行研究：反重力艇工坊"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "可进行研究：奴隶室"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "提升下列单位的穿甲：\n• <indent=3%>凯美拉兽群</indent>\n• <indent=3%>劫掠者喷气摩托</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "提升所有黑暗灵族步兵的护甲。\n\n不适用于：\n• <indent=3%>劫掠者喷气摩托</indent>\n• <indent=3%>梦魇</indent>\n• <indent=3%>地狱恶徒</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "提升对敌人造成伤害时的灵魂精华获得量。"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "更多灵魂精华"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "提升下列单位的护甲：\n• <indent=3%>巫灵</indent>\n• <indent=3%>天灾武士</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "降低所有建筑的建造费用。\n\n不适用于：\n• <indent=3%>毁灭高台</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "缩短下列单位的生产时间：\n• <indent=3%>巫灵</indent>\n• <indent=3%>阴谋团武士</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "提升下列单位的维修速度：\n• <indent=3%>受虐奴隶</indent>\n• <indent=3%>残躯者</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "增加掠袭艇的最大生命值。"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "提升下列单位的护甲：\n• <indent=3%>地狱恶徒</indent>\n• <indent=3%>塔洛斯</indent>\n• <indent=3%>掠袭艇</indent>\n• <indent=3%>毁灭高台</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "缩短鲜血大厅单位的生产时间。"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "提升下列单位造成的所有伤害：\n• <indent=3%>阴谋团武士</indent>\n• <indent=3%>阴谋团真生者</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "提升劫掠者喷气摩托的占领速度。"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "降低下列单位的生产成本：\n• <indent=3%>阴谋团真生者</indent>\n• <indent=3%>梦魇</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "降低巫灵教派竞技场单位的生产成本。"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "下列单位生产时初始老兵等级为 1：\n• <indent=3%>巫灵</indent>\n• <indent=3%>阴谋团武士</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>凯美拉兽群</indent>\n• <indent=3%>劫掠者喷气摩托</indent>\n• <indent=3%>撕裂无人机</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一段时间内降低敌人造成的所有伤害</indent>\n• <indent=3%>对范围内的敌人生效</indent>\n• <indent=3%>击杀范围内的敌人会缩短此能力的冷却时间</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "在指挥官附近部署 2 架撕裂无人机。"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "驯兽大师的兽群撕咬目标单位，造成伤害，若目标为生物则恢复生命值。"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "在指挥官附近部署一架撕裂无人机。"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>凯美拉兽群</indent>\n• <indent=3%>劫掠者喷气摩托</indent>\n• <indent=3%>撕裂无人机</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "旋舞之刃"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "等离子手雷"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "朝目标位置射出碎晶弹雨，造成范围伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "朝目标位置射出碎晶弹雨，造成范围伤害。"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "碎晶风暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "碎晶风暴"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>召唤暗矛弹幕轰击目标位置，造成范围伤害</indent>\n• <indent=3%>有几率部署随机黑暗灵族单位</indent>\n• <indent=3%>以此方式部署的单位被击杀后无法恢复</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "灵魂精华不足"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "黑暗灵族策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "在目标位置部署多架无法控制的撕裂无人机。"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "撕裂无人机狂奔"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "召唤暗矛弹幕轰击目标位置，造成范围伤害并部署随机黑暗灵族单位。"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>一段时间内提升所有单位和建筑的攻击速度与造成的伤害</indent>\n• <indent=3%>在灵魂牢笼附近提升更高</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "释放灵魂精华"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "将一个凯美拉兽群单位部署至目标位置。"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "将一个劫掠者喷气摩托单位部署至目标位置。"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "凯美拉首领"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "驯兽大师"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "驯兽大师"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "驯兽大师"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "驯兽大师"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "驯兽大师"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "魅魔"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "凯美拉兽群"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "撕裂无人机"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>灵魂精华爆满时免费</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "巫灵"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "塔洛斯"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "地狱恶徒"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "阴谋团真生者"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "毁灭高台"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "受虐奴隶"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "受虐奴隶"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "掠袭艇"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "掠袭艇"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "掠袭艇"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "梦魇"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "残躯者"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>灵魂精华爆满时免费</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "阴谋团武士"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "劫掠者喷气摩托"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "天灾武士"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "黑暗灵族尸体"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "执政官"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "执政官"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "执政官"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "执政官"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "曼德拉"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "血伶人"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "在指挥官附近部署 2 架撕裂无人机。"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>凯美拉兽群</indent>\n• <indent=3%>劫掠者喷气摩托</indent>\n• <indent=3%>撕裂无人机</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一段时间内降低敌人造成的所有伤害</indent>\n• <indent=3%>对范围内的敌人生效</indent>\n• <indent=3%>击杀范围内的敌人会缩短此能力的冷却时间</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "在指挥官附近部署 2 架撕裂无人机。"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "驯兽大师的兽群撕咬目标单位，造成伤害，若目标为生物则恢复生命值。"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "在指挥官附近部署一架撕裂无人机。"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "降低下列单位受到的载具伤害：\n• <indent=3%>凯美拉兽群</indent>\n• <indent=3%>劫掠者喷气摩托</indent>\n• <indent=3%>撕裂无人机</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一段时间内提升范围内单位造成的伤害。"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>升级默认武器</indent>\n• <indent=3%>对大多数目标效果佳</indent>\n\n获得能力：\n• <indent=3%><b>旋舞之刃</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>为此单位增加一个成员</indent>\n• <indent=3%>提升所有造成的伤害</indent>\n\n获得能力：\n• <indent=3%><b>等离子手雷</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "电磁爆破枪"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "热矛"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "黑暗之塔 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "黑暗之塔 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "黑暗之塔 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "双联热矛"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "碎晶炮"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "提升附编单位的最大生命值、经验值获得量和造成的伤害。"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "碎晶炮"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "电磁爆破枪"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>升级默认武器</indent>\n• <indent=3%>对步兵效果极佳</indent>\n\n获得能力：\n• <indent=3%><b>碎晶风暴</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "双联碎晶炮"
+  ]
+ }
+}

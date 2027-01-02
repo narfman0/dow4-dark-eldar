@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into pt-BR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Dark Eldar",
+  "Archon": "Arconte",
+  "Kabal lord leading the raid.": "Lorde do Kabal que lidera a incursão.",
+  "Succubus": "Súcubo",
+  "Arena champion of a Wych Cult.": "Campeã da arena de um Culto das Bruxas.",
+  "Haemonculus": "Hemônculo",
+  "Flesh-sculptor of the covens.": "Escultor de carne dos conciliábulos.",
+  "Beastmaster": "Mestre das Feras",
+  "Drives the beast packs on foot.": "Conduz a pé as matilhas de feras.",
+  "Soul Essence": "Essência de Almas",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Arrancada dos moribundos: cada inimigo morto por seus incursores a alimenta.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Essência completa</indent>",
+  "Increases repair speed for Tormented Slaves.": "Aumenta a velocidade de reparo dos Escravos Atormentados.",
+  "Combat Drugs": "Drogas de Combate",
+  "Moves and attacks faster for a duration.": "Move-se e ataca mais rápido por um tempo.",
+  "Hekatrix": "Hekatrix",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Acrescenta um integrante a esta unidade</indent>\n• <indent=3%>Aumenta todo o dano causado</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Drogas de Combate</b></indent>",
+  "Perfect Stroke": "Golpe Perfeito",
+  "Deals more damage and cuts deeper into armour for a duration.": "Causa mais dano e perfura mais a armadura por um tempo.",
+  "Lance Volley": "Salva de Lanças",
+  "Increases attack speed for a duration.": "Aumenta a velocidade de ataque por um tempo.",
+  "Pounce": "Bote",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Salta até o local designado, ignorando obstáculos e causando dano ao pousar.",
+  "Razor Pass": "Passagem Cortante",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Investe contra o local designado, causando dano aos inimigos atingidos e derrubando-os.",
+  "Paralysing Vapours": "Vapores Paralisantes",
+  "Enemies in range move slower and deal less damage for a duration.": "Inimigos ao alcance ficam mais lentos e causam menos dano por um tempo.",
+  "Shadow Step": "Passo das Sombras",
+  "Vanish and appear at target location in range.": "Desaparece e ressurge em um local designado ao alcance.",
+  "Reap": "Ceifar",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Dilacera o inimigo designado, matando um integrante e recuperando PV se ele estava vivo. Em vez disso, causa dano a máquinas.",
+  "Hit and Run": "Atacar e Fugir",
+  "Moves faster and takes less damage for a duration.": "Move-se mais rápido e sofre menos dano por um tempo.",
+  "Night Veil": "Véu Noturno",
+  "Takes less damage for a duration.": "Sofre menos dano por um tempo.",
+  "Splinter Racks": "Cargas de Estilhaços",
+  "Soul Trap": "Armadilha de Almas",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Tira a vida de um integrante da unidade inimiga designada e recupera PV. Em vez disso, Comandantes e máquinas sofrem dano.",
+  "Arena Leap": "Salto da Arena",
+  "Crucible of Malediction": "Crisol da Maldição",
+  "Release tormented souls at target location, dealing area damage.": "Liberta almas atormentadas no local designado, causando dano em área.",
+  "Dulled Nerves": "Nervos Entorpecidos",
+  "Dark Eldar nearby take less damage.": "Dark Eldar próximos sofrem menos dano.",
+  "Loose the Pack": "Soltar a Matilha",
+  "Call a Khymerae Pack to the Commander's side.": "Convoca uma Matilha de Khymerae para junto do Comandante.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Investe através dos inimigos</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Enfraquece inimigos próximos</indent>\n• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Durabilidade moderada</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Pode sumir e reaparecer</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Alivia a dor dos aliados</indent>",
+  "Shadow Infantry": "Infantaria das Sombras",
+  "Flesh-Sculptor": "Escultor de Carne",
+  "Explosive Drones": "Drones Explosivos",
+  "All-Purpose Pain Engine": "Máquina de Dor Polivalente",
+  "Melee Pain Engine": "Máquina de Dor Corpo a Corpo",
+  "Anti-Armour Pain Engine": "Máquina de Dor Antiarmadura",
+  "Anti-Infantry Pain Engine": "Máquina de Dor Anti-infantaria",
+  "Super-Heavy Skimmer": "Planador Superpesado",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Os Estratagemas dos Dark Eldar são desbloqueados conforme a Essência de Almas cresce. Cada inimigo morto por seus incursores a alimenta, assim como construir Jaulas de Almas.",
+  "Build Soul Cages or kill enemies": "Construa Jaulas de Almas ou mate inimigos",
+  "Objective Available": "Objetivo disponível",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Sem efeito para os Dark Eldar: a Essência de Almas vem das mortes, não do dano causado.",
+  "Blood Frenzy": "Frenesi de Sangue",
+  "Arena Beasts": "Feras da Arena",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$As almas deles começam a fluir!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Nossa essência cresce!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Estamos fartos de almas!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Que eles gritem!",
+  "Utility Infantry": "Infantaria Utilitária",
+  "Splinter Pods": "Casulos Estilhaçadores",
+  "Pack Leader": "Líder da Matilha",
+  "Trueborn Levy": "Recrutamento dos Legítimos",
+  "Stolen Vitality": "Vitalidade Roubada",
+  "Parting Cruelty": "Crueldade de Despedida",
+  "Splinter Storm": "Tempestade de Estilhaços",
+  "Toughened Hide": "Couro Enrijecido",
+  "Hellglaive": "Glaive Infernal",
+  "Agoniser": "Agonizador",
+  "Expendable Retinue": "Séquito Descartável",
+  "Howl of the Pack": "Uivo da Matilha",
+  "Beastmaster's Whip": "Chicote do Mestre das Feras",
+  "Webway Strike": "Ataque pela Teia",
+  "Great Kabal Levy": "Grande Recrutamento do Kabal",
+  "Shardnet": "Rede de Fragmentos",
+  "Huskblade Sweep": "Varredura da Lâmina Ressecante",
+  "Grenade Stockpile": "Estoque de Granadas",
+  "Slave Labour": "Trabalho Escravo",
+  "Kabal Overlord": "Soberano do Kabal",
+  "Blade Dancer": "Dançarina das Lâminas",
+  "Power from Pain": "Poder da Dor",
+  "Razorflails": "Manguais Cortantes",
+  "Kabal Muster": "Convocação do Kabal",
+  "Shadow Field": "Campo das Sombras",
+  "Beast Charge": "Investida das Feras",
+  "Impaler": "Empalador",
+  "Splinter Pistol": "Pistola Estilhaçadora",
+  "Fortified Posts": "Postos Fortificados",
+  "Whirling Blades": "Lâminas Giratórias",
+  "Plasma Grenades": "Granadas de Plasma",
+  "Arena Champion": "Campeã da Arena",
+  "Blast Pistol": "Pistola Rajadeira",
+  "Webway Muster": "Convocação pela Teia",
+  "Reaver Outriders": "Perseguidores Reaver",
+  "Kabal Levy": "Recrutamento do Kabal",
+  "Wych Cult Levy": "Recrutamento do Culto das Bruxas",
+  "Release Drones": "Soltar Drones",
+  "Master Marksman": "Mestre Atirador",
+  "Savage Bite": "Mordida Selvagem",
+  "Blaster": "Rajadeira",
+  "Dais of Destruction": "Tablado da Destruição",
+  "Shared Cruelty": "Crueldade Compartilhada",
+  "Soul Harvest": "Colheita de Almas",
+  "Webway Link": "Conexão com a Teia",
+  "More Reavers": "Mais Reavers",
+  "Twin Splinter Rifle": "Rifle Estilhaçador Duplo",
+  "Post Armaments": "Armamentos dos Postos",
+  "Reaver Raid": "Incursão Reaver",
+  "Armed Tower": "Torre Armada",
+  "Great Tower": "Grande Torre",
+  "Hardened Drones": "Drones Endurecidos",
+  "Kabalite Armour": "Armadura Kabalita",
+  "Detonate": "Detonar",
+  "Ghostplate Armour I": "Armadura Fantasma I",
+  "Ghostplate Armour II": "Armadura Fantasma II",
+  "Reinforced Spires": "Pináculos Reforçados",
+  "Reinforced Hulls I": "Cascos Reforçados I",
+  "Reinforced Hulls II": "Cascos Reforçados II",
+  "Veteran Raiders": "Incursores Veteranos",
+  "Khymerae Hunt": "Caçada das Khymerae",
+  "More Wyches": "Mais Bruxas",
+  "Haywire Blaster": "Rajadeira Disruptora",
+  "More Hellions": "Mais Endiabrados",
+  "More Trueborn": "Mais Legítimos",
+  "Shredders": "Retalhadores",
+  "More Warriors": "Mais Guerreiros",
+  "Cult Fury": "Fúria do Culto",
+  "Skyleap": "Salto Celeste",
+  "Larger Pack": "Matilha Maior",
+  "Disintegrator Cannon": "Canhão Desintegrador",
+  "Blasters": "Rajadeiras",
+  "Splinter Cannon": "Canhão Estilhaçador",
+  "More Scourges": "Mais Flagelos",
+  "Dark Lance Barrage": "Barragem de Lanças Sombrias",
+  "Honed Blades": "Lâminas Afiadas",
+  "Night Shields I": "Escudos Noturnos I",
+  "Night Shields II": "Escudos Noturnos II",
+  "Slave Tithe I": "Dízimo de Escravos I",
+  "Slave Tithe II": "Dízimo de Escravos II",
+  "Slave Tithe III": "Dízimo de Escravos III",
+  "Drone Swarm": "Enxame de Drones",
+  "More Incubi": "Mais Íncubos",
+  "Poisoned Blades I": "Lâminas Envenenadas I",
+  "Poisoned Blades II": "Lâminas Envenenadas II",
+  "Spire Armaments I": "Armamentos dos Pináculos I",
+  "Spire Armaments II": "Armamentos dos Pináculos II",
+  "Wychsuits": "Trajes das Bruxas",
+  "Self-Mending Hulls": "Cascos Autorreparáveis",
+  "Torment": "Tormento",
+  "Razorwing Flock": "Bando de Asas-navalha",
+  "Liquifier Guns": "Armas Liquefatoras",
+  "Dark Lance Battery": "Bateria de Lanças Sombrias",
+  "Baleblast": "Explosão Funesta",
+  "Sharpened Talons": "Garras Afiadas",
+  "Slave Artisans": "Artesãos Escravos",
+  "Raider Plating": "Blindagem dos Incursores",
+  "Splinter Potency": "Potência dos Estilhaços",
+  "Eager Raiders": "Incursores Ávidos",
+  "Envenomed Volley": "Salva Envenenada",
+  "Heat Lance": "Lança Térmica",
+  "Shock Prow": "Proa de Choque",
+  "Dark Lance": "Lança Sombria",
+  "Disintegrator Battery": "Bateria Desintegradora",
+  "Elite Conditioning I": "Condicionamento de Elite I",
+  "Elite Conditioning II": "Condicionamento de Elite II",
+  "Emplacement Armaments I": "Armamentos das Posições I",
+  "Emplacement Armaments II": "Armamentos das Posições II",
+  "Alpha Khymera": "Khymera Alfa",
+  "Shredder": "Retalhador",
+  "Macro-Scalpels": "Macrobisturis",
+  "Plasma Output I": "Produção de Plasma I",
+  "Plasma Output II": "Produção de Plasma II",
+  "Plasma Output III": "Produção de Plasma III",
+  "Dark Schemes": "Tramas Sombrias",
+  "Forced Labour": "Trabalho Forçado",
+  "Plasma Generator": "Gerador de Plasma",
+  "Larger Squad": "Esquadrão Maior",
+  "Toxin Refinement I": "Refino de Toxinas I",
+  "Toxin Refinement II": "Refino de Toxinas II",
+  "Soul Thirst": "Sede de Almas",
+  "Plasma Siphons I": "Sifões de Plasma I",
+  "Plasma Siphons II": "Sifões de Plasma II",
+  "Plasma Siphons III": "Sifões de Plasma III",
+  "Dark Tower": "Torre Sombria",
+  "Reaver Jetbikes": "Motojatos Reaver",
+  "Hall of Blood": "Salão de Sangue",
+  "Wych Cult Arena": "Arena do Culto das Bruxas",
+  "Skimmer Shop": "Oficina de Planadores",
+  "Haemonculus Laboratory": "Laboratório do Hemônculo",
+  "Devouring Shadow": "Sombra Devoradora",
+  "Kabalite Warriors": "Guerreiros Kabalitas",
+  "Wyches": "Bruxas",
+  "Kabalite Trueborn": "Legítimos Kabalitas",
+  "Shredder Drones": "Drones Retalhadores",
+  "Talos": "Talos",
+  "Hellions": "Endiabrados",
+  "Arena Training": "Treinamento de Arena",
+  "Tormented Slaves": "Escravos Atormentados",
+  "Scourges": "Flagelos",
+  "Khymerae Pack": "Matilha de Khymerae",
+  "Raider": "Incursor",
+  "Power Node": "Nodo Elétrico",
+  "Incubi": "Íncubos",
+  "Mandrake": "Mandrágora",
+  "Beast Pens": "Jaulas das Feras",
+  "Slave Chamber": "Câmara dos Escravos",
+  "Wrack": "Supliciado",
+  "Sybarite": "Sibarita",
+  "Soul Cage": "Jaula de Almas",
+  "Dark Lance Emplacement": "Posição de Lança Sombria",
+  "Blade Barricade": "Barricada de Lâminas",
+  "Kabal Gate": "Portão do Kabal",
+  "Kabal Fortress": "Fortaleza do Kabal",
+  "Black Heart": "Coração Negro",
+  "All-Seeing Eye": "Olho Que Tudo Vê",
+  "Bloodied Claw": "Garra Ensanguentada",
+  "Emasculators": "Emasculadores",
+  "Grief": "Pesar",
+  "Murder": "Assassinato",
+  "Strife": "Discórdia",
+  "Violation": "Violação",
+  "Slave": "Escravo",
+  "Warrior": "Guerreiro",
+  "Warrior Cannon": "Guerreiro com Canhão",
+  "Wych": "Bruxa",
+  "Scourge": "Flagelo",
+  "Incubus": "Íncubo",
+  "Trueborn": "Legítimo",
+  "Warp Beast": "Fera do Warp",
+  "Reaver": "Reaver",
+  "Drone": "Drone",
+  "Hellion": "Endiabrado",
+  "Dais": "Tablado",
+  "Great Beast": "Grande Fera",
+  "Headquarters": "Quartel-general",
+  "Hall Of Blood": "Salão de Sangue",
+  "Arena": "Arena",
+  "Foundry": "Fundição",
+  "Laboratory": "Laboratório",
+  "Generator": "Gerador",
+  "Node": "Nodo",
+  "Listening Post": "Posto de Escuta",
+  "Listening Post 2": "Posto de Escuta 2",
+  "Listening Post 3": "Posto de Escuta 3",
+  "Cover": "Cobertura",
+  "Gate": "Portão"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Aumenta a Essência de Almas ao construir</indent>\n• <indent=3%>Armada com um Canhão Estilhaçador</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Jaula de Almas"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Barricada de Lâminas"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Tablado da Destruição"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Fortaleza do Kabal"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Canhão Estilhaçador</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Torre Sombria I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com uma Lança Térmica</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Torre Sombria II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com uma Lança Sombria</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Torre Sombria III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Posição de Lança Sombria"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Produz infantaria</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com um Canhão Estilhaçador</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Salão de Sangue"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Produz Khymerae e Motojatos Reaver</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com um Canhão Estilhaçador</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Arena do Culto das Bruxas"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Produz veículos</indent>\n• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com Canhões Estilhaçadores</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Oficina de Planadores"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Mobiliza Drones Retalhadores</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Grande tempo de recarga</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Jaulas das Feras"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Provê pesquisa</indent>\n• <indent=3%>Armada com Canhões Estilhaçadores</indent>\n• <indent=3%>Armada com uma Rajadeira Disruptora</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Câmara dos Escravos"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Ganho de Essência de Almas"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Essência de Almas Obtida"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Ganho de Essência de Almas"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Essência de Almas insuficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Construa mais Salões de Sangue para produzir unidades em paralelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Produza Khymerae mais rápido"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Construa mais Arenas do Culto das Bruxas para produzir unidades em paralelo"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Construa um Salão de Sangue"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Construa uma Arena do Culto das Bruxas"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Construa para produzir Khymerae e Motojatos Reaver"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Construa uma Oficina de Planadores"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Construa uma Câmara dos Escravos"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Pesquisa disponível: Salão de Sangue"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Pesquisa disponível: Arena do Culto das Bruxas"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Pesquisa disponível: Oficina de Planadores"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Pesquisa disponível: Câmara dos Escravos"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Aumenta a Perfuração de Armadura das seguintes unidades:\n• <indent=3%>Matilha de Khymerae</indent>\n• <indent=3%>Motojatos Reaver</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Aumenta a Armadura de toda a infantaria Dark Eldar.\n\nNão se aplica a:\n• <indent=3%>Motojatos Reaver</indent>\n• <indent=3%>Íncubos</indent>\n• <indent=3%>Endiabrados</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Aumenta o ganho de Essência de Almas ao causar dano a inimigos."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Essência de Almas Maior"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Bruxas</indent>\n• <indent=3%>Flagelos</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Reduz o custo de construção de todas as estruturas.\n\nNão se aplica a:\n• <indent=3%>Tablado da Destruição</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Reduz o tempo de produção das seguintes unidades:\n• <indent=3%>Bruxas</indent>\n• <indent=3%>Guerreiros Kabalitas</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Aumenta a velocidade de reparo das seguintes unidades:\n• <indent=3%>Escravos Atormentados</indent>\n• <indent=3%>Supliciados</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Aumenta os PV máximos dos Incursores."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Endiabrados</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Incursor</indent>\n• <indent=3%>Tablado da Destruição</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Reduz o tempo de produção das unidades dos Salões de Sangue."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Aumenta todo o dano causado pelas seguintes unidades:\n• <indent=3%>Guerreiros Kabalitas</indent>\n• <indent=3%>Legítimos Kabalitas</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Aumenta a velocidade de captura das Motojatos Reaver."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Reduz o custo de produção das seguintes unidades:\n• <indent=3%>Legítimos Kabalitas</indent>\n• <indent=3%>Íncubos</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Reduz o custo de produção das unidades das Arenas do Culto das Bruxas."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "As seguintes unidades são produzidas com Nível de Veteranice 1:\n• <indent=3%>Bruxas</indent>\n• <indent=3%>Guerreiros Kabalitas</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Matilha de Khymerae</indent>\n• <indent=3%>Motojatos Reaver</indent>\n• <indent=3%>Drones Retalhadores</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Reduz todo o dano causado por inimigos por um tempo</indent>\n• <indent=3%>Afeta inimigos ao alcance</indent>\n• <indent=3%>Matar inimigos ao alcance reduz o tempo de reativação desta habilidade</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Mobiliza 2 unidades de Drones Retalhadores perto do Comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "A matilha do Mestre das Feras ataca a unidade designada, causando dano e recuperando PV se o alvo for biológico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Mobiliza uma unidade de Drones Retalhadores perto do Comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Matilha de Khymerae</indent>\n• <indent=3%>Motojatos Reaver</indent>\n• <indent=3%>Drones Retalhadores</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Lâminas Giratórias"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Granadas de Plasma"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Dispara uma chuva de estilhaços no local designado, causando dano em área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Dispara uma chuva de estilhaços no local designado, causando dano em área."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Tempestade de Estilhaços"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Tempestade de Estilhaços"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Convoca uma barragem de lanças sombrias sobre o local designado, causando dano em área</indent>\n• <indent=3%>Tem chance de mobilizar unidades Dark Eldar aleatórias</indent>\n• <indent=3%>Unidades mobilizadas assim não são restauradas quando mortas</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Essência de Almas insuficiente"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Estratagemas dos Dark Eldar"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Mobiliza vários Drones Retalhadores incontroláveis no local designado."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Estouro de Drones Retalhadores"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Convoca uma barragem de lanças sombrias sobre o local designado, causando dano em área e mobilizando unidades Dark Eldar aleatórias."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Aumenta a velocidade de ataque e o dano de todas as unidades e estruturas por um tempo</indent>\n• <indent=3%>O efeito é amplificado perto de Jaulas de Almas</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Desencadear a Essência de Almas"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Mobiliza uma Matilha de Khymerae no local designado."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Mobiliza uma unidade de Motojatos Reaver no local designado."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Khymera Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Mestre das Feras"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Mestre das Feras"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Mestre das Feras"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Mestre das Feras"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Mestre das Feras"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Súcubo"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Matilha de Khymerae"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Drones Retalhadores"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Essência de Almas no máximo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Bruxas"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Endiabrados"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Legítimos Kabalitas"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Tablado da Destruição"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Escravos Atormentados"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Escravos Atormentados"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Incursor"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Íncubos"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Supliciado"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>\n• <indent=3%>Grátis com Essência de Almas no máximo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Guerreiros Kabalitas"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Motojatos Reaver"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Flagelos"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Cadáver Dark Eldar"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandrágora"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Hemônculo"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Mobiliza 2 unidades de Drones Retalhadores perto do Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Matilha de Khymerae</indent>\n• <indent=3%>Motojatos Reaver</indent>\n• <indent=3%>Drones Retalhadores</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Reduz todo o dano causado por inimigos por um tempo</indent>\n• <indent=3%>Afeta inimigos ao alcance</indent>\n• <indent=3%>Matar inimigos ao alcance reduz o tempo de reativação desta habilidade</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Mobiliza 2 unidades de Drones Retalhadores perto do Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "A matilha do Mestre das Feras ataca a unidade designada, causando dano e recuperando PV se o alvo for biológico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Mobiliza uma unidade de Drones Retalhadores perto do Comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Reduz o dano causado por veículos às seguintes unidades:\n• <indent=3%>Matilha de Khymerae</indent>\n• <indent=3%>Motojatos Reaver</indent>\n• <indent=3%>Drones Retalhadores</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta o dano causado por unidades ao alcance por um tempo."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Eficaz contra a maioria dos alvos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lâminas Giratórias</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Acrescenta um integrante a esta unidade</indent>\n• <indent=3%>Aumenta todo o dano causado</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Granadas de Plasma</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Rajadeiras Disruptoras"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Lanças Térmicas"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Torre Sombria I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Torre Sombria II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Torre Sombria III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Combi-lança Térmica"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Canhão Estilhaçador"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta os PV máximos, o ganho de EXP e o dano da unidade anexada."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Canhão Estilhaçador"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Rajadeira Disruptora"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Melhora a arma padrão</indent>\n• <indent=3%>Muito eficaz contra infantaria</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tempestade de Estilhaços</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Canhão Estilhaçador Duplo"
+  ]
+ }
+}

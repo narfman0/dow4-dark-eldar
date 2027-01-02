@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "ダークエルダー",
+  "Archon": "アーコン",
+  "Kabal lord leading the raid.": "略奪行を率いるカバルの長",
+  "Succubus": "サキュバス",
+  "Arena champion of a Wych Cult.": "ウィッチカルトの闘技場の覇者",
+  "Haemonculus": "ヘモンクルス",
+  "Flesh-sculptor of the covens.": "カヴンの肉体彫刻家",
+  "Beastmaster": "ビーストマスター",
+  "Drives the beast packs on foot.": "自らの足で獣の群れを駆り立てる",
+  "Soul Essence": "魂の精髄",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "死にゆく者から引き裂いて奪う。略奪者たちが敵を殺すたびに満ちていく",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>精髄が最大のとき無償</indent>",
+  "Increases repair speed for Tormented Slaves.": "責め苦の奴隷の修理速度が上がる",
+  "Combat Drugs": "戦闘薬",
+  "Moves and attacks faster for a duration.": "一定時間、移動速度と攻撃速度が上がる",
+  "Hekatrix": "ヘカトリックス",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>このユニットにメンバーが追加される</indent>\n• <indent=3%>すべての与ダメージが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>戦闘薬</b></indent>",
+  "Perfect Stroke": "完璧なる一撃",
+  "Deals more damage and cuts deeper into armour for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Lance Volley": "ランス一斉射撃",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Pounce": "飛びかかり",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "障害物を無視して指定位置に跳躍し、着地時にダメージを与える",
+  "Razor Pass": "剃刀の一閃",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Paralysing Vapours": "麻痺の蒸気",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Shadow Step": "影渡り",
+  "Vanish and appear at target location in range.": "姿を消し、範囲内の指定位置に現れる",
+  "Reap": "刈り取り",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "対象の敵に食らいついてメンバーを一体殺し、生命体であればHPを回復する。機械に対してはダメージを与える",
+  "Hit and Run": "一撃離脱",
+  "Moves faster and takes less damage for a duration.": "一定時間、移動速度が上がり、被ダメージが減少する",
+  "Night Veil": "夜の帳",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Splinter Racks": "スプリンターラック",
+  "Soul Trap": "魂の罠",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "対象の敵のメンバーから一体の命を奪い、HPを回復する。司令官と機械に対してはダメージを与える",
+  "Arena Leap": "闘技場の跳躍",
+  "Crucible of Malediction": "呪詛のるつぼ",
+  "Release tormented souls at target location, dealing area damage.": "指定位置に責め苦の魂を解き放ち、範囲ダメージを与える",
+  "Dulled Nerves": "鈍った神経",
+  "Dark Eldar nearby take less damage.": "周囲のダークエルダーの被ダメージが減少する",
+  "Loose the Pack": "群れを放て",
+  "Call a Khymerae Pack to the Commander's side.": "司令官のもとにカイメラの群れを呼び寄せる",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>敵陣を突き抜けて突撃する</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>周囲の敵を弱体化させる</indent>\n• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>中程度の耐久力</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>姿を消して再び現れる</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>味方の痛みを鈍らせる</indent>",
+  "Shadow Infantry": "影の歩兵",
+  "Flesh-Sculptor": "肉体彫刻家",
+  "Explosive Drones": "爆発するドローン",
+  "All-Purpose Pain Engine": "万能ペインエンジン",
+  "Melee Pain Engine": "近接ペインエンジン",
+  "Anti-Armour Pain Engine": "対アーマーペインエンジン",
+  "Anti-Infantry Pain Engine": "対歩兵ペインエンジン",
+  "Super-Heavy Skimmer": "スーパーヘヴィスキマー",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "ダークエルダーの策略は、魂の精髄が高まるにつれて解除される。略奪者たちが敵を殺すか、魂の檻を建設すると増加する",
+  "Build Soul Cages or kill enemies": "魂の檻を建設する、または敵を倒す",
+  "Objective Available": "目標が確保可能",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "ダークエルダーには効果なし：魂の精髄は与ダメージではなく、敵を倒すことで得られる",
+  "Blood Frenzy": "血の狂乱",
+  "Arena Beasts": "闘技場の獣",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$奴らの魂が流れ込んでくる！",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$我らの精髄が満ちていく！",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$魂で腹がはち切れそうだ！",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$泣き叫ばせてやれ！",
+  "Utility Infantry": "支援歩兵",
+  "Splinter Pods": "スプリンターポッド",
+  "Pack Leader": "群れの長",
+  "Trueborn Levy": "トゥルーボーン徴集",
+  "Stolen Vitality": "奪われし活力",
+  "Parting Cruelty": "別れ際の残虐",
+  "Splinter Storm": "スプリンターの嵐",
+  "Toughened Hide": "強靭な外皮",
+  "Hellglaive": "ヘルグレイヴ",
+  "Agoniser": "アゴナイザー",
+  "Expendable Retinue": "使い捨ての従者",
+  "Howl of the Pack": "群れの遠吠え",
+  "Beastmaster's Whip": "ビーストマスターの鞭",
+  "Webway Strike": "ウェブウェイからの一撃",
+  "Great Kabal Levy": "カバルの大徴集",
+  "Shardnet": "シャードネット",
+  "Huskblade Sweep": "ハスクブレイドの薙ぎ払い",
+  "Grenade Stockpile": "グレネードの備蓄",
+  "Slave Labour": "奴隷労働",
+  "Kabal Overlord": "カバルの大君主",
+  "Blade Dancer": "刃の舞い手",
+  "Power from Pain": "苦痛より生まれし力",
+  "Razorflails": "レイザーフレイル",
+  "Kabal Muster": "カバル召集",
+  "Shadow Field": "シャドウフィールド",
+  "Beast Charge": "獣の突撃",
+  "Impaler": "インペイラー",
+  "Splinter Pistol": "スプリンターピストル",
+  "Fortified Posts": "拠点の要塞化",
+  "Whirling Blades": "旋回する刃",
+  "Plasma Grenades": "プラズマグレネード",
+  "Arena Champion": "闘技場の覇者",
+  "Blast Pistol": "ブラストピストル",
+  "Webway Muster": "ウェブウェイ召集",
+  "Reaver Outriders": "リーヴァーの先駆け",
+  "Kabal Levy": "カバル徴集",
+  "Wych Cult Levy": "ウィッチカルト徴集",
+  "Release Drones": "ドローン解放",
+  "Master Marksman": "狙撃の達人",
+  "Savage Bite": "獰猛な噛みつき",
+  "Blaster": "ブラスター",
+  "Dais of Destruction": "破壊の玉座",
+  "Shared Cruelty": "分かち合う残虐",
+  "Soul Harvest": "魂の収穫",
+  "Webway Link": "ウェブウェイ接続",
+  "More Reavers": "リーヴァー増員",
+  "Twin Splinter Rifle": "ツイン・スプリンターライフル",
+  "Post Armaments": "拠点の武装",
+  "Reaver Raid": "リーヴァーの襲撃",
+  "Armed Tower": "塔の武装化",
+  "Great Tower": "大いなる塔",
+  "Hardened Drones": "ドローンの強化",
+  "Kabalite Armour": "カバライト・アーマー",
+  "Detonate": "起爆",
+  "Ghostplate Armour I": "ゴーストプレート・アーマー I",
+  "Ghostplate Armour II": "ゴーストプレート・アーマー II",
+  "Reinforced Spires": "尖塔の強化",
+  "Reinforced Hulls I": "船体の強化 I",
+  "Reinforced Hulls II": "船体の強化 II",
+  "Veteran Raiders": "歴戦の襲撃者",
+  "Khymerae Hunt": "カイメラの狩り",
+  "More Wyches": "ウィッチ増員",
+  "Haywire Blaster": "ヘイワイア・ブラスター",
+  "More Hellions": "ヘリオン増員",
+  "More Trueborn": "トゥルーボーン増員",
+  "Shredders": "シュレッダー",
+  "More Warriors": "ウォリアー増員",
+  "Cult Fury": "カルトの怒り",
+  "Skyleap": "天への跳躍",
+  "Larger Pack": "群れの拡大",
+  "Disintegrator Cannon": "ディスインテグレイター・キャノン",
+  "Blasters": "ブラスター",
+  "Splinter Cannon": "スプリンターキャノン",
+  "More Scourges": "スカージ増員",
+  "Dark Lance Barrage": "ダークランス弾幕",
+  "Honed Blades": "研ぎ澄まされし刃",
+  "Night Shields I": "ナイトシールド I",
+  "Night Shields II": "ナイトシールド II",
+  "Slave Tithe I": "奴隷の貢ぎ物 I",
+  "Slave Tithe II": "奴隷の貢ぎ物 II",
+  "Slave Tithe III": "奴隷の貢ぎ物 III",
+  "Drone Swarm": "ドローンの群れ",
+  "More Incubi": "インキュバス増員",
+  "Poisoned Blades I": "毒の刃 I",
+  "Poisoned Blades II": "毒の刃 II",
+  "Spire Armaments I": "尖塔の武装 I",
+  "Spire Armaments II": "尖塔の武装 II",
+  "Wychsuits": "ウィッチスーツ",
+  "Self-Mending Hulls": "自己修復する船体",
+  "Torment": "責め苦",
+  "Razorwing Flock": "レイザーウィングの群れ",
+  "Liquifier Guns": "リクイファイアーガン",
+  "Dark Lance Battery": "ダークランス砲台",
+  "Baleblast": "ベイルブラスト",
+  "Sharpened Talons": "研がれし鉤爪",
+  "Slave Artisans": "奴隷の職人",
+  "Raider Plating": "レイダーの装甲",
+  "Splinter Potency": "スプリンターの猛毒",
+  "Eager Raiders": "血気にはやる襲撃者",
+  "Envenomed Volley": "毒の一斉射撃",
+  "Heat Lance": "ヒートランス",
+  "Shock Prow": "ショックプラウ",
+  "Dark Lance": "ダークランス",
+  "Disintegrator Battery": "ディスインテグレイター砲台",
+  "Elite Conditioning I": "精鋭の鍛錬 I",
+  "Elite Conditioning II": "精鋭の鍛錬 II",
+  "Emplacement Armaments I": "砲座の武装 I",
+  "Emplacement Armaments II": "砲座の武装 II",
+  "Alpha Khymera": "アルファ・カイメラ",
+  "Shredder": "シュレッダー",
+  "Macro-Scalpels": "マクロスカルペル",
+  "Plasma Output I": "プラズマ出力 I",
+  "Plasma Output II": "プラズマ出力 II",
+  "Plasma Output III": "プラズマ出力 III",
+  "Dark Schemes": "闇の謀略",
+  "Forced Labour": "強制労働",
+  "Plasma Generator": "プラズマ発電機",
+  "Larger Squad": "分隊の拡大",
+  "Toxin Refinement I": "毒素の精製 I",
+  "Toxin Refinement II": "毒素の精製 II",
+  "Soul Thirst": "魂への渇き",
+  "Plasma Siphons I": "プラズマ・サイフォン I",
+  "Plasma Siphons II": "プラズマ・サイフォン II",
+  "Plasma Siphons III": "プラズマ・サイフォン III",
+  "Dark Tower": "暗黒の塔",
+  "Reaver Jetbikes": "リーヴァー・ジェットバイク",
+  "Hall of Blood": "血の間",
+  "Wych Cult Arena": "ウィッチカルトの闘技場",
+  "Skimmer Shop": "スキマー工房",
+  "Haemonculus Laboratory": "ヘモンクルスの研究所",
+  "Devouring Shadow": "貪り喰う影",
+  "Kabalite Warriors": "カバライト・ウォリアー",
+  "Wyches": "ウィッチ",
+  "Kabalite Trueborn": "カバライト・トゥルーボーン",
+  "Shredder Drones": "シュレッダー・ドローン",
+  "Talos": "タロス",
+  "Hellions": "ヘリオン",
+  "Arena Training": "闘技場の訓練",
+  "Tormented Slaves": "責め苦の奴隷",
+  "Scourges": "スカージ",
+  "Khymerae Pack": "カイメラの群れ",
+  "Raider": "レイダー",
+  "Power Node": "電力ノード",
+  "Incubi": "インキュバス",
+  "Mandrake": "マンドレイク",
+  "Beast Pens": "獣の檻",
+  "Slave Chamber": "奴隷の間",
+  "Wrack": "ラック",
+  "Sybarite": "シバライト",
+  "Soul Cage": "魂の檻",
+  "Dark Lance Emplacement": "ダークランス砲座",
+  "Blade Barricade": "刃のバリケード",
+  "Kabal Gate": "カバルの門",
+  "Kabal Fortress": "カバルの要塞",
+  "Black Heart": "ブラックハート",
+  "All-Seeing Eye": "すべてを見通す眼",
+  "Bloodied Claw": "血塗れの鉤爪",
+  "Emasculators": "エマスキュレイター",
+  "Grief": "悲嘆",
+  "Murder": "殺戮",
+  "Strife": "闘争",
+  "Violation": "冒涜",
+  "Slave": "奴隷",
+  "Warrior": "ウォリアー",
+  "Warrior Cannon": "ウォリアー（キャノン）",
+  "Wych": "ウィッチ",
+  "Scourge": "スカージ",
+  "Incubus": "インキュバス",
+  "Trueborn": "トゥルーボーン",
+  "Warp Beast": "歪みの獣",
+  "Reaver": "リーヴァー",
+  "Drone": "ドローン",
+  "Hellion": "ヘリオン",
+  "Dais": "玉座",
+  "Great Beast": "大いなる獣",
+  "Headquarters": "本拠地",
+  "Hall Of Blood": "血の間",
+  "Arena": "闘技場",
+  "Foundry": "鋳造所",
+  "Laboratory": "研究所",
+  "Generator": "発電機",
+  "Node": "ノード",
+  "Listening Post": "監視哨",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Cover": "遮蔽物",
+  "Gate": "門"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>建設されると魂の精髄が増加する</indent>\n• <indent=3%>スプリンターキャノン装備</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "魂の檻"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "刃のバリケード"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "破壊の玉座"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "カバルの要塞"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>スプリンターキャノン装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "暗黒の塔 I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ヒートランス装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "暗黒の塔 II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ダークランス装備</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "暗黒の塔 III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "ダークランス砲座"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>歩兵を生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>スプリンターキャノン装備</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "血の間"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>カイメラとリーヴァー・ジェットバイクを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>スプリンターキャノン装備</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "ウィッチカルトの闘技場"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>ビークルを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>スプリンターキャノン装備</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "スキマー工房"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>シュレッダー・ドローンを配置する</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>リチャージ時間が長い</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "獣の檻"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>研究が可能になる</indent>\n• <indent=3%>スプリンターキャノン装備</indent>\n• <indent=3%>ヘイワイア・ブラスター装備</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "奴隷の間"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "魂の精髄の獲得量"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "魂の精髄を獲得"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "魂の精髄の獲得量"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "魂の精髄が足りない"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "血の間を増やしてユニットを並行生産する"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "カイメラの生産ペースを上げる"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "ウィッチカルトの闘技場を増やしてユニットを並行生産する"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "血の間を建設する"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "ウィッチカルトの闘技場を建設する"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "建設してカイメラとリーヴァー・ジェットバイクを生産可能にする"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "スキマー工房を建設する"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "奴隷の間を建設する"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "研究が利用可能：血の間"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "研究が利用可能：ウィッチカルトの闘技場"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "研究が利用可能：スキマー工房"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "研究が利用可能：奴隷の間"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "以下のユニットのアーマー貫通が強化される\n• <indent=3%>カイメラの群れ</indent>\n• <indent=3%>リーヴァー・ジェットバイク</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "ダークエルダーの全歩兵のアーマーが強化される\n\n以下には適用されない\n• <indent=3%>リーヴァー・ジェットバイク</indent>\n• <indent=3%>インキュバス</indent>\n• <indent=3%>ヘリオン</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "敵にダメージを与えた時の魂の精髄の獲得量が増加する"
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "さらなる魂の精髄"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ウィッチ</indent>\n• <indent=3%>スカージ</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "全建造物の建設コストが下がる\n\n以下には適用されない\n• <indent=3%>破壊の玉座</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "以下のユニットの生産時間が短縮される\n• <indent=3%>ウィッチ</indent>\n• <indent=3%>カバライト・ウォリアー</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "以下のユニットの修理速度が上がる\n• <indent=3%>責め苦の奴隷</indent>\n• <indent=3%>ラック</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "レイダーの最大HPが増加する"
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ヘリオン</indent>\n• <indent=3%>タロス</indent>\n• <indent=3%>レイダー</indent>\n• <indent=3%>破壊の玉座</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "血の間が生産するユニットの生産時間が短縮される"
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "以下のユニットのすべての与ダメージが増加する\n• <indent=3%>カバライト・ウォリアー</indent>\n• <indent=3%>カバライト・トゥルーボーン</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "リーヴァー・ジェットバイクの制圧速度が上がる"
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "以下のユニットの生産コストが減少する\n• <indent=3%>カバライト・トゥルーボーン</indent>\n• <indent=3%>インキュバス</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "ウィッチカルトの闘技場が生産するユニットの生産コストが減少する"
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "以下のユニットがベテラン度1で登場する\n• <indent=3%>ウィッチ</indent>\n• <indent=3%>カバライト・ウォリアー</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>カイメラの群れ</indent>\n• <indent=3%>リーヴァー・ジェットバイク</indent>\n• <indent=3%>シュレッダー・ドローン</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>一定時間、敵のすべての与ダメージが減少する</indent>\n• <indent=3%>範囲内の敵に効果がある</indent>\n• <indent=3%>範囲内の敵を倒すと、このアビリティのクールダウンが短縮される</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "司令官の近くにシュレッダー・ドローンを2組配置する"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "ビーストマスターの群れが対象ユニットを食いちぎってダメージを与え、対象が生命体であればHPを回復する"
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "司令官の近くにシュレッダー・ドローンを配置する"
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>カイメラの群れ</indent>\n• <indent=3%>リーヴァー・ジェットバイク</indent>\n• <indent=3%>シュレッダー・ドローン</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "旋回する刃"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "プラズマグレネード"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "指定位置にスプリンターの雨を浴びせ、範囲ダメージを与える"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "指定位置にスプリンターの雨を浴びせ、範囲ダメージを与える"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "スプリンターの嵐"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "スプリンターの嵐"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>指定位置にダークランス弾幕を浴びせ、範囲ダメージを与える</indent>\n• <indent=3%>一定確率でダークエルダーのユニットをランダムに配置する</indent>\n• <indent=3%>この方法で配置したユニットは、倒されても復活しない</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "魂の精髄が足りない"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "ダークエルダーの策略"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "指定位置に、操作できないシュレッダー・ドローンを複数配置する"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "シュレッダー・ドローンの大暴走"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "指定位置にダークランス弾幕を浴びせ、範囲ダメージを与えてダークエルダーのユニットをランダムに配置する"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>一定時間、すべてのユニットと建造物の攻撃速度と与ダメージが増加する</indent>\n• <indent=3%>魂の檻の付近の効果が上がる</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "魂の精髄大解放"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "指定位置にカイメラの群れを配置する"
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "指定位置にリーヴァー・ジェットバイクのユニットを配置する"
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "アルファ・カイメラ"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "ビーストマスター"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "ビーストマスター"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "ビーストマスター"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "ビーストマスター"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "ビーストマスター"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "サキュバス"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "カイメラの群れ"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "シュレッダー・ドローン"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>魂の精髄が最大のとき無償</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "ウィッチ"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "タロス"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "タロス"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "タロス"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "タロス"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "タロス"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "ヘリオン"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "カバライト・トゥルーボーン"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "破壊の玉座"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "責め苦の奴隷"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "責め苦の奴隷"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "レイダー"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "レイダー"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "レイダー"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "インキュバス"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "ラック"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>魂の精髄が最大のとき無償</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "カバライト・ウォリアー"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "リーヴァー・ジェットバイク"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "スカージ"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "ダークエルダーの死体"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "アーコン"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "アーコン"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "アーコン"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "アーコン"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "マンドレイク"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "ヘモンクルス"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "司令官の近くにシュレッダー・ドローンを2組配置する"
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>カイメラの群れ</indent>\n• <indent=3%>リーヴァー・ジェットバイク</indent>\n• <indent=3%>シュレッダー・ドローン</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>一定時間、敵のすべての与ダメージが減少する</indent>\n• <indent=3%>範囲内の敵に効果がある</indent>\n• <indent=3%>範囲内の敵を倒すと、このアビリティのクールダウンが短縮される</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "司令官の近くにシュレッダー・ドローンを2組配置する"
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "ビーストマスターの群れが対象ユニットを食いちぎってダメージを与え、対象が生命体であればHPを回復する"
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "司令官の近くにシュレッダー・ドローンを配置する"
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "以下のユニットがビークルから受けるダメージが減少する\n• <indent=3%>カイメラの群れ</indent>\n• <indent=3%>リーヴァー・ジェットバイク</indent>\n• <indent=3%>シュレッダー・ドローン</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "一定時間、範囲内のユニットの与ダメージが増加する"
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>標準装備の武器がアップグレードされる</indent>\n• <indent=3%>ほとんどの対象に有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>旋回する刃</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>このユニットにメンバーが追加される</indent>\n• <indent=3%>すべての与ダメージが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマグレネード</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "ヘイワイア・ブラスター"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "ヒートランス"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "暗黒の塔 I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "暗黒の塔 II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "暗黒の塔 III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "コンビヒートランス"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "スプリンターキャノン"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "合流ユニットの最大HP、獲得経験値、与ダメージが増加する"
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "スプリンターキャノン"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "ヘイワイア・ブラスター"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>標準装備の武器がアップグレードされる</indent>\n• <indent=3%>歩兵にきわめて有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>スプリンターの嵐</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "ツイン・スプリンターキャノン"
+  ]
+ }
+}

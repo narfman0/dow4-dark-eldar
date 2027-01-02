@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into fr-FR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Eldars Noirs",
+  "Archon": "Voïvode",
+  "Kabal lord leading the raid.": "Seigneur de Kabale à la tête du raid.",
+  "Succubus": "Succube",
+  "Arena champion of a Wych Cult.": "Championne d'arène d'un Culte Céraste.",
+  "Haemonculus": "Haemonculus",
+  "Flesh-sculptor of the covens.": "Sculpteur de chair des coteries.",
+  "Beastmaster": "Belluaire",
+  "Drives the beast packs on foot.": "Mène à pied les meutes de bêtes.",
+  "Soul Essence": "Essence d'âme",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Arrachée aux mourants : chaque ennemi tué par vos pillards la nourrit.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>",
+  "Increases repair speed for Tormented Slaves.": "Augmente la vitesse de réparation des Esclaves Tourmentés.",
+  "Combat Drugs": "Drogues de combat",
+  "Moves and attacks faster for a duration.": "Augmente temporairement la vitesse de déplacement et d'attaque.",
+  "Hekatrix": "Hékatrix",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Ajoute un membre à cette unité</indent>\n• <indent=3%>Augmente tous les dégâts infligés</indent>\n\nConfère la capacité :\n• <indent=3%><b>Drogues de combat</b></indent>",
+  "Perfect Stroke": "Coup parfait",
+  "Deals more damage and cuts deeper into armour for a duration.": "Augmente temporairement les dégâts infligés et la pénétration d'armure.",
+  "Lance Volley": "Volée de lances",
+  "Increases attack speed for a duration.": "Augmente temporairement la vitesse d'attaque.",
+  "Pounce": "Bond",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Bondit vers l'emplacement ciblé en ignorant les obstacles et inflige des dégâts à l'atterrissage.",
+  "Razor Pass": "Passage au rasoir",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse.",
+  "Paralysing Vapours": "Vapeurs paralysantes",
+  "Enemies in range move slower and deal less damage for a duration.": "Réduit temporairement la vitesse de déplacement des ennemis à portée et les dégâts qu'ils infligent.",
+  "Shadow Step": "Pas de l'ombre",
+  "Vanish and appear at target location in range.": "L'unité disparaît et réapparaît à l'emplacement ciblé à portée.",
+  "Reap": "Fauchage",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Déchire l'ennemi ciblé, tue un membre et restaure des PV s'il était vivant. Inflige des dégâts aux machines à la place.",
+  "Hit and Run": "Frappe éclair",
+  "Moves faster and takes less damage for a duration.": "Augmente temporairement la vitesse de déplacement et réduit les dégâts subis.",
+  "Night Veil": "Voile de nuit",
+  "Takes less damage for a duration.": "Réduit temporairement les dégâts subis.",
+  "Splinter Racks": "Chargeurs éclateurs",
+  "Soul Trap": "Piège à âme",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Prend la vie d'un membre de l'ennemi ciblé et restaure des PV. Inflige des dégâts aux commandants et aux machines à la place.",
+  "Arena Leap": "Saut de l'arène",
+  "Crucible of Malediction": "Creuset de malédiction",
+  "Release tormented souls at target location, dealing area damage.": "Libère des âmes tourmentées sur l'emplacement ciblé et inflige des dégâts de zone.",
+  "Dulled Nerves": "Nerfs émoussés",
+  "Dark Eldar nearby take less damage.": "Réduit les dégâts subis par les Eldars Noirs proches.",
+  "Loose the Pack": "Lâchez la meute",
+  "Call a Khymerae Pack to the Commander's side.": "Appelle une Meute de Khymères aux côtés du commandant.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Charge à travers les ennemis</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Affaiblit les ennemis proches</indent>\n• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Durabilité moyenne</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Peut disparaître et réapparaître</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Atténue la douleur des alliés</indent>",
+  "Shadow Infantry": "Infanterie de l'ombre",
+  "Flesh-Sculptor": "Sculpteur de chair",
+  "Explosive Drones": "Drones explosifs",
+  "All-Purpose Pain Engine": "Engin de douleur polyvalent",
+  "Melee Pain Engine": "Engin de douleur au corps-à-corps",
+  "Anti-Armour Pain Engine": "Engin de douleur anti-armure",
+  "Anti-Infantry Pain Engine": "Engin de douleur anti-infanterie",
+  "Super-Heavy Skimmer": "Antigrav très lourd",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Les stratagèmes des Eldars Noirs se déverrouillent à mesure que l'Essence d'âme augmente. Chaque ennemi tué par vos pillards en rapporte, tout comme la construction de Cages à âmes.",
+  "Build Soul Cages or kill enemies": "Construisez des Cages à âmes ou tuez des ennemis",
+  "Objective Available": "Objectif disponible",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Sans effet pour les Eldars Noirs : L'Essence d'âme provient des ennemis tués, pas des dégâts infligés.",
+  "Blood Frenzy": "Frénésie sanguinaire",
+  "Arena Beasts": "Bêtes d'arène",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$Leurs âmes commencent à affluer !",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Notre essence grandit !",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Nous sommes gorgés d'âmes !",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Qu'ils hurlent !",
+  "Utility Infantry": "Infanterie utilitaire",
+  "Splinter Pods": "Nacelles d'éclateurs",
+  "Pack Leader": "Chef de meute",
+  "Trueborn Levy": "Levée de Vrais-Nés",
+  "Stolen Vitality": "Vitalité volée",
+  "Parting Cruelty": "Cruauté d'adieu",
+  "Splinter Storm": "Tempête d'éclats",
+  "Toughened Hide": "Cuir endurci",
+  "Hellglaive": "Vouge infernale",
+  "Agoniser": "Agoniseur",
+  "Expendable Retinue": "Escorte sacrifiable",
+  "Howl of the Pack": "Hurlement de la meute",
+  "Beastmaster's Whip": "Fouet du Belluaire",
+  "Webway Strike": "Frappe de la Toile",
+  "Great Kabal Levy": "Grande levée de la Kabale",
+  "Shardnet": "Filet tranchant",
+  "Huskblade Sweep": "Balayage de lame dessiccante",
+  "Grenade Stockpile": "Stock de grenades",
+  "Slave Labour": "Travail d'esclaves",
+  "Kabal Overlord": "Suzerain de la Kabale",
+  "Blade Dancer": "Danseuse des lames",
+  "Power from Pain": "Force de la douleur",
+  "Razorflails": "Fléaux-rasoirs",
+  "Kabal Muster": "Mobilisation de la Kabale",
+  "Shadow Field": "Champ d'ombre",
+  "Beast Charge": "Charge des bêtes",
+  "Impaler": "Empaleur",
+  "Splinter Pistol": "Pistolet éclateur",
+  "Fortified Posts": "Postes fortifiés",
+  "Whirling Blades": "Lames tournoyantes",
+  "Plasma Grenades": "Grenades à plasma",
+  "Arena Champion": "Championne d'arène",
+  "Blast Pistol": "Pistolet disloqueur",
+  "Webway Muster": "Mobilisation de la Toile",
+  "Reaver Outriders": "Éclaireurs Reavers",
+  "Kabal Levy": "Levée de la Kabale",
+  "Wych Cult Levy": "Levée du Culte Céraste",
+  "Release Drones": "Lâcher de drones",
+  "Master Marksman": "Maître tireur",
+  "Savage Bite": "Morsure sauvage",
+  "Blaster": "Disloqueur",
+  "Dais of Destruction": "Dais de la Destruction",
+  "Shared Cruelty": "Cruauté partagée",
+  "Soul Harvest": "Moisson d'âmes",
+  "Webway Link": "Lien avec la Toile",
+  "More Reavers": "Plus de Reavers",
+  "Twin Splinter Rifle": "Fusil éclateur jumelé",
+  "Post Armaments": "Armements des postes",
+  "Reaver Raid": "Raid de Reavers",
+  "Armed Tower": "Tour armée",
+  "Great Tower": "Grande tour",
+  "Hardened Drones": "Drones endurcis",
+  "Kabalite Armour": "Armure kabalite",
+  "Detonate": "Détonation",
+  "Ghostplate Armour I": "Armure spectrale I",
+  "Ghostplate Armour II": "Armure spectrale II",
+  "Reinforced Spires": "Flèches renforcées",
+  "Reinforced Hulls I": "Coques renforcées I",
+  "Reinforced Hulls II": "Coques renforcées II",
+  "Veteran Raiders": "Pillards vétérans",
+  "Khymerae Hunt": "Chasse des Khymères",
+  "More Wyches": "Plus de Cérastes",
+  "Haywire Blaster": "Canon disrupteur",
+  "More Hellions": "Plus de Hellions",
+  "More Trueborn": "Plus de Vrais-Nés",
+  "Shredders": "Lacérateurs",
+  "More Warriors": "Plus de Guerriers",
+  "Cult Fury": "Fureur du Culte",
+  "Skyleap": "Envol",
+  "Larger Pack": "Meute agrandie",
+  "Disintegrator Cannon": "Canon désintégrateur",
+  "Blasters": "Disloqueurs",
+  "Splinter Cannon": "Canon éclateur",
+  "More Scourges": "Plus de Fléaux",
+  "Dark Lance Barrage": "Barrage de lances de ténèbres",
+  "Honed Blades": "Lames affûtées",
+  "Night Shields I": "Boucliers de nuit I",
+  "Night Shields II": "Boucliers de nuit II",
+  "Slave Tithe I": "Dîme d'esclaves I",
+  "Slave Tithe II": "Dîme d'esclaves II",
+  "Slave Tithe III": "Dîme d'esclaves III",
+  "Drone Swarm": "Essaim de drones",
+  "More Incubi": "Plus d'Incubes",
+  "Poisoned Blades I": "Lames empoisonnées I",
+  "Poisoned Blades II": "Lames empoisonnées II",
+  "Spire Armaments I": "Armements des flèches I",
+  "Spire Armaments II": "Armements des flèches II",
+  "Wychsuits": "Combinaisons de Céraste",
+  "Self-Mending Hulls": "Coques autoréparatrices",
+  "Torment": "Tourment",
+  "Razorwing Flock": "Nuée de Razorwings",
+  "Liquifier Guns": "Liquéfacteurs",
+  "Dark Lance Battery": "Batterie de lances de ténèbres",
+  "Baleblast": "Souffle funeste",
+  "Sharpened Talons": "Serres aiguisées",
+  "Slave Artisans": "Artisans esclaves",
+  "Raider Plating": "Blindage de Raider",
+  "Splinter Potency": "Puissance des éclateurs",
+  "Eager Raiders": "Pillards avides",
+  "Envenomed Volley": "Volée empoisonnée",
+  "Heat Lance": "Lance de chaleur",
+  "Shock Prow": "Proue de choc",
+  "Dark Lance": "Lance de ténèbres",
+  "Disintegrator Battery": "Batterie de désintégrateurs",
+  "Elite Conditioning I": "Conditionnement d'élite I",
+  "Elite Conditioning II": "Conditionnement d'élite II",
+  "Emplacement Armaments I": "Armements des emplacements I",
+  "Emplacement Armaments II": "Armements des emplacements II",
+  "Alpha Khymera": "Khymère Alpha",
+  "Shredder": "Lacérateur",
+  "Macro-Scalpels": "Macro-scalpels",
+  "Plasma Output I": "Production de plasma I",
+  "Plasma Output II": "Production de plasma II",
+  "Plasma Output III": "Production de plasma III",
+  "Dark Schemes": "Sombres machinations",
+  "Forced Labour": "Travaux forcés",
+  "Plasma Generator": "Générateur à plasma",
+  "Larger Squad": "Escouade agrandie",
+  "Toxin Refinement I": "Raffinement des toxines I",
+  "Toxin Refinement II": "Raffinement des toxines II",
+  "Soul Thirst": "Soif d'âmes",
+  "Plasma Siphons I": "Siphons à plasma I",
+  "Plasma Siphons II": "Siphons à plasma II",
+  "Plasma Siphons III": "Siphons à plasma III",
+  "Dark Tower": "Tour noire",
+  "Reaver Jetbikes": "Motojets Reavers",
+  "Hall of Blood": "Salle de sang",
+  "Wych Cult Arena": "Arène du Culte Céraste",
+  "Skimmer Shop": "Atelier d'antigravs",
+  "Haemonculus Laboratory": "Laboratoire d'Haemonculus",
+  "Devouring Shadow": "Ombre Dévorante",
+  "Kabalite Warriors": "Guerriers Kabalites",
+  "Wyches": "Cérastes",
+  "Kabalite Trueborn": "Kabalites Vrais-Nés",
+  "Shredder Drones": "Drones Lacérateurs",
+  "Talos": "Talos",
+  "Hellions": "Hellions",
+  "Arena Training": "Entraînement d'arène",
+  "Tormented Slaves": "Esclaves Tourmentés",
+  "Scourges": "Fléaux",
+  "Khymerae Pack": "Meute de Khymères",
+  "Raider": "Raider",
+  "Power Node": "Nodule d'énergie",
+  "Incubi": "Incubes",
+  "Mandrake": "Mandragore",
+  "Beast Pens": "Enclos à bêtes",
+  "Slave Chamber": "Chambre des esclaves",
+  "Wrack": "Gorgone",
+  "Sybarite": "Sybarite",
+  "Soul Cage": "Cage à âmes",
+  "Dark Lance Emplacement": "Emplacement de lance de ténèbres",
+  "Blade Barricade": "Barricade de lames",
+  "Kabal Gate": "Portail de la Kabale",
+  "Kabal Fortress": "Forteresse de la Kabale",
+  "Black Heart": "Cœur Noir",
+  "All-Seeing Eye": "Œil Omnivoyant",
+  "Bloodied Claw": "Griffe Ensanglantée",
+  "Emasculators": "Émasculateurs",
+  "Grief": "Affliction",
+  "Murder": "Meurtre",
+  "Strife": "Discorde",
+  "Violation": "Profanation",
+  "Slave": "Esclave",
+  "Warrior": "Guerrier",
+  "Warrior Cannon": "Guerrier à canon",
+  "Wych": "Céraste",
+  "Scourge": "Fléau",
+  "Incubus": "Incube",
+  "Trueborn": "Vrai-Né",
+  "Warp Beast": "Bête du Warp",
+  "Reaver": "Reaver",
+  "Drone": "Drone",
+  "Hellion": "Hellion",
+  "Dais": "Dais",
+  "Great Beast": "Grande bête",
+  "Headquarters": "Quartier général",
+  "Hall Of Blood": "Salle de sang",
+  "Arena": "Arène",
+  "Foundry": "Fonderie",
+  "Laboratory": "Laboratoire",
+  "Generator": "Générateur",
+  "Node": "Nodule",
+  "Listening Post": "Poste d'écoute",
+  "Listening Post 2": "Poste d'écoute 2",
+  "Listening Post 3": "Poste d'écoute 3",
+  "Cover": "Couverture",
+  "Gate": "Portail"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Augmente l'Essence d'âme une fois construite</indent>\n• <indent=3%>Possède un canon éclateur</indent>\n• <indent=3%>Faible durabilité</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Cage à âmes"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Barricade de lames"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Dais de la Destruction"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Forteresse de la Kabale"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un canon éclateur</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Tour noire I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède une lance de chaleur</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Tour noire II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède une lance de ténèbres</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Tour noire III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Emplacement de lance de ténèbres"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Produit de l'infanterie</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Possède un canon éclateur</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Salle de sang"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Produit des Khymères et des Motojets Reavers</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Possède un canon éclateur</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Arène du Culte Céraste"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Produit des véhicules</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Possède des canons éclateurs</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Atelier d'antigravs"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Déploie des Drones Lacérateurs</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Temps de recharge élevé</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Enclos à bêtes"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Possède des canons éclateurs</indent>\n• <indent=3%>Possède un canon disrupteur</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Chambre des esclaves"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Gain d'Essence d'âme"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Essence d'âme obtenue"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Gain d'Essence d'âme"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Essence d'âme insuffisante"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Construisez davantage de Salles de sang pour produire des unités en parallèle"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Produire des Khymères plus rapidement"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Construisez davantage d'Arènes du Culte Céraste pour produire des unités en parallèle"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Construire une Salle de sang"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Construire une Arène du Culte Céraste"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Permet de produire des Khymères et des Motojets Reavers"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Construire un Atelier d'antigravs"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Construire une Chambre des esclaves"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Recherche disponible : Salle de sang"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Recherche disponible : Arène du Culte Céraste"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Recherche disponible : Atelier d'antigravs"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Recherche disponible : Chambre des esclaves"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Augmente la pénétration d'armure des unités suivantes :\n• <indent=3%>Meute de Khymères</indent>\n• <indent=3%>Motojets Reavers</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Augmente l'armure de toute l'infanterie des Eldars Noirs.\n\nNe s'applique pas à :\n• <indent=3%>Motojets Reavers</indent>\n• <indent=3%>Incubes</indent>\n• <indent=3%>Hellions</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Augmente le gain d'Essence d'âme lorsque vous infligez des dégâts à vos ennemis."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Essence d'âme supérieure"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Augmente l'armure des unités suivantes :\n• <indent=3%>Cérastes</indent>\n• <indent=3%>Fléaux</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Réduit les coûts de construction de toutes les structures.\n\nNe s'applique pas à :\n• <indent=3%>Dais de la Destruction</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Réduit le temps de production des unités suivantes :\n• <indent=3%>Cérastes</indent>\n• <indent=3%>Guerriers Kabalites</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Augmente la vitesse de réparation des unités suivantes :\n• <indent=3%>Esclaves Tourmentés</indent>\n• <indent=3%>Gorgones</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Augmente les PV maximums des Raiders."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Augmente l'armure des unités suivantes :\n• <indent=3%>Hellions</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Raider</indent>\n• <indent=3%>Dais de la Destruction</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Réduit le temps de production des unités des Salles de sang."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Augmente tous les dégâts infligés par les unités suivantes :\n• <indent=3%>Guerriers Kabalites</indent>\n• <indent=3%>Kabalites Vrais-Nés</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Augmente la vitesse de capture des Motojets Reavers."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Réduit les coûts de production des unités suivantes :\n• <indent=3%>Kabalites Vrais-Nés</indent>\n• <indent=3%>Incubes</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Réduit les coûts de production des unités des Arènes du Culte Céraste."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Ces unités débutent au rang de vétéran 1 une fois produites :\n• <indent=3%>Cérastes</indent>\n• <indent=3%>Guerriers Kabalites</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Réduit les dégâts infligés par les véhicules aux unités suivantes :\n• <indent=3%>Meute de Khymères</indent>\n• <indent=3%>Motojets Reavers</indent>\n• <indent=3%>Drones Lacérateurs</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Réduit temporairement tous les dégâts infligés par les ennemis</indent>\n• <indent=3%>Affecte les ennemis à portée</indent>\n• <indent=3%>Tuer des ennemis à portée réduit le temps de recharge de cette capacité</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Déploie 2 Drones Lacérateurs près du commandant."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "La meute du Belluaire déchiquette l'unité ciblée, inflige des dégâts et restaure des PV si la cible était biologique."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Déploie un Drone Lacérateur près du commandant."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Réduit les dégâts infligés par les véhicules aux unités suivantes :\n• <indent=3%>Meute de Khymères</indent>\n• <indent=3%>Motojets Reavers</indent>\n• <indent=3%>Drones Lacérateurs</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Lames tournoyantes"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Grenades à plasma"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Augmente les PV maximums, le gain d'XP et les dégâts infligés par l'unité attachée."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Augmente les PV maximums, le gain d'XP et les dégâts infligés par l'unité attachée."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Tire une grêle d'éclats sur l'emplacement ciblé et inflige des dégâts de zone."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Tire une grêle d'éclats sur l'emplacement ciblé et inflige des dégâts de zone."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Tempête d'éclats"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Tempête d'éclats"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Déclenche un barrage de lances de ténèbres sur l'emplacement ciblé et inflige des dégâts de zone</indent>\n• <indent=3%>A une chance de déployer des unités d'Eldars Noirs aléatoires</indent>\n• <indent=3%>Les unités ainsi déployées ne sont pas restaurées à leur mort</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Pas assez d'Essence d'âme"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Stratagèmes des Eldars Noirs"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Déploie plusieurs Drones Lacérateurs incontrôlables à l'emplacement ciblé."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Charge de Drones Lacérateurs"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Déclenche un barrage de lances de ténèbres sur l'emplacement ciblé, inflige des dégâts de zone et déploie des unités d'Eldars Noirs aléatoires."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Augmente temporairement la vitesse d'attaque et les dégâts infligés par toutes les unités et structures</indent>\n• <indent=3%>Effet accru à proximité des Cages à âmes</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Déchaînez l'Essence d'âme"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Déploie une Meute de Khymères à l'emplacement ciblé."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Déploie une unité de Motojets Reavers à l'emplacement ciblé."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Khymère Alpha"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Belluaire"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Belluaire"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Belluaire"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Belluaire"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Belluaire"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Succube"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Meute de Khymères"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Drones Lacérateurs"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Cérastes"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Hellions"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Kabalites Vrais-Nés"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Dais de la Destruction"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Esclaves Tourmentés"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Esclaves Tourmentés"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Incubes"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Gorgone"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Gratuit quand l'Essence d'âme est au maximum</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Guerriers Kabalites"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Motojets Reavers"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Fléaux"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Cadavre d'Eldar Noir"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Voïvode"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Voïvode"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Voïvode"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Voïvode"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandragore"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Haemonculus"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Déploie 2 Drones Lacérateurs près du commandant."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Réduit les dégâts infligés par les véhicules aux unités suivantes :\n• <indent=3%>Meute de Khymères</indent>\n• <indent=3%>Motojets Reavers</indent>\n• <indent=3%>Drones Lacérateurs</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Réduit temporairement tous les dégâts infligés par les ennemis</indent>\n• <indent=3%>Affecte les ennemis à portée</indent>\n• <indent=3%>Tuer des ennemis à portée réduit le temps de recharge de cette capacité</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Déploie 2 Drones Lacérateurs près du commandant."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "La meute du Belluaire déchiquette l'unité ciblée, inflige des dégâts et restaure des PV si la cible était biologique."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Déploie un Drone Lacérateur près du commandant."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Réduit les dégâts infligés par les véhicules aux unités suivantes :\n• <indent=3%>Meute de Khymères</indent>\n• <indent=3%>Motojets Reavers</indent>\n• <indent=3%>Drones Lacérateurs</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Augmente temporairement les dégâts infligés par les unités à portée."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Améliore les armes par défaut</indent>\n• <indent=3%>Efficace contre la majorité des cibles</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lames tournoyantes</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Ajoute un membre à cette unité</indent>\n• <indent=3%>Augmente tous les dégâts infligés</indent>\n\nConfère la capacité :\n• <indent=3%><b>Grenades à plasma</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Canons disrupteurs"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Lances de chaleur"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Tour noire I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Tour noire II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Tour noire III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Combi-lance de chaleur"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Canon éclateur"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Augmente les PV maximums, le gain d'XP et les dégâts infligés de l'unité attachée."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Canon éclateur"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Canon disrupteur"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Améliore les armes par défaut</indent>\n• <indent=3%>Excelle contre l'infanterie</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tempête d'éclats</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Canon éclateur jumelé"
+  ]
+ }
+}

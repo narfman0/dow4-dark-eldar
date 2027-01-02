@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Темные эльдары",
+  "Archon": "Архонт",
+  "Kabal lord leading the raid.": "Владыка кабала, возглавляющий набег.",
+  "Succubus": "Суккуб",
+  "Arena champion of a Wych Cult.": "Чемпионка арены из культа ведьм.",
+  "Haemonculus": "Гемункул",
+  "Flesh-sculptor of the covens.": "Ваятель плоти из ковенов.",
+  "Beastmaster": "Повелитель зверей",
+  "Drives the beast packs on foot.": "Пеший погонщик звериных стай.",
+  "Soul Essence": "Эссенция душ",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Вырвана у умирающих: ее приносит каждый враг, убитый вашими налетчиками.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при полном запасе эссенции.</indent>",
+  "Increases repair speed for Tormented Slaves.": "Увеличивает скорость ремонта, проводимого измученными рабами.",
+  "Combat Drugs": "Боевые наркотики",
+  "Moves and attacks faster for a duration.": "На время увеличивает скорость передвижения и атаки.",
+  "Hekatrix": "Гекатрикс",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Добавляет бойца в боевую единицу.</indent>\n• <indent=3%>Увеличивает весь наносимый урон.</indent>\n\nДает способность:\n• <indent=3%><b>Боевые наркотики</b></indent>",
+  "Perfect Stroke": "Идеальный удар",
+  "Deals more damage and cuts deeper into armour for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Lance Volley": "Залп копий",
+  "Increases attack speed for a duration.": "На время увеличивает скорость атаки.",
+  "Pounce": "Наскок",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Прыгает в указанное место, игнорируя препятствия и нанося урон при приземлении.",
+  "Razor Pass": "Бритвенный пролет",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Paralysing Vapours": "Парализующие испарения",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Shadow Step": "Теневой шаг",
+  "Vanish and appear at target location in range.": "Исчезает и появляется в указанном месте в пределах области действия.",
+  "Reap": "Жатва",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Терзает указанного врага, убивая бойца и восстанавливая здоровье, если тот был живым. Машинам вместо этого наносит урон.",
+  "Hit and Run": "Бей и беги",
+  "Moves faster and takes less damage for a duration.": "На время увеличивает скорость передвижения и снижает получаемый урон.",
+  "Night Veil": "Ночная завеса",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Splinter Racks": "Осколочные обоймы",
+  "Soul Trap": "Ловушка душ",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Отнимает жизнь у бойца указанного врага и восстанавливает здоровье. Командиры и машины вместо этого получают урон.",
+  "Arena Leap": "Прыжок арены",
+  "Crucible of Malediction": "Тигель проклятий",
+  "Release tormented souls at target location, dealing area damage.": "Выпускает истерзанные души в указанное место, нанося урон по области.",
+  "Dulled Nerves": "Притупленные нервы",
+  "Dark Eldar nearby take less damage.": "Темные эльдары поблизости получают меньше урона.",
+  "Loose the Pack": "Спустить стаю",
+  "Call a Khymerae Pack to the Commander's side.": "Призывает к командиру стаю кхимер.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Проносится сквозь врагов.</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Ослабляет врагов поблизости.</indent>\n• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Средняя прочность.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Может исчезать и появляться вновь.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Притупляет боль союзников.</indent>",
+  "Shadow Infantry": "Теневая пехота",
+  "Flesh-Sculptor": "Ваятель плоти",
+  "Explosive Drones": "Взрывные дроны",
+  "All-Purpose Pain Engine": "Универсальная машина боли",
+  "Melee Pain Engine": "Машина боли ближнего боя",
+  "Anti-Armour Pain Engine": "Противотанковая машина боли",
+  "Anti-Infantry Pain Engine": "Противопехотная машина боли",
+  "Super-Heavy Skimmer": "Сверхтяжелый скиммер",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Стратагемы темных эльдаров открываются по мере накопления эссенции душ. Ее приносит каждый враг, убитый вашими налетчиками, а также постройка клеток душ.",
+  "Build Soul Cages or kill enemies": "Стройте клетки душ или убивайте врагов",
+  "Objective Available": "Доступна цель",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Не действует на темных эльдаров: Эссенцию душ приносят убийства, а не нанесенный урон.",
+  "Blood Frenzy": "Кровавое безумие",
+  "Arena Beasts": "Звери арены",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$Их души потекли к нам!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Наша эссенция прибывает!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Мы пресыщены душами!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Пусть кричат!",
+  "Utility Infantry": "Вспомогательная пехота",
+  "Splinter Pods": "Осколочные блоки",
+  "Pack Leader": "Вожак стаи",
+  "Trueborn Levy": "Набор истиннорожденных",
+  "Stolen Vitality": "Украденная жизнь",
+  "Parting Cruelty": "Прощальная жестокость",
+  "Splinter Storm": "Осколочная буря",
+  "Toughened Hide": "Огрубевшая шкура",
+  "Hellglaive": "Адская глефа",
+  "Agoniser": "Агонизатор",
+  "Expendable Retinue": "Свита на убой",
+  "Howl of the Pack": "Вой стаи",
+  "Beastmaster's Whip": "Хлыст повелителя зверей",
+  "Webway Strike": "Удар из Паутины",
+  "Great Kabal Levy": "Большой набор кабала",
+  "Shardnet": "Осколочная сеть",
+  "Huskblade Sweep": "Размах иссушающим клинком",
+  "Grenade Stockpile": "Запас гранат",
+  "Slave Labour": "Рабский труд",
+  "Kabal Overlord": "Повелитель кабала",
+  "Blade Dancer": "Танцующая с клинками",
+  "Power from Pain": "Сила из боли",
+  "Razorflails": "Бритвенные цепы",
+  "Kabal Muster": "Сбор кабала",
+  "Shadow Field": "Теневое поле",
+  "Beast Charge": "Звериный натиск",
+  "Impaler": "Пронзатель",
+  "Splinter Pistol": "Осколочный пистолет",
+  "Fortified Posts": "Укрепленные посты",
+  "Whirling Blades": "Вихрь клинков",
+  "Plasma Grenades": "Плазменные гранаты",
+  "Arena Champion": "Чемпионка арены",
+  "Blast Pistol": "Бласт-пистолет",
+  "Webway Muster": "Сбор через Паутину",
+  "Reaver Outriders": "Разбойники-разведчики",
+  "Kabal Levy": "Набор кабала",
+  "Wych Cult Levy": "Набор культа ведьм",
+  "Release Drones": "Выпустить дронов",
+  "Master Marksman": "Искусный стрелок",
+  "Savage Bite": "Свирепый укус",
+  "Blaster": "Бластер",
+  "Dais of Destruction": "Помост разрушения",
+  "Shared Cruelty": "Общая жестокость",
+  "Soul Harvest": "Жатва душ",
+  "Webway Link": "Связь с Паутиной",
+  "More Reavers": "Больше разбойников",
+  "Twin Splinter Rifle": "Спаренная осколочная винтовка",
+  "Post Armaments": "Вооружение постов",
+  "Reaver Raid": "Набег разбойников",
+  "Armed Tower": "Вооруженная башня",
+  "Great Tower": "Большая башня",
+  "Hardened Drones": "Закаленные дроны",
+  "Kabalite Armour": "Броня кабалитов",
+  "Detonate": "Подрыв",
+  "Ghostplate Armour I": "Призрачная броня I",
+  "Ghostplate Armour II": "Призрачная броня II",
+  "Reinforced Spires": "Укрепленные шпили",
+  "Reinforced Hulls I": "Усиленные корпуса I",
+  "Reinforced Hulls II": "Усиленные корпуса II",
+  "Veteran Raiders": "Налетчики-ветераны",
+  "Khymerae Hunt": "Охота кхимер",
+  "More Wyches": "Больше ведьм",
+  "Haywire Blaster": "Электромагнитный бластер",
+  "More Hellions": "Больше геллионов",
+  "More Trueborn": "Больше истиннорожденных",
+  "Shredders": "Измельчители",
+  "More Warriors": "Больше воинов",
+  "Cult Fury": "Ярость культа",
+  "Skyleap": "Прыжок в небеса",
+  "Larger Pack": "Крупная стая",
+  "Disintegrator Cannon": "Пушка-дезинтегратор",
+  "Blasters": "Бластеры",
+  "Splinter Cannon": "Осколочная пушка",
+  "More Scourges": "Больше бичевателей",
+  "Dark Lance Barrage": "Заградительный огонь темных копий",
+  "Honed Blades": "Отточенные клинки",
+  "Night Shields I": "Ночные щиты I",
+  "Night Shields II": "Ночные щиты II",
+  "Slave Tithe I": "Десятина рабов I",
+  "Slave Tithe II": "Десятина рабов II",
+  "Slave Tithe III": "Десятина рабов III",
+  "Drone Swarm": "Рой дронов",
+  "More Incubi": "Больше инкубов",
+  "Poisoned Blades I": "Отравленные клинки I",
+  "Poisoned Blades II": "Отравленные клинки II",
+  "Spire Armaments I": "Вооружение шпилей I",
+  "Spire Armaments II": "Вооружение шпилей II",
+  "Wychsuits": "Костюмы ведьм",
+  "Self-Mending Hulls": "Самовосстанавливающиеся корпуса",
+  "Torment": "Мучение",
+  "Razorwing Flock": "Стая бритвокрылов",
+  "Liquifier Guns": "Разжижители",
+  "Dark Lance Battery": "Батарея темных копий",
+  "Baleblast": "Губительный взрыв",
+  "Sharpened Talons": "Заточенные когти",
+  "Slave Artisans": "Рабы-ремесленники",
+  "Raider Plating": "Обшивка «Рейдера»",
+  "Splinter Potency": "Сила осколков",
+  "Eager Raiders": "Рьяные налетчики",
+  "Envenomed Volley": "Отравленный залп",
+  "Heat Lance": "Тепловое копье",
+  "Shock Prow": "Ударный таран",
+  "Dark Lance": "Темное копье",
+  "Disintegrator Battery": "Батарея дезинтеграторов",
+  "Elite Conditioning I": "Элитная подготовка I",
+  "Elite Conditioning II": "Элитная подготовка II",
+  "Emplacement Armaments I": "Вооружение огневых точек I",
+  "Emplacement Armaments II": "Вооружение огневых точек II",
+  "Alpha Khymera": "Кхимера-вожак",
+  "Shredder": "Измельчитель",
+  "Macro-Scalpels": "Макроскальпели",
+  "Plasma Output I": "Выработка плазмы I",
+  "Plasma Output II": "Выработка плазмы II",
+  "Plasma Output III": "Выработка плазмы III",
+  "Dark Schemes": "Темные замыслы",
+  "Forced Labour": "Принудительный труд",
+  "Plasma Generator": "Плазменный генератор",
+  "Larger Squad": "Крупное отделение",
+  "Toxin Refinement I": "Совершенствование токсинов I",
+  "Toxin Refinement II": "Совершенствование токсинов II",
+  "Soul Thirst": "Жажда душ",
+  "Plasma Siphons I": "Плазменные сифоны I",
+  "Plasma Siphons II": "Плазменные сифоны II",
+  "Plasma Siphons III": "Плазменные сифоны III",
+  "Dark Tower": "Темная башня",
+  "Reaver Jetbikes": "Гравициклы разбойников",
+  "Hall of Blood": "Зал крови",
+  "Wych Cult Arena": "Арена культа ведьм",
+  "Skimmer Shop": "Мастерская скиммеров",
+  "Haemonculus Laboratory": "Лаборатория гемункула",
+  "Devouring Shadow": "Пожирающая тень",
+  "Kabalite Warriors": "Воины-кабалиты",
+  "Wyches": "Ведьмы",
+  "Kabalite Trueborn": "Истиннорожденные кабалиты",
+  "Shredder Drones": "Дроны-измельчители",
+  "Talos": "Талос",
+  "Hellions": "Геллионы",
+  "Arena Training": "Тренировки на арене",
+  "Tormented Slaves": "Измученные рабы",
+  "Scourges": "Бичеватели",
+  "Khymerae Pack": "Стая кхимер",
+  "Raider": "«Рейдер»",
+  "Power Node": "Энергетический узел",
+  "Incubi": "Инкубы",
+  "Mandrake": "Мандрагор",
+  "Beast Pens": "Звериные загоны",
+  "Slave Chamber": "Камера рабов",
+  "Wrack": "Изломанный",
+  "Sybarite": "Сибарит",
+  "Soul Cage": "Клетка душ",
+  "Dark Lance Emplacement": "Установка темных копий",
+  "Blade Barricade": "Баррикада из клинков",
+  "Kabal Gate": "Ворота кабала",
+  "Kabal Fortress": "Крепость кабала",
+  "Black Heart": "Черное Сердце",
+  "All-Seeing Eye": "Всевидящее Око",
+  "Bloodied Claw": "Окровавленный Коготь",
+  "Emasculators": "Оскопители",
+  "Grief": "Скорбь",
+  "Murder": "Убийство",
+  "Strife": "Раздор",
+  "Violation": "Осквернение",
+  "Slave": "Раб",
+  "Warrior": "Воин",
+  "Warrior Cannon": "Воин с пушкой",
+  "Wych": "Ведьма",
+  "Scourge": "Бичеватель",
+  "Incubus": "Инкуб",
+  "Trueborn": "Истиннорожденный",
+  "Warp Beast": "Варп-зверь",
+  "Reaver": "Разбойник",
+  "Drone": "Дрон",
+  "Hellion": "Геллион",
+  "Dais": "Помост",
+  "Great Beast": "Большой зверь",
+  "Headquarters": "Штаб",
+  "Hall Of Blood": "Зал крови",
+  "Arena": "Арена",
+  "Foundry": "Литейная",
+  "Laboratory": "Лаборатория",
+  "Generator": "Генератор",
+  "Node": "Узел",
+  "Listening Post": "Пост прослушивания",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Cover": "Укрытие",
+  "Gate": "Ворота"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Увеличивает запас эссенции душ при постройке.</indent>\n• <indent=3%>Имеет осколочную пушку.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Клетка душ"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Баррикада из клинков"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Помост разрушения"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Крепость кабала"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет осколочную пушку.</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Темная башня I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет тепловое копье.</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Темная башня II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет темное копье.</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Темная башня III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Установка темных копий"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Производит пехоту.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Имеет осколочную пушку.</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Зал крови"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Производит кхимер и гравициклы разбойников.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Имеет осколочную пушку.</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Арена культа ведьм"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Производит технику.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Имеет осколочные пушки.</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Мастерская скиммеров"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Разворачивает дронов-измельчителей.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Долгая перезарядка.</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Звериные загоны"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Имеет осколочные пушки.</indent>\n• <indent=3%>Имеет электромагнитный бластер.</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Камера рабов"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Получение эссенции душ"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Получено эссенции душ"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Получение эссенции душ"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Недостаточно эссенции душ"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Постройте больше залов крови, чтобы производить боевые единицы параллельно"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Ускорьте производство кхимер"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Постройте больше арен культа ведьм, чтобы производить боевые единицы параллельно"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Постройте зал крови"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Постройте арену культа ведьм"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Здесь можно производить кхимер и гравициклы разбойников"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Постройте мастерскую скиммеров"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Постройте камеру рабов"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Доступно исследование: Зал крови"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Доступно исследование: Арена культа ведьм"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Доступно исследование: Мастерская скиммеров"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Доступно исследование: Камера рабов"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Увеличивает бронебойность боевых единиц:\n• <indent=3%>Стая кхимер</indent>\n• <indent=3%>Гравициклы разбойников</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Увеличивает броню всей пехоты темных эльдаров.\n\nНе распространяется на:\n• <indent=3%>Гравициклы разбойников</indent>\n• <indent=3%>Инкубы</indent>\n• <indent=3%>Геллионы</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Увеличивает объем получаемой эссенции душ за нанесение урона врагам."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Больше эссенции душ"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Ведьмы</indent>\n• <indent=3%>Бичеватели</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Снижает стоимость строительства всех строений.\n\nНе распространяется на:\n• <indent=3%>Помост разрушения</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Сокращает время производства боевых единиц:\n• <indent=3%>Ведьмы</indent>\n• <indent=3%>Воины-кабалиты</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Увеличивает скорость ремонта, проводимого боевыми единицами:\n• <indent=3%>Измученные рабы</indent>\n• <indent=3%>Изломанные</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Увеличивает максимальное здоровье «Рейдеров»."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Геллионы</indent>\n• <indent=3%>Талос</indent>\n• <indent=3%>«Рейдер»</indent>\n• <indent=3%>Помост разрушения</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Сокращает время производства боевых единиц из залов крови."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Увеличивает весь урон, наносимый боевыми единицами:\n• <indent=3%>Воины-кабалиты</indent>\n• <indent=3%>Истиннорожденные кабалиты</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Увеличивает скорость захвата гравициклов разбойников."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Снижает стоимость производства боевых единиц:\n• <indent=3%>Истиннорожденные кабалиты</indent>\n• <indent=3%>Инкубы</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Снижает стоимость производства боевых единиц из арен культа ведьм."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Эти боевые единицы производятся с 1 уровнем ветеранства:\n• <indent=3%>Ведьмы</indent>\n• <indent=3%>Воины-кабалиты</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Снижает урон от техники, получаемый боевыми единицами:\n• <indent=3%>Стая кхимер</indent>\n• <indent=3%>Гравициклы разбойников</indent>\n• <indent=3%>Дроны-измельчители</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>На время снижает весь урон, наносимый врагами.</indent>\n• <indent=3%>Действует на врагов в области действия.</indent>\n• <indent=3%>Убийство врагов в области действия ускоряет перезарядку этой способности.</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Разворачивает 2 дронов-измельчителей рядом с командиром."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "Стая повелителя зверей терзает указанную боевую единицу, нанося урон и восстанавливая здоровье, если цель биологическая."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Разворачивает дронов-измельчителей рядом с командиром."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Снижает урон от техники, получаемый боевыми единицами:\n• <indent=3%>Стая кхимер</indent>\n• <indent=3%>Гравициклы разбойников</indent>\n• <indent=3%>Дроны-измельчители</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Вихрь клинков"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Плазменные гранаты"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Увеличивает максимальное здоровье, получаемый опыт и урон, наносимый прикрепленной боевой единицей."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Увеличивает максимальное здоровье, получаемый опыт и урон, наносимый прикрепленной боевой единицей."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Осыпает указанное место градом осколков, нанося урон по области."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Осыпает указанное место градом осколков, нанося урон по области."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Осколочная буря"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Осколочная буря"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Обрушивает на указанное место огонь темных копий, нанося урон по области.</indent>\n• <indent=3%>С некоторой вероятностью разворачивает случайные боевые единицы темных эльдаров.</indent>\n• <indent=3%>Развернутые таким образом боевые единицы не восстанавливаются после гибели.</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Недостаточно эссенции душ"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Стратагемы темных эльдаров"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Разворачивает в указанном месте множество неуправляемых дронов-измельчителей."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Лавина дронов-измельчителей"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Обрушивает на указанное место огонь темных копий, нанося урон по области и разворачивая случайные боевые единицы темных эльдаров."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>На время увеличивает скорость атаки и урон, наносимый всеми боевыми единицами и строениями.</indent>\n• <indent=3%>Эффект усиливается около клеток душ.</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Высвободить эссенцию душ"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Разворачивает в указанном месте стаю кхимер."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Разворачивает в указанном месте гравициклы разбойников."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Кхимера-вожак"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Повелитель зверей"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Повелитель зверей"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Повелитель зверей"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Повелитель зверей"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Повелитель зверей"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Суккуб"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Стая кхимер"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Дроны-измельчители"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальном запасе эссенции душ.</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Ведьмы"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Талос"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Талос"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Талос"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Талос"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Талос"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Геллионы"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Истиннорожденные кабалиты"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Помост разрушения"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Измученные рабы"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Измученные рабы"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "«Рейдер»"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "«Рейдер»"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "«Рейдер»"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Инкубы"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Изломанный"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Бесплатны при максимальном запасе эссенции душ.</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Воины-кабалиты"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Гравициклы разбойников"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Бичеватели"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Труп темного эльдара"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Архонт"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Архонт"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Архонт"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Архонт"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Мандрагор"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Гемункул"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Разворачивает 2 дронов-измельчителей рядом с командиром."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Снижает урон от техники, получаемый боевыми единицами:\n• <indent=3%>Стая кхимер</indent>\n• <indent=3%>Гравициклы разбойников</indent>\n• <indent=3%>Дроны-измельчители</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>На время снижает весь урон, наносимый врагами.</indent>\n• <indent=3%>Действует на врагов в области действия.</indent>\n• <indent=3%>Убийство врагов в области действия ускоряет перезарядку этой способности.</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Разворачивает 2 дронов-измельчителей рядом с командиром."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "Стая повелителя зверей терзает указанную боевую единицу, нанося урон и восстанавливая здоровье, если цель биологическая."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Разворачивает дронов-измельчителей рядом с командиром."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Снижает урон от техники, получаемый боевыми единицами:\n• <indent=3%>Стая кхимер</indent>\n• <indent=3%>Гравициклы разбойников</indent>\n• <indent=3%>Дроны-измельчители</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "На время увеличивает урон, наносимый боевыми единицами в области действия."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Улучшает стандартное оружие.</indent>\n• <indent=3%>Эффективны против большинства целей.</indent>\n\nДает способность:\n• <indent=3%><b>Вихрь клинков</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Добавляет бойца в боевую единицу.</indent>\n• <indent=3%>Увеличивает весь наносимый урон.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменные гранаты</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Электромагнитные бластеры"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Тепловые копья"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Темная башня I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Темная башня II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Темная башня III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Тепловое комбикопье"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Осколочная пушка"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Увеличивает максимальное здоровье, получаемый опыт и наносимый урон прикрепленной боевой единицы."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Осколочная пушка"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Электромагнитный бластер"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Улучшает стандартное оружие.</indent>\n• <indent=3%>Очень эффективен против пехоты.</indent>\n\nДает способность:\n• <indent=3%><b>Осколочная буря</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Спаренная осколочная пушка"
+  ]
+ }
+}

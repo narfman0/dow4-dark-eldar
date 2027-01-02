@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Eldar Oscuri",
+  "Archon": "Arconte",
+  "Kabal lord leading the raid.": "Signore della Kabala alla guida dell'incursione.",
+  "Succubus": "Succube",
+  "Arena champion of a Wych Cult.": "Campionessa dell'arena di un Culto delle Streghe.",
+  "Haemonculus": "Haemonculus",
+  "Flesh-sculptor of the covens.": "Scultore di carne delle congreghe.",
+  "Beastmaster": "Signore delle Bestie",
+  "Drives the beast packs on foot.": "Guida a piedi i branchi di bestie.",
+  "Soul Essence": "Essenza delle Anime",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Strappata ai morenti: la alimenta ogni nemico ucciso dai tuoi predoni.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Essenza al massimo</indent>",
+  "Increases repair speed for Tormented Slaves.": "Aumenta la velocità di riparazione degli Schiavi Tormentati.",
+  "Combat Drugs": "Droghe da combattimento",
+  "Moves and attacks faster for a duration.": "Si muove e attacca più velocemente per breve tempo.",
+  "Hekatrix": "Hekatrix",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Aggiunge un membro a questa unità</indent>\n• <indent=3%>Aumenta tutti i danni inflitti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Droghe da combattimento</b></indent>",
+  "Perfect Stroke": "Colpo perfetto",
+  "Deals more damage and cuts deeper into armour for a duration.": "Infligge più danni e penetra più a fondo nelle armature per breve tempo.",
+  "Lance Volley": "Raffica di lance",
+  "Increases attack speed for a duration.": "Aumenta la velocità d'attacco per breve tempo.",
+  "Pounce": "Balzo predatorio",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Balza sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'atterraggio.",
+  "Razor Pass": "Passaggio tagliente",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Carica verso la posizione bersaglio, infliggendo danni ai nemici colpiti e atterrandoli.",
+  "Paralysing Vapours": "Vapori paralizzanti",
+  "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
+  "Shadow Step": "Passo d'ombra",
+  "Vanish and appear at target location in range.": "Svanisci e riappari nella posizione bersaglio nel raggio d'azione.",
+  "Reap": "Mietitura",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Dilania il nemico bersaglio, uccidendo un membro e ripristinando PS se era vivo. Alle macchine infligge invece danni.",
+  "Hit and Run": "Mordi e fuggi",
+  "Moves faster and takes less damage for a duration.": "Si muove più velocemente e subisce meno danni per breve tempo.",
+  "Night Veil": "Velo notturno",
+  "Takes less damage for a duration.": "Subisce meno danni per breve tempo.",
+  "Splinter Racks": "Rastrelliere di schegge",
+  "Soul Trap": "Trappola d'anime",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Togli la vita a un membro del nemico bersaglio e ripristina PS. I Comandanti e le macchine subiscono invece danni.",
+  "Arena Leap": "Balzo dell'arena",
+  "Crucible of Malediction": "Crogiolo della maledizione",
+  "Release tormented souls at target location, dealing area damage.": "Libera anime tormentate sulla posizione bersaglio, infliggendo danni ad area.",
+  "Dulled Nerves": "Nervi insensibili",
+  "Dark Eldar nearby take less damage.": "Gli Eldar Oscuri vicini subiscono meno danni.",
+  "Loose the Pack": "Sguinzaglia il branco",
+  "Call a Khymerae Pack to the Commander's side.": "Chiama un Branco di Khymerae al fianco del Comandante.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Carica attraverso i nemici</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Indebolisce i nemici vicini</indent>\n• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Durevolezza media</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Può svanire e riapparire</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Attenua il dolore degli alleati</indent>",
+  "Shadow Infantry": "Fanteria d'ombra",
+  "Flesh-Sculptor": "Scultore di carne",
+  "Explosive Drones": "Droni esplosivi",
+  "All-Purpose Pain Engine": "Macchina del dolore multiuso",
+  "Melee Pain Engine": "Macchina del dolore da mischia",
+  "Anti-Armour Pain Engine": "Macchina del dolore anti-armature",
+  "Anti-Infantry Pain Engine": "Macchina del dolore anti-fanteria",
+  "Super-Heavy Skimmer": "Skimmer super pesante",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Gli stratagemmi degli Eldar Oscuri si sbloccano con l'aumentare dell'Essenza delle Anime. La alimentano ogni nemico ucciso dai tuoi predoni e la costruzione di Gabbie di anime.",
+  "Build Soul Cages or kill enemies": "Costruisci Gabbie di anime o uccidi nemici",
+  "Objective Available": "Obiettivo disponibile",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Nessun effetto per gli Eldar Oscuri: L'Essenza delle Anime deriva dalle uccisioni, non dai danni inflitti.",
+  "Blood Frenzy": "Frenesia di sangue",
+  "Arena Beasts": "Bestie dell'arena",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$Le loro anime iniziano a fluire!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$La nostra essenza cresce!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Siamo sazi di anime!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Fateli urlare!",
+  "Utility Infantry": "Fanteria semplice",
+  "Splinter Pods": "Capsule a schegge",
+  "Pack Leader": "Capobranco",
+  "Trueborn Levy": "Leva dei Purosangue",
+  "Stolen Vitality": "Vitalità rubata",
+  "Parting Cruelty": "Crudeltà d'addio",
+  "Splinter Storm": "Tempesta di schegge",
+  "Toughened Hide": "Pelle indurita",
+  "Hellglaive": "Falcione infernale",
+  "Agoniser": "Agonizzatore",
+  "Expendable Retinue": "Seguito sacrificabile",
+  "Howl of the Pack": "Ululato del branco",
+  "Beastmaster's Whip": "Frusta del Signore delle Bestie",
+  "Webway Strike": "Attacco dalla Ragnatela",
+  "Great Kabal Levy": "Grande leva della Kabala",
+  "Shardnet": "Rete di frammenti",
+  "Huskblade Sweep": "Spazzata della lama essiccante",
+  "Grenade Stockpile": "Scorta di granate",
+  "Slave Labour": "Manodopera schiava",
+  "Kabal Overlord": "Sovrano della Kabala",
+  "Blade Dancer": "Danzatrice di lame",
+  "Power from Pain": "Potere dal dolore",
+  "Razorflails": "Flagelli affilati",
+  "Kabal Muster": "Adunata della Kabala",
+  "Shadow Field": "Campo d'ombra",
+  "Beast Charge": "Carica delle bestie",
+  "Impaler": "Impalatore",
+  "Splinter Pistol": "Pistola a schegge",
+  "Fortified Posts": "Posti fortificati",
+  "Whirling Blades": "Lame vorticanti",
+  "Plasma Grenades": "Granate al plasma",
+  "Arena Champion": "Campionessa dell'arena",
+  "Blast Pistol": "Pistola blaster",
+  "Webway Muster": "Adunata dalla Ragnatela",
+  "Reaver Outriders": "Staffette Reaver",
+  "Kabal Levy": "Leva della Kabala",
+  "Wych Cult Levy": "Leva del Culto delle Streghe",
+  "Release Drones": "Libera i droni",
+  "Master Marksman": "Maestro tiratore",
+  "Savage Bite": "Morso selvaggio",
+  "Blaster": "Blaster",
+  "Dais of Destruction": "Palco della distruzione",
+  "Shared Cruelty": "Crudeltà condivisa",
+  "Soul Harvest": "Mietitura di anime",
+  "Webway Link": "Collegamento alla Ragnatela",
+  "More Reavers": "Altri Reaver",
+  "Twin Splinter Rifle": "Doppio fucile a schegge",
+  "Post Armaments": "Armamenti dei Posti",
+  "Reaver Raid": "Incursione dei Reaver",
+  "Armed Tower": "Torre armata",
+  "Great Tower": "Gran torre",
+  "Hardened Drones": "Droni temprati",
+  "Kabalite Armour": "Armatura Kabalita",
+  "Detonate": "Detonazione",
+  "Ghostplate Armour I": "Armatura spettrale I",
+  "Ghostplate Armour II": "Armatura spettrale II",
+  "Reinforced Spires": "Guglie rinforzate",
+  "Reinforced Hulls I": "Scafi rinforzati I",
+  "Reinforced Hulls II": "Scafi rinforzati II",
+  "Veteran Raiders": "Predoni veterani",
+  "Khymerae Hunt": "Caccia delle Khymerae",
+  "More Wyches": "Altre Streghe",
+  "Haywire Blaster": "Blaster elettromagnetico",
+  "More Hellions": "Altri Hellion",
+  "More Trueborn": "Altri Purosangue",
+  "Shredders": "Laceratori",
+  "More Warriors": "Altri Guerrieri",
+  "Cult Fury": "Furia del Culto",
+  "Skyleap": "Balzo celeste",
+  "Larger Pack": "Branco più grande",
+  "Disintegrator Cannon": "Cannone disintegratore",
+  "Blasters": "Blaster",
+  "Splinter Cannon": "Cannone a schegge",
+  "More Scourges": "Altri Flagelli",
+  "Dark Lance Barrage": "Sbarramento di lance oscure",
+  "Honed Blades": "Lame affilate",
+  "Night Shields I": "Scudi notturni I",
+  "Night Shields II": "Scudi notturni II",
+  "Slave Tithe I": "Tributo di schiavi I",
+  "Slave Tithe II": "Tributo di schiavi II",
+  "Slave Tithe III": "Tributo di schiavi III",
+  "Drone Swarm": "Sciame di droni",
+  "More Incubi": "Altri Incubi",
+  "Poisoned Blades I": "Lame avvelenate I",
+  "Poisoned Blades II": "Lame avvelenate II",
+  "Spire Armaments I": "Armamenti delle guglie I",
+  "Spire Armaments II": "Armamenti delle guglie II",
+  "Wychsuits": "Tute delle Streghe",
+  "Self-Mending Hulls": "Scafi autoriparanti",
+  "Torment": "Tormento",
+  "Razorwing Flock": "Stormo di Alirasoio",
+  "Liquifier Guns": "Fucili liquefattori",
+  "Dark Lance Battery": "Batteria di lance oscure",
+  "Baleblast": "Scarica funesta",
+  "Sharpened Talons": "Artigli affilati",
+  "Slave Artisans": "Artigiani schiavi",
+  "Raider Plating": "Corazzatura dei Raider",
+  "Splinter Potency": "Potenza delle schegge",
+  "Eager Raiders": "Predoni impazienti",
+  "Envenomed Volley": "Raffica avvelenata",
+  "Heat Lance": "Lancia termica",
+  "Shock Prow": "Prua d'urto",
+  "Dark Lance": "Lancia oscura",
+  "Disintegrator Battery": "Batteria di disintegratori",
+  "Elite Conditioning I": "Condizionamento d'élite I",
+  "Elite Conditioning II": "Condizionamento d'élite II",
+  "Emplacement Armaments I": "Armamenti delle postazioni I",
+  "Emplacement Armaments II": "Armamenti delle postazioni II",
+  "Alpha Khymera": "Khymera Alfa",
+  "Shredder": "Laceratore",
+  "Macro-Scalpels": "Macrobisturi",
+  "Plasma Output I": "Produzione di plasma I",
+  "Plasma Output II": "Produzione di plasma II",
+  "Plasma Output III": "Produzione di plasma III",
+  "Dark Schemes": "Trame oscure",
+  "Forced Labour": "Lavori forzati",
+  "Plasma Generator": "Generatore al plasma",
+  "Larger Squad": "Squadra più grande",
+  "Toxin Refinement I": "Raffinazione delle tossine I",
+  "Toxin Refinement II": "Raffinazione delle tossine II",
+  "Soul Thirst": "Sete d'anime",
+  "Plasma Siphons I": "Sifoni al plasma I",
+  "Plasma Siphons II": "Sifoni al plasma II",
+  "Plasma Siphons III": "Sifoni al plasma III",
+  "Dark Tower": "Torre oscura",
+  "Reaver Jetbikes": "Motojet Reaver",
+  "Hall of Blood": "Sala del sangue",
+  "Wych Cult Arena": "Arena del Culto delle Streghe",
+  "Skimmer Shop": "Officina degli skimmer",
+  "Haemonculus Laboratory": "Laboratorio dell'Haemonculus",
+  "Devouring Shadow": "Ombra Divoratrice",
+  "Kabalite Warriors": "Guerrieri Kabaliti",
+  "Wyches": "Streghe",
+  "Kabalite Trueborn": "Purosangue Kabaliti",
+  "Shredder Drones": "Droni Laceratori",
+  "Talos": "Talos",
+  "Hellions": "Hellion",
+  "Arena Training": "Addestramento nell'arena",
+  "Tormented Slaves": "Schiavi Tormentati",
+  "Scourges": "Flagelli",
+  "Khymerae Pack": "Branco di Khymerae",
+  "Raider": "Raider",
+  "Power Node": "Nodo energetico",
+  "Incubi": "Incubi",
+  "Mandrake": "Mandragora",
+  "Beast Pens": "Recinti delle bestie",
+  "Slave Chamber": "Camera degli schiavi",
+  "Wrack": "Straziato",
+  "Sybarite": "Sibarita",
+  "Soul Cage": "Gabbia di anime",
+  "Dark Lance Emplacement": "Postazione con lancia oscura",
+  "Blade Barricade": "Barricata di lame",
+  "Kabal Gate": "Cancello della Kabala",
+  "Kabal Fortress": "Fortezza della Kabala",
+  "Black Heart": "Cuore Nero",
+  "All-Seeing Eye": "Occhio Onniveggente",
+  "Bloodied Claw": "Artiglio Insanguinato",
+  "Emasculators": "Eviratori",
+  "Grief": "Afflizione",
+  "Murder": "Assassinio",
+  "Strife": "Discordia",
+  "Violation": "Violazione",
+  "Slave": "Schiavo",
+  "Warrior": "Guerriero",
+  "Warrior Cannon": "Guerriero con cannone",
+  "Wych": "Strega",
+  "Scourge": "Flagello",
+  "Incubus": "Incubo",
+  "Trueborn": "Purosangue",
+  "Warp Beast": "Bestia del Warp",
+  "Reaver": "Reaver",
+  "Drone": "Drone",
+  "Hellion": "Hellion",
+  "Dais": "Palco",
+  "Great Beast": "Grande bestia",
+  "Headquarters": "Quartier generale",
+  "Hall Of Blood": "Sala del sangue",
+  "Arena": "Arena",
+  "Foundry": "Fonderia",
+  "Laboratory": "Laboratorio",
+  "Generator": "Generatore",
+  "Node": "Nodo",
+  "Listening Post": "Posto d'ascolto",
+  "Listening Post 2": "Posto d'ascolto 2",
+  "Listening Post 3": "Posto d'ascolto 3",
+  "Cover": "Riparo",
+  "Gate": "Cancello"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>Aumenta l'Essenza delle Anime quando viene costruita</indent>\n• <indent=3%>Possiede un cannone a schegge</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Gabbia di anime"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Barricata di lame"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Palco della distruzione"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Fortezza della Kabala"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un cannone a schegge</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Torre oscura I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede una lancia termica</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Torre oscura II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede una lancia oscura</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Torre oscura III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Postazione con lancia oscura"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Produce fanteria</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede un cannone a schegge</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Sala del sangue"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Produce Khymerae e Motojet Reaver</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede un cannone a schegge</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Arena del Culto delle Streghe"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Produce veicoli</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede cannoni a schegge</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Officina degli skimmer"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Schiera Droni Laceratori</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Tempo di ricarica lungo</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Recinti delle bestie"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Possiede cannoni a schegge</indent>\n• <indent=3%>Possiede un blaster elettromagnetico</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Camera degli schiavi"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Ottenimento Essenza delle Anime"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Essenza delle Anime ottenuta"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Ottenimento Essenza delle Anime"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Essenza delle Anime insufficiente"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Costruisci altre Sale del sangue per produrre unità in parallelo"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Produci Khymerae più velocemente"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Costruisci altre Arene del Culto delle Streghe per produrre unità in parallelo"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Costruisci una Sala del sangue"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Costruisci un'Arena del Culto delle Streghe"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Costruisci per produrre Khymerae e Motojet Reaver"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Costruisci un'Officina degli skimmer"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Costruisci una Camera degli schiavi"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Ricerca disponibile: Sala del sangue"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Ricerca disponibile: Arena del Culto delle Streghe"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Ricerca disponibile: Officina degli skimmer"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Ricerca disponibile: Camera degli schiavi"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Aumenta la Penetrazione armatura di queste unità:\n• <indent=3%>Branco di Khymerae</indent>\n• <indent=3%>Motojet Reaver</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Aumenta l'armatura per tutta la fanteria degli Eldar Oscuri.\n\nNon si applica a:\n• <indent=3%>Motojet Reaver</indent>\n• <indent=3%>Incubi</indent>\n• <indent=3%>Hellion</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Aumenta l'ottenimento di Essenza delle Anime quando si infliggono danni ai nemici."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Essenza delle Anime superiore"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Streghe</indent>\n• <indent=3%>Flagelli</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Riduce i costi di produzione per tutte le strutture.\n\nNon si applica a:\n• <indent=3%>Palco della distruzione</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Riduce il tempo di produzione di queste unità:\n• <indent=3%>Streghe</indent>\n• <indent=3%>Guerrieri Kabaliti</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Aumenta la velocità di riparazione di queste unità:\n• <indent=3%>Schiavi Tormentati</indent>\n• <indent=3%>Straziati</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Aumenta i PS massimi dei Raider."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Hellion</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Raider</indent>\n• <indent=3%>Palco della distruzione</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Riduce il tempo di produzione delle unità delle Sale del sangue."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Aumenta tutti i danni inflitti dalle seguenti unità:\n• <indent=3%>Guerrieri Kabaliti</indent>\n• <indent=3%>Purosangue Kabaliti</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Aumenta la velocità di cattura delle Motojet Reaver."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Riduce i costi di produzione di queste unità:\n• <indent=3%>Purosangue Kabaliti</indent>\n• <indent=3%>Incubi</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Riduce i costi di produzione delle unità delle Arene del Culto delle Streghe."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Queste unità vengono prodotte con livello di maestria 1:\n• <indent=3%>Streghe</indent>\n• <indent=3%>Guerrieri Kabaliti</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Branco di Khymerae</indent>\n• <indent=3%>Motojet Reaver</indent>\n• <indent=3%>Droni Laceratori</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Riduce per breve tempo tutti i danni inflitti dai nemici</indent>\n• <indent=3%>Ha effetto sui nemici nel raggio d'azione</indent>\n• <indent=3%>Uccidere nemici nel raggio d'azione riduce il tempo di ricarica di questa abilità</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Schiera 2 unità di Droni Laceratori vicino al Comandante."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "Il branco del Signore delle Bestie sbrana l'unità bersaglio, infliggendo danni e ripristinando PS se il bersaglio era biologico."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Schiera un'unità di Droni Laceratori vicino al Comandante."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Branco di Khymerae</indent>\n• <indent=3%>Motojet Reaver</indent>\n• <indent=3%>Droni Laceratori</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Lame vorticanti"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Granate al plasma"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Spara una grandinata di schegge sulla posizione bersaglio, infliggendo danni ad area."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Spara una grandinata di schegge sulla posizione bersaglio, infliggendo danni ad area."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Tempesta di schegge"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Tempesta di schegge"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Richiama uno sbarramento di lance oscure sulla posizione bersaglio, infliggendo danni ad area</indent>\n• <indent=3%>Ha una probabilità di schierare unità casuali di Eldar Oscuri</indent>\n• <indent=3%>Le unità schierate in questo modo non vengono ripristinate se uccise</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Non abbastanza Essenza delle Anime"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Stratagemmi degli Eldar Oscuri"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Schiera numerosi Droni Laceratori incontrollabili nella posizione bersaglio."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Carica di Droni Laceratori"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Richiama uno sbarramento di lance oscure sulla posizione bersaglio, infliggendo danni ad area e schierando unità casuali di Eldar Oscuri."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Aumenta per breve tempo la velocità d'attacco e i danni inflitti da tutte le unità e strutture</indent>\n• <indent=3%>Effetto aumentato in prossimità di Gabbie di anime</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Scatena l'Essenza delle Anime"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Schiera un Branco di Khymerae nella posizione bersaglio."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Schiera un'unità di Motojet Reaver nella posizione bersaglio."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Khymera Alfa"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Signore delle Bestie"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Signore delle Bestie"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Signore delle Bestie"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Signore delle Bestie"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Signore delle Bestie"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Succube"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Branco di Khymerae"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Droni Laceratori"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Essenza delle Anime al massimo</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Streghe"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Hellion"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Purosangue Kabaliti"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Palco della distruzione"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Schiavi Tormentati"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Schiavi Tormentati"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Raider"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "Incubi"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Straziato"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Gratis con Essenza delle Anime al massimo</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Guerrieri Kabaliti"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Motojet Reaver"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Flagelli"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Cadavere di Eldar Oscuro"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Arconte"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandragora"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Haemonculus"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Schiera 2 unità di Droni Laceratori vicino al Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Branco di Khymerae</indent>\n• <indent=3%>Motojet Reaver</indent>\n• <indent=3%>Droni Laceratori</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Riduce per breve tempo tutti i danni inflitti dai nemici</indent>\n• <indent=3%>Ha effetto sui nemici nel raggio d'azione</indent>\n• <indent=3%>Uccidere nemici nel raggio d'azione riduce il tempo di ricarica di questa abilità</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Schiera 2 unità di Droni Laceratori vicino al Comandante."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "Il branco del Signore delle Bestie sbrana l'unità bersaglio, infliggendo danni e ripristinando PS se il bersaglio era biologico."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Schiera un'unità di Droni Laceratori vicino al Comandante."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Riduce i danni inflitti dai veicoli a queste unità:\n• <indent=3%>Branco di Khymerae</indent>\n• <indent=3%>Motojet Reaver</indent>\n• <indent=3%>Droni Laceratori</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Potenzia l'armamento predefinito</indent>\n• <indent=3%>Efficace contro la maggior parte dei bersagli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lame vorticanti</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Aggiunge un membro a questa unità</indent>\n• <indent=3%>Aumenta tutti i danni inflitti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Granate al plasma</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Blaster elettromagnetici"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Lance termiche"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Torre oscura I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Torre oscura II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Torre oscura III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Combi-lancia termica"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Cannone a schegge"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Aumenta PS massimi, ottenimento di ESP e danni inflitti dell'unità assegnata."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Cannone a schegge"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Blaster elettromagnetico"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Potenzia l'armamento predefinito</indent>\n• <indent=3%>Eccellente contro la fanteria</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Tempesta di schegge</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "Doppio cannone a schegge"
+  ]
+ }
+}

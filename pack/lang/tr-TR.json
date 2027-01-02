@@ -1,0 +1,849 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Dark Eldar": "Kara Eldarlar",
+  "Archon": "Arkon",
+  "Kabal lord leading the raid.": "Baskını yöneten Kabal lordu.",
+  "Succubus": "Sukkubus",
+  "Arena champion of a Wych Cult.": "Bir Cadı Tarikatının arena şampiyonu.",
+  "Haemonculus": "Hemonkulus",
+  "Flesh-sculptor of the covens.": "Meclislerin et heykeltıraşı.",
+  "Beastmaster": "Canavar Terbiyecisi",
+  "Drives the beast packs on foot.": "Canavar sürülerini yaya olarak güder.",
+  "Soul Essence": "Ruh Özü",
+  "Torn from the dying: every enemy your raiders kill feeds it.": "Ölenlerden koparılır: Akıncılarının öldürdüğü her düşman onu besler.",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Low durability</indent>\n• <indent=3%>Free at full Essence</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü doluyken bedelsizdir</indent>",
+  "Increases repair speed for Tormented Slaves.": "Azap Çeken Kölelerin onarım hızını artırır.",
+  "Combat Drugs": "Savaş İlaçları",
+  "Moves and attacks faster for a duration.": "Bir süreliğine daha hızlı hareket eder ve saldırır.",
+  "Hekatrix": "Hekatriks",
+  "• <indent=3%>Adds a member to this unit</indent>\n• <indent=3%>Increases all damage dealt</indent>\n\nGrants ability:\n• <indent=3%><b>Combat Drugs</b></indent>": "• <indent=3%>Bu birime bir üye ekler</indent>\n• <indent=3%>Verilen hasarı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Savaş İlaçları</b></indent>",
+  "Perfect Stroke": "Kusursuz Vuruş",
+  "Deals more damage and cuts deeper into armour for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha derin keser.",
+  "Lance Volley": "Mızrak Salvosu",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Pounce": "Atılış",
+  "Leap to target location, ignoring obstacles and dealing damage on landing.": "Hedef konuma sıçrar, engelleri görmezden gelir ve indiğinde hasar verir.",
+  "Razor Pass": "Jilet Geçişi",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Paralysing Vapours": "Felç Eden Buharlar",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Shadow Step": "Gölge Adımı",
+  "Vanish and appear at target location in range.": "Gözden kaybolur ve menzildeki hedef konumda belirir.",
+  "Reap": "Biç",
+  "Tear into target enemy, killing a member and restoring HP if it was alive. Deals damage to machines instead.": "Hedef düşmanı paralar, bir üyesini öldürür ve hedef canlıysa can yeniler. Makinelere ise hasar verir.",
+  "Hit and Run": "Vur Kaç",
+  "Moves faster and takes less damage for a duration.": "Bir süreliğine daha hızlı hareket eder ve daha az hasar alır.",
+  "Night Veil": "Gece Peçesi",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Splinter Racks": "Kıymık Rafları",
+  "Soul Trap": "Ruh Kapanı",
+  "Take the life of a member of target enemy and restore HP. Commanders and machines take damage instead.": "Hedef düşmanın bir üyesinin canını alır ve can yeniler. Komutanlar ve makineler ise hasar alır.",
+  "Arena Leap": "Arena Sıçrayışı",
+  "Crucible of Malediction": "Lanet Potası",
+  "Release tormented souls at target location, dealing area damage.": "Hedef konuma azap çeken ruhlar salıverir ve alan hasarı verir.",
+  "Dulled Nerves": "Körelmiş Sinirler",
+  "Dark Eldar nearby take less damage.": "Yakındaki Kara Eldarlar daha az hasar alır.",
+  "Loose the Pack": "Sürüyü Sal",
+  "Call a Khymerae Pack to the Commander's side.": "Komutan'ın yanına bir Khymera Sürüsü çağırır.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Charges through enemies</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Düşmanların arasından hücum eder</indent>",
+  "• <indent=3%>Weakens nearby enemies</indent>\n• <indent=3%>Effective at short range</indent>\n• <indent=3%>Moderate durability</indent>": "• <indent=3%>Yakındaki düşmanları zayıflatır</indent>\n• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Orta seviye dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Can vanish and reappear</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Gözden kaybolup yeniden belirebilir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Dulls the pain of allies</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Müttefiklerin acısını dindirir</indent>",
+  "Shadow Infantry": "Gölge Piyadesi",
+  "Flesh-Sculptor": "Et Heykeltıraşı",
+  "Explosive Drones": "Patlayan Dronlar",
+  "All-Purpose Pain Engine": "Çok Amaçlı Acı Makinesi",
+  "Melee Pain Engine": "Yakın Dövüş Acı Makinesi",
+  "Anti-Armour Pain Engine": "Anti Zırh Acı Makinesi",
+  "Anti-Infantry Pain Engine": "Anti Piyade Acı Makinesi",
+  "Super-Heavy Skimmer": "Süper Ağır Süzülücü",
+  "Dark Eldar Stratagems unlock as Soul Essence grows. Every enemy your raiders kill feeds it, and so does building Soul Cages.": "Kara Eldar Savaş Hileleri, Ruh Özü arttıkça açılır. Akıncılarının öldürdüğü her düşman ve inşa edilen her Ruh Kafesi onu besler.",
+  "Build Soul Cages or kill enemies": "Ruh Kafesleri inşa et veya düşman öldür",
+  "Objective Available": "Hedef Mevcut",
+  "No effect for Dark Eldar: Soul Essence comes from kills, not from damage dealt.": "Kara Eldarlar için etkisizdir: Ruh Özü, verilen hasardan değil öldürülen düşmanlardan gelir.",
+  "Blood Frenzy": "Kan Çılgınlığı",
+  "Arena Beasts": "Arena Canavarları",
+  "$speaker_ork_battlevoice$Their souls begin to flow!": "$speaker_ork_battlevoice$Ruhları akmaya başladı!",
+  "$speaker_ork_battlevoice$Our essence grows!": "$speaker_ork_battlevoice$Ruh Özümüz artıyor!",
+  "$speaker_ork_battlevoice$We are glutted with souls!": "$speaker_ork_battlevoice$Ruhlara doyduk!",
+  "$speaker_beastboss$Let them scream!": "$speaker_beastboss$Bırakın çığlık atsınlar!",
+  "Utility Infantry": "Hizmet Piyadesi",
+  "Splinter Pods": "Kıymık Kapsülleri",
+  "Pack Leader": "Sürü Lideri",
+  "Trueborn Levy": "Asildoğan Devşirmesi",
+  "Stolen Vitality": "Çalınmış Dirim",
+  "Parting Cruelty": "Veda Zulmü",
+  "Splinter Storm": "Kıymık Fırtınası",
+  "Toughened Hide": "Sertleşmiş Deri",
+  "Hellglaive": "Cehennem Kargısı",
+  "Agoniser": "Istırap Veren",
+  "Expendable Retinue": "Harcanabilir Maiyet",
+  "Howl of the Pack": "Sürünün Uluması",
+  "Beastmaster's Whip": "Canavar Terbiyecisinin Kırbacı",
+  "Webway Strike": "Ağyolu Saldırısı",
+  "Great Kabal Levy": "Büyük Kabal Devşirmesi",
+  "Shardnet": "Kırık Cam Ağı",
+  "Huskblade Sweep": "Kurutan Kılıç Savuruşu",
+  "Grenade Stockpile": "El Bombası Stoku",
+  "Slave Labour": "Köle Emeği",
+  "Kabal Overlord": "Kabal Derebeyi",
+  "Blade Dancer": "Kılıç Dansçısı",
+  "Power from Pain": "Acıdan Gelen Güç",
+  "Razorflails": "Jilet Kırbaçlar",
+  "Kabal Muster": "Kabal İçtiması",
+  "Shadow Field": "Gölge Alanı",
+  "Beast Charge": "Canavar Hücumu",
+  "Impaler": "Kazığa Geçiren",
+  "Splinter Pistol": "Kıymık Tabancası",
+  "Fortified Posts": "Tahkim Edilmiş Karakollar",
+  "Whirling Blades": "Dönen Bıçaklar",
+  "Plasma Grenades": "Plazma El Bombaları",
+  "Arena Champion": "Arena Şampiyonu",
+  "Blast Pistol": "Patlar Tabanca",
+  "Webway Muster": "Ağyolu İçtiması",
+  "Reaver Outriders": "Talancı Akıncıları",
+  "Kabal Levy": "Kabal Devşirmesi",
+  "Wych Cult Levy": "Cadı Tarikatı Devşirmesi",
+  "Release Drones": "Dronları Salıver",
+  "Master Marksman": "Usta Nişancı",
+  "Savage Bite": "Vahşi Isırık",
+  "Blaster": "Patlar Tüfek",
+  "Dais of Destruction": "Yıkım Kürsüsü",
+  "Shared Cruelty": "Paylaşılan Zulüm",
+  "Soul Harvest": "Ruh Hasadı",
+  "Webway Link": "Ağyolu Bağlantısı",
+  "More Reavers": "Daha Fazla Talancı",
+  "Twin Splinter Rifle": "İkiz Kıymık Tüfeği",
+  "Post Armaments": "Karakol Silahları",
+  "Reaver Raid": "Talancı Baskını",
+  "Armed Tower": "Silahlı Kule",
+  "Great Tower": "Büyük Kule",
+  "Hardened Drones": "Sertleştirilmiş Dronlar",
+  "Kabalite Armour": "Kabal Zırhı",
+  "Detonate": "Patlat",
+  "Ghostplate Armour I": "Hayalet Levha Zırh I",
+  "Ghostplate Armour II": "Hayalet Levha Zırh II",
+  "Reinforced Spires": "Güçlendirilmiş Kuleler",
+  "Reinforced Hulls I": "Güçlendirilmiş Gövdeler I",
+  "Reinforced Hulls II": "Güçlendirilmiş Gövdeler II",
+  "Veteran Raiders": "Kıdemli Akıncılar",
+  "Khymerae Hunt": "Khymera Avı",
+  "More Wyches": "Daha Fazla Cadı",
+  "Haywire Blaster": "Manyetik Patlar Tüfek",
+  "More Hellions": "Daha Fazla Zebani",
+  "More Trueborn": "Daha Fazla Asildoğan",
+  "Shredders": "Doğrayıcılar",
+  "More Warriors": "Daha Fazla Savaşçı",
+  "Cult Fury": "Tarikat Öfkesi",
+  "Skyleap": "Göğe Sıçrayış",
+  "Larger Pack": "Daha Büyük Sürü",
+  "Disintegrator Cannon": "Parçalayıcı Topu",
+  "Blasters": "Patlar Tüfekler",
+  "Splinter Cannon": "Kıymık Topu",
+  "More Scourges": "Daha Fazla Musibet",
+  "Dark Lance Barrage": "Kara Mızrak Yağmuru",
+  "Honed Blades": "Bilenmiş Bıçaklar",
+  "Night Shields I": "Gece Kalkanları I",
+  "Night Shields II": "Gece Kalkanları II",
+  "Slave Tithe I": "Köle Haracı I",
+  "Slave Tithe II": "Köle Haracı II",
+  "Slave Tithe III": "Köle Haracı III",
+  "Drone Swarm": "Dron Sürüsü",
+  "More Incubi": "Daha Fazla İnkubus",
+  "Poisoned Blades I": "Zehirli Bıçaklar I",
+  "Poisoned Blades II": "Zehirli Bıçaklar II",
+  "Spire Armaments I": "Kule Silahları I",
+  "Spire Armaments II": "Kule Silahları II",
+  "Wychsuits": "Cadı Giysileri",
+  "Self-Mending Hulls": "Kendini Onaran Gövdeler",
+  "Torment": "Azap",
+  "Razorwing Flock": "Jiletkanat Sürüsü",
+  "Liquifier Guns": "Sıvılaştırıcı Silahlar",
+  "Dark Lance Battery": "Kara Mızrak Bataryası",
+  "Baleblast": "Uğursuz Patlama",
+  "Sharpened Talons": "Keskinleştirilmiş Pençeler",
+  "Slave Artisans": "Köle Zanaatkârlar",
+  "Raider Plating": "Baskıncı Kaplaması",
+  "Splinter Potency": "Kıymık Etkisi",
+  "Eager Raiders": "Hevesli Akıncılar",
+  "Envenomed Volley": "Zehirli Salvo",
+  "Heat Lance": "Isı Mızrağı",
+  "Shock Prow": "Şok Mahmuzu",
+  "Dark Lance": "Kara Mızrak",
+  "Disintegrator Battery": "Parçalayıcı Bataryası",
+  "Elite Conditioning I": "Seçkin Eğitimi I",
+  "Elite Conditioning II": "Seçkin Eğitimi II",
+  "Emplacement Armaments I": "Mevzi Silahları I",
+  "Emplacement Armaments II": "Mevzi Silahları II",
+  "Alpha Khymera": "Alfa Khymera",
+  "Shredder": "Doğrayıcı",
+  "Macro-Scalpels": "Makro Neşterler",
+  "Plasma Output I": "Plazma Verimi I",
+  "Plasma Output II": "Plazma Verimi II",
+  "Plasma Output III": "Plazma Verimi III",
+  "Dark Schemes": "Karanlık Planlar",
+  "Forced Labour": "Zorla Çalıştırma",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Larger Squad": "Daha Büyük Manga",
+  "Toxin Refinement I": "Toksin Arıtımı I",
+  "Toxin Refinement II": "Toksin Arıtımı II",
+  "Soul Thirst": "Ruh Susuzluğu",
+  "Plasma Siphons I": "Plazma Sifonları I",
+  "Plasma Siphons II": "Plazma Sifonları II",
+  "Plasma Siphons III": "Plazma Sifonları III",
+  "Dark Tower": "Kara Kule",
+  "Reaver Jetbikes": "Talancı Jet Motosikletleri",
+  "Hall of Blood": "Kan Salonu",
+  "Wych Cult Arena": "Cadı Tarikatı Arenası",
+  "Skimmer Shop": "Süzülücü Atölyesi",
+  "Haemonculus Laboratory": "Hemonkulus Laboratuvarı",
+  "Devouring Shadow": "Yutan Gölge",
+  "Kabalite Warriors": "Kabal Savaşçıları",
+  "Wyches": "Cadılar",
+  "Kabalite Trueborn": "Kabal Asildoğanları",
+  "Shredder Drones": "Doğrayıcı Dronlar",
+  "Talos": "Talos",
+  "Hellions": "Zebaniler",
+  "Arena Training": "Arena Eğitimi",
+  "Tormented Slaves": "Azap Çeken Köleler",
+  "Scourges": "Musibetler",
+  "Khymerae Pack": "Khymera Sürüsü",
+  "Raider": "Baskıncı",
+  "Power Node": "Güç Nodu",
+  "Incubi": "İnkubuslar",
+  "Mandrake": "Mandrak",
+  "Beast Pens": "Canavar Ağılları",
+  "Slave Chamber": "Köle Odası",
+  "Wrack": "Virane",
+  "Sybarite": "Sibarit",
+  "Soul Cage": "Ruh Kafesi",
+  "Dark Lance Emplacement": "Kara Mızrak Mevzisi",
+  "Blade Barricade": "Bıçaklı Barikat",
+  "Kabal Gate": "Kabal Geçidi",
+  "Kabal Fortress": "Kabal Kalesi",
+  "Black Heart": "Kara Yürek",
+  "All-Seeing Eye": "Her Şeyi Gören Göz",
+  "Bloodied Claw": "Kanlı Pençe",
+  "Emasculators": "Hadım Edenler",
+  "Grief": "Keder",
+  "Murder": "Cinayet",
+  "Strife": "Nifak",
+  "Violation": "İhlal",
+  "Slave": "Köle",
+  "Warrior": "Savaşçı",
+  "Warrior Cannon": "Kıymık Toplu Savaşçı",
+  "Wych": "Cadı",
+  "Scourge": "Musibet",
+  "Incubus": "İnkubus",
+  "Trueborn": "Asildoğan",
+  "Warp Beast": "Warp Canavarı",
+  "Reaver": "Talancı",
+  "Drone": "Dron",
+  "Hellion": "Zebani",
+  "Dais": "Kürsü",
+  "Great Beast": "Büyük Canavar",
+  "Headquarters": "Karargâh",
+  "Hall Of Blood": "Kan Salonu",
+  "Arena": "Arena",
+  "Foundry": "Dökümhane",
+  "Laboratory": "Laboratuvar",
+  "Generator": "Jeneratör",
+  "Node": "Nod",
+  "Listening Post": "Dinleme Karakolu",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Cover": "Siper",
+  "Gate": "Geçit"
+ },
+ "borrowed": {
+  "bdg_ork_banner_s1_description": [
+   "72677e3e",
+   "• <indent=3%>İnşa edilince Ruh Özünü artırır</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_ork_banner_s1_name": [
+   "52618b0e",
+   "Ruh Kafesi"
+  ],
+  "bdg_ork_cover_s1_name": [
+   "f5746202",
+   "Bıçaklı Barikat"
+  ],
+  "bdg_ork_gorkanaut_s1_name": [
+   "109204b9",
+   "Yıkım Kürsüsü"
+  ],
+  "bdg_ork_hq_s1_name": [
+   "53ca206d",
+   "Kabal Kalesi"
+  ],
+  "bdg_ork_listeningpost_s1_description": [
+   "65b57c90",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s1_name": [
+   "f655b1ea",
+   "Kara Kule I"
+  ],
+  "bdg_ork_listeningpost_s2_description": [
+   "bcdc4cdf",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Isı Mızrağı kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s2_name": [
+   "aa27cbd0",
+   "Kara Kule II"
+  ],
+  "bdg_ork_listeningpost_s3_description": [
+   "f672359f",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Kara Mızrak kullanır</indent>"
+  ],
+  "bdg_ork_listeningpost_s3_name": [
+   "08bd95dd",
+   "Kara Kule III"
+  ],
+  "bdg_ork_mekgun_megakannon_s1_name": [
+   "280f7bef",
+   "Kara Mızrak Mevzisi"
+  ],
+  "bdg_ork_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_ork_production1_s1_description": [
+   "c33fb651",
+   "• <indent=3%>Piyadeleri üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>"
+  ],
+  "bdg_ork_production1_s1_name": [
+   "656d5653",
+   "Kan Salonu"
+  ],
+  "bdg_ork_production2_s1_description": [
+   "83655000",
+   "• <indent=3%>Khymera ve Talancı Jet Motosikletleri üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>"
+  ],
+  "bdg_ork_production2_s1_name": [
+   "b4265787",
+   "Cadı Tarikatı Arenası"
+  ],
+  "bdg_ork_production3_s1_description": [
+   "4d66b79c",
+   "• <indent=3%>Araçları üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>"
+  ],
+  "bdg_ork_production3_s1_name": [
+   "b0d0caa8",
+   "Süzülücü Atölyesi"
+  ],
+  "bdg_ork_squighut_s1_description": [
+   "268afcd8",
+   "• <indent=3%>Doğrayıcı Dronlar konuşlandırır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Uzun dolum süresine sahiptir</indent>"
+  ],
+  "bdg_ork_squighut_s1_name": [
+   "ef801403",
+   "Canavar Ağılları"
+  ],
+  "bdg_ork_workshop_s1_description": [
+   "ec5e8a95",
+   "• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Kıymık Topu kullanır</indent>\n• <indent=3%>Manyetik Patlar Tüfek kullanır</indent>"
+  ],
+  "bdg_ork_workshop_s1_name": [
+   "0a7bee3a",
+   "Köle Odası"
+  ],
+  "context_menu_tooltip_waaagh_generation_multiplier_buff_label": [
+   "2daa313a",
+   "Ruh Özü Kazancı"
+  ],
+  "graph_y_label_income_waaagh": [
+   "a2e2df78",
+   "Ruh Özü Kazanıldı"
+  ],
+  "match_result_graph_tab_waaagh_income": [
+   "2daa313a",
+   "Ruh Özü Kazancı"
+  ],
+  "rec_ork_build_banner": [
+   "8e7340ec",
+   "Ruh Özü Yetersiz"
+  ],
+  "rec_ork_build_more_production1_plain": [
+   "d97d04b0",
+   "Aynı anda daha çok birim üretmek için daha fazla Kan Salonu inşa et"
+  ],
+  "rec_ork_build_more_production2": [
+   "f7c58201",
+   "Khymeraları Daha Hızlı Üret"
+  ],
+  "rec_ork_build_more_production2_plain": [
+   "e57c10db",
+   "Aynı anda daha çok birim üretmek için daha fazla Cadı Tarikatı Arenası inşa et"
+  ],
+  "rec_ork_build_production1": [
+   "92795e28",
+   "Kan Salonu İnşa Et"
+  ],
+  "rec_ork_build_production2": [
+   "9c1acbb7",
+   "Cadı Tarikatı Arenası İnşa Et"
+  ],
+  "rec_ork_build_production2_plain": [
+   "e7ba1d17",
+   "Khymera ve Talancı Jet Motosikletleri üretmek için inşa et"
+  ],
+  "rec_ork_build_production3": [
+   "90d9194a",
+   "Süzülücü Atölyesi İnşa Et"
+  ],
+  "rec_ork_build_workshop": [
+   "ff1c2c93",
+   "Köle Odası İnşa Et"
+  ],
+  "rec_ork_research_production1": [
+   "88a0e9c6",
+   "Araştırma Mevcut: Kan Salonu"
+  ],
+  "rec_ork_research_production2": [
+   "d1473555",
+   "Araştırma Mevcut: Cadı Tarikatı Arenası"
+  ],
+  "rec_ork_research_production3": [
+   "4a367c41",
+   "Araştırma Mevcut: Süzülücü Atölyesi"
+  ],
+  "rec_ork_research_workshop": [
+   "e04cbd4a",
+   "Araştırma Mevcut: Köle Odası"
+  ],
+  "res_ork_beastsnaggas_ap_1_description": [
+   "b70b85dd",
+   "Şu birimlerin Zırh Delmesini artırır:\n• <indent=3%>Khymera Sürüsü</indent>\n• <indent=3%>Talancı Jet Motosikletleri</indent>"
+  ],
+  "res_ork_boost_infantry_armor_1_description": [
+   "11db6424",
+   "Tüm Kara Eldar piyadelerinin Zırhını artırır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Talancı Jet Motosikletleri</indent>\n• <indent=3%>İnkubuslar</indent>\n• <indent=3%>Zebaniler</indent>"
+  ],
+  "res_ork_boost_waaagh_1_description": [
+   "32df0bec",
+   "Düşmanlara hasar verirken Ruh Özü kazancını artırır."
+  ],
+  "res_ork_boost_waaagh_1_name": [
+   "c96f8036",
+   "Daha Büyük Ruh Özü"
+  ],
+  "res_ork_choppa_toughness_1_description": [
+   "a8c5184b",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Cadılar</indent>\n• <indent=3%>Musibetler</indent>"
+  ],
+  "res_ork_construction_price_reduced_1_description": [
+   "d4b1b80f",
+   "Tüm yapıların üretim maliyetleri azalır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Yıkım Kürsüsü</indent>"
+  ],
+  "res_ork_freebasic_speed_1_description": [
+   "4294a383",
+   "Şu birimlerin üretim süresini azaltır:\n• <indent=3%>Cadılar</indent>\n• <indent=3%>Kabal Savaşçıları</indent>"
+  ],
+  "res_ork_gretchin_repair_1_description": [
+   "1ac23dd9",
+   "Şu birimlerin onarım hızını artırır:\n• <indent=3%>Azap Çeken Köleler</indent>\n• <indent=3%>Viraneler</indent>"
+  ],
+  "res_ork_gunwagon_health_1_description": [
+   "9e556b8b",
+   "Baskıncıların maksimum canını artırır."
+  ],
+  "res_ork_mekvehicles_armor_1_description": [
+   "51fc27ff",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Zebaniler</indent>\n• <indent=3%>Talos</indent>\n• <indent=3%>Baskıncı</indent>\n• <indent=3%>Yıkım Kürsüsü</indent>"
+  ],
+  "res_ork_productionspeed_prod1_all_1_description": [
+   "0fe05fe5",
+   "Kan Salonlarında üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_ork_shoota_strength_1_description": [
+   "d97f7cad",
+   "Şu birimlerin verdiği tüm hasarı artırır:\n• <indent=3%>Kabal Savaşçıları</indent>\n• <indent=3%>Kabal Asildoğanları</indent>"
+  ],
+  "res_ork_squigrider_conquerspeed_1_description": [
+   "3bf12413",
+   "Talancı Jet Motosikletlerinin ele geçirme hızını artırır."
+  ],
+  "res_ork_unitcostreduction_prod1_advanced_1_description": [
+   "00f4054d",
+   "Şu birimlerin üretim maliyetlerini azaltır:\n• <indent=3%>Kabal Asildoğanları</indent>\n• <indent=3%>İnkubuslar</indent>"
+  ],
+  "res_ork_unitcostreduction_prod2_1_description": [
+   "fd289f42",
+   "Cadı Tarikatı Arenalarında üretilen birimlerin üretim maliyetlerini azaltır."
+  ],
+  "res_ork_veterancy_basicboys_1_description": [
+   "9bd892c6",
+   "Şu birimler üretildiğinde 1. seviye Kıdemle başlar:\n• <indent=3%>Cadılar</indent>\n• <indent=3%>Kabal Savaşçıları</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_battlecry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_damagereduction_content": [
+   "ca6286ba",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Khymera Sürüsü</indent>\n• <indent=3%>Talancı Jet Motosikletleri</indent>\n• <indent=3%>Doğrayıcı Dronlar</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_generatewaaagh_content": [
+   "45b1db5a",
+   "• <indent=3%>Düşmanların verdiği tüm hasarı bir süreliğine azaltır</indent>\n• <indent=3%>Menzildeki düşmanlarda işe yarar</indent>\n• <indent=3%>Menzildeki düşmanları öldürmek, bu kabiliyetin bekleme süresini azaltır</indent>"
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_rage_buff_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_spawn_bombsquig_content": [
+   "481c6404",
+   "Komutan'ın yakınına 2 Doğrayıcı Dron birimi konuşlandırır."
+  ],
+  "tooltip_abi_ork_bbosssquiguniq_squigbite_content": [
+   "22d9720f",
+   "Canavar Terbiyecisinin sürüsü hedef birimi paralar, hasar verir ve hedef biyolojikse can yeniler."
+  ],
+  "tooltip_abi_ork_bbossuniq_battlecry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_bbossuniq_bombsquig_spawn_content": [
+   "38fefc43",
+   "Komutan'ın yakınına bir Doğrayıcı Dron birimi konuşlandırır."
+  ],
+  "tooltip_abi_ork_bbossuniq_global_offense_buff_content": [
+   "ca6286ba",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Khymera Sürüsü</indent>\n• <indent=3%>Talancı Jet Motosikletleri</indent>\n• <indent=3%>Doğrayıcı Dronlar</indent>"
+  ],
+  "tooltip_abi_ork_bbossuniq_meleeaoe_attack_title": [
+   "672ca942",
+   "Dönen Bıçaklar"
+  ],
+  "tooltip_abi_ork_bbossuniq_waaaghcry_content": [
+   "4a6cf501",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "tooltip_abi_ork_general_grenade_throw_title": [
+   "cacd6e27",
+   "Plazma El Bombaları"
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_buff_content": [
+   "2993af9d",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "tooltip_abi_ork_warbossuniq_attach_character_content": [
+   "2993af9d",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_content": [
+   "9298272d",
+   "Hedef konuma alan hasarı veren bir kıymık yağmuru ateşler."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_content": [
+   "9298272d",
+   "Hedef konuma alan hasarı veren bir kıymık yağmuru ateşler."
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_new_title": [
+   "c6739899",
+   "Kıymık Fırtınası"
+  ],
+  "tooltip_abi_ork_warbossuniq_bulletstorm_attack_title": [
+   "c6739899",
+   "Kıymık Fırtınası"
+  ],
+  "tooltip_abi_ork_warbossuniq_rokdrop_content": [
+   "def51f37",
+   "• <indent=3%>Hedef konuma alan hasarı veren bir Kara Mızrak yağmuru indirir</indent>\n• <indent=3%>Rastgele Kara Eldar birimleri konuşlandırma olasılığı vardır</indent>\n• <indent=3%>Bu şekilde konuşlandırılan birimler öldürüldüğünde geri kazandırılmaz</indent>"
+  ],
+  "tooltip_missing_waaagh": [
+   "0045ef59",
+   "Ruh Özü yetersiz"
+  ],
+  "tooltip_ork_stratagem_container_title": [
+   "190a6345",
+   "Kara Eldar Savaş Hileleri"
+  ],
+  "tooltip_strat_ork_attack_bombsquig_content": [
+   "b68bd7de",
+   "Hedef konuma kontrol edilemeyen çok sayıda Doğrayıcı Dron konuşlandır."
+  ],
+  "tooltip_strat_ork_attack_bombsquig_title": [
+   "66aa2d6e",
+   "Doğrayıcı Dron Hücumu"
+  ],
+  "tooltip_strat_ork_attack_rokdrop_content": [
+   "b7f4f434",
+   "Hedef konuma alan hasarı veren bir Kara Mızrak yağmuru indir ve rastgele Kara Eldar birimleri konuşlandır."
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_content": [
+   "549ba2de",
+   "• <indent=3%>Tüm birimlerin ve yapıların saldırı hızını ve verdiği hasarı bir süreliğine artırır</indent>\n• <indent=3%>Ruh Kafesleri yakınındayken bu etki daha da artar</indent>"
+  ],
+  "tooltip_strat_ork_buff_bannerovercharge_title": [
+   "74aa7f28",
+   "Ruh Özünü Serbest Bırak"
+  ],
+  "tooltip_strat_ork_reinforce_beastboy_content": [
+   "e5368913",
+   "Hedef konuma bir Khymera Sürüsü birimi konuşlandır."
+  ],
+  "tooltip_strat_ork_reinforce_beastrider_content": [
+   "3c936eea",
+   "Hedef konuma bir Talancı Jet Motosikleti birimi konuşlandır."
+  ],
+  "unit_ork_alphasquiguniq_default_name": [
+   "7746ca4f",
+   "Alfa Khymera"
+  ],
+  "unit_ork_bbosssquiguniq_bigthumpgun_name": [
+   "03523484",
+   "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbosssquiguniq_default_name": [
+   "03523484",
+   "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_description": [
+   "03523484",
+   "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbosssquiguniq_kustomshoota_name": [
+   "03523484",
+   "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbosssquiguniq_thumpgun_name": [
+   "03523484",
+   "Canavar Terbiyecisi"
+  ],
+  "unit_ork_bbossuniq_default_name": [
+   "411c418c",
+   "Sukkubus"
+  ],
+  "unit_ork_beastboy_choppa_default_name": [
+   "1e840639",
+   "Khymera Sürüsü"
+  ],
+  "unit_ork_bombsquig_standard_default_name": [
+   "387b8248",
+   "Doğrayıcı Dronlar"
+  ],
+  "unit_ork_choppaboy_choppa_default_description": [
+   "186b0745",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
+  ],
+  "unit_ork_choppaboy_choppa_default_name": [
+   "e14c0cfc",
+   "Cadılar"
+  ],
+  "unit_ork_deffdread_bigshoota_default_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_megablasta_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_melee_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_rokkit_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffdread_skorcha_name": [
+   "69ac8a73",
+   "Talos"
+  ],
+  "unit_ork_deffkopta_rokkit_default_name": [
+   "d2e40113",
+   "Zebaniler"
+  ],
+  "unit_ork_flashgitz_snazzgun_default_name": [
+   "6c24e878",
+   "Kabal Asildoğanları"
+  ],
+  "unit_ork_gorkanaut_megashoota_default_name": [
+   "109204b9",
+   "Yıkım Kürsüsü"
+  ],
+  "unit_ork_gretchin_blasta_default_name": [
+   "781d55ed",
+   "Azap Çeken Köleler"
+  ],
+  "unit_ork_gretchin_knife_default_name": [
+   "781d55ed",
+   "Azap Çeken Köleler"
+  ],
+  "unit_ork_gunwagon_kannon_default_name": [
+   "533188f0",
+   "Baskıncı"
+  ],
+  "unit_ork_gunwagon_killkannon_name": [
+   "533188f0",
+   "Baskıncı"
+  ],
+  "unit_ork_gunwagon_zzapgun_name": [
+   "533188f0",
+   "Baskıncı"
+  ],
+  "unit_ork_meganob_kustomshoota_default_name": [
+   "3dc2ef6c",
+   "İnkubuslar"
+  ],
+  "unit_ork_mekboy_standard_default_name": [
+   "59645c8d",
+   "Virane"
+  ],
+  "unit_ork_shootaboy_shoota_default_description": [
+   "186b0745",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Ruh Özü maksimumdayken bedelsizdir</indent>"
+  ],
+  "unit_ork_shootaboy_shoota_default_name": [
+   "88130f40",
+   "Kabal Savaşçıları"
+  ],
+  "unit_ork_squighogboy_standard_default_name": [
+   "6e640c5d",
+   "Talancı Jet Motosikletleri"
+  ],
+  "unit_ork_stormboy_choppa_default_name": [
+   "592a9e5c",
+   "Musibetler"
+  ],
+  "unit_ork_targetdummy_default_name": [
+   "8e00f0c5",
+   "Kara Eldar Cesedi"
+  ],
+  "unit_ork_warbossuniq_default_name": [
+   "2e1a5c49",
+   "Arkon"
+  ],
+  "unit_ork_warbossuniq_kustommegablasta_name": [
+   "2e1a5c49",
+   "Arkon"
+  ],
+  "unit_ork_warbossuniq_shokkrifle_name": [
+   "2e1a5c49",
+   "Arkon"
+  ],
+  "unit_ork_warbossuniq_twinbigshoota_name": [
+   "2e1a5c49",
+   "Arkon"
+  ],
+  "unit_ork_wurrboybase_default_name": [
+   "933c1f1d",
+   "Mandrak"
+  ],
+  "unit_ork_wurrboyuniq_default_name": [
+   "9f970ae2",
+   "Hemonkulus"
+  ],
+  "upg_ork_bbosssquiguniq_battlecry_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbosssquiguniq_bombsquig_ability_description": [
+   "481c6404",
+   "Komutan'ın yakınına 2 Doğrayıcı Dron birimi konuşlandırır."
+  ],
+  "upg_ork_bbosssquiguniq_damagereduction_description": [
+   "ca6286ba",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Khymera Sürüsü</indent>\n• <indent=3%>Talancı Jet Motosikletleri</indent>\n• <indent=3%>Doğrayıcı Dronlar</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_generatewaaagh_description": [
+   "45b1db5a",
+   "• <indent=3%>Düşmanların verdiği tüm hasarı bir süreliğine azaltır</indent>\n• <indent=3%>Menzildeki düşmanlarda işe yarar</indent>\n• <indent=3%>Menzildeki düşmanları öldürmek, bu kabiliyetin bekleme süresini azaltır</indent>"
+  ],
+  "upg_ork_bbosssquiguniq_rage_buff_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbosssquiguniq_spawn_bombsquig_description": [
+   "481c6404",
+   "Komutan'ın yakınına 2 Doğrayıcı Dron birimi konuşlandırır."
+  ],
+  "upg_ork_bbosssquiguniq_squigbite_description": [
+   "22d9720f",
+   "Canavar Terbiyecisinin sürüsü hedef birimi paralar, hasar verir ve hedef biyolojikse can yeniler."
+  ],
+  "upg_ork_bbossuniq_bombsquig_ability_description": [
+   "38fefc43",
+   "Komutan'ın yakınına bir Doğrayıcı Dron birimi konuşlandırır."
+  ],
+  "upg_ork_bbossuniq_damagereduction_description": [
+   "ca6286ba",
+   "Şu birimlerin araçlardan aldığı hasarı azaltır:\n• <indent=3%>Khymera Sürüsü</indent>\n• <indent=3%>Talancı Jet Motosikletleri</indent>\n• <indent=3%>Doğrayıcı Dronlar</indent>"
+  ],
+  "upg_ork_bbossuniq_rage_buff_description": [
+   "e6f40b7e",
+   "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır."
+  ],
+  "upg_ork_bbossuniq_weapon_meleeswing_description": [
+   "dc088c4d",
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Çoğu hedefe karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Dönen Bıçaklar</b></indent>"
+  ],
+  "upg_ork_boy_nob_description": [
+   "37470097",
+   "• <indent=3%>Bu birime bir üye ekler</indent>\n• <indent=3%>Verilen hasarı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma El Bombaları</b></indent>"
+  ],
+  "upg_ork_deffdread_megablasta_name": [
+   "7b9c67f2",
+   "Manyetik Patlar Tüfekler"
+  ],
+  "upg_ork_deffdread_rokkit_name": [
+   "97938ca9",
+   "Isı Mızrakları"
+  ],
+  "upg_ork_listeningpost_name": [
+   "f655b1ea",
+   "Kara Kule I"
+  ],
+  "upg_ork_listeningpost_upgrade1_name": [
+   "aa27cbd0",
+   "Kara Kule II"
+  ],
+  "upg_ork_listeningpost_upgrade2_name": [
+   "08bd95dd",
+   "Kara Kule III"
+  ],
+  "upg_ork_meganob_kombirokkit_name": [
+   "29161deb",
+   "Kombi Isı Mızrağı"
+  ],
+  "upg_ork_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_ork_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_ork_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_ork_shootaboy_bigshoota_name": [
+   "49943966",
+   "Kıymık Topu"
+  ],
+  "upg_ork_warbossuniq_attach_buff_description": [
+   "cd26efe7",
+   "Bağlı birimin maksimum canını, tecrübe kazancını ve verdiği hasarı artırır."
+  ],
+  "upg_ork_warbossuniq_weapon_default_name": [
+   "49943966",
+   "Kıymık Topu"
+  ],
+  "upg_ork_warbossuniq_weapon_kustom_name": [
+   "dc4500ff",
+   "Manyetik Patlar Tüfek"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_description": [
+   "b7fedc8e",
+   "• <indent=3%>Varsayılan silahı güçlendirir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kıymık Fırtınası</b></indent>"
+  ],
+  "upg_ork_warbossuniq_weapon_twin_name": [
+   "518875ea",
+   "İkiz Kıymık Topu"
+  ]
+ }
+}
