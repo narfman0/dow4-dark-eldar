@@ -16,7 +16,7 @@ def gate_rods(K, w, h, y=0.0, z=0.0, n=9, lean=0.0, mat="rust", top=None, second
 
 
 class Kit(StageKit):
-    LIT = frozenset(("violet", "core", "orb", "glow", "heart"))
+    LIT = frozenset(("violet", "core", "orb", "glow", "heart", "soul"))
     STYLE = "blades"
 
     def prepare(self):
